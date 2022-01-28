@@ -19,23 +19,21 @@ The configuration and required certificates are provided to user through a zip f
 
 Once signed in Astra the list of available databases is located in the menu on the left.
 
-Select the database you want to work with by clicking on it.
+- Select the database you want to work with by clicking on it.
+
+- Click on the TAB `CONNECT` or the big blue button `[CONNECT]` on the top right hand corner.
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle-db.png?raw=true" />
 
 ### ✅ Step 2 : Download the ZIP
 
-- Click on the TAB `CONNECT` or the big blue button `[CONNECT]` on the top right hand corner.
-
-- On this screen look for `Connect using a driver`. You can pick any of the options `Node.js` (`javascript`), `Python` or `Java`. IT WILL BE THE SAME FILE.
+- On this screen look for **`Connect using a driver`**. You can pick any of the options `Node.js` (`javascript`), `Python` or `Java`. **It will be the same file downloaded.**
 
 - Click on `Download Bundle` and eventually select the region you want to use
 
+- Click on target region to be able to copy the link locally.
+
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle-regions.png?raw=true" />
-
-- Click on `Secure Connect Bundle` to be able to copy the link locally.
-
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle1.png?raw=true" />
 
 ## D - Extra Resources
 
