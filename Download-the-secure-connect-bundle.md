@@ -2,7 +2,9 @@
 
 ## A - Overview
 
-To initialize a secure 2-way TLS connection between clients and Astra x509 certificates are needed. The strong authentication is key for maximum security and still benefit from great features from the drivers (health-check, load-balancing, fail-over). Under the hood the protocol SNI over TCP is used to contact each node independently.
+To initialize a **secured** 2-way TLS connection between clients and Astra x509 certificates are needed. The strong authentication is key for maximum security and still benefit from greatest drivers features(health-check, load-balancing, fail-over). Under the hood the protocol SNI over TCP is used to contact each node independently.
+
+The configuration and required certificates are provided to user through a zip file called the **secure connect bundle** that can be downloaded for each **DATABASE REGION**. Meaning a database deployed across multiple regions will have one secure connect bundle per region. *(1 region = 1 underlying Apache Cassandra™ datacenter)*
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle-doc.png?raw=true" height="300px" />
 
