@@ -3,5 +3,6 @@
 
 Welcome to the `awesome-astra` wiki! AS the name stated we would like here to gather all information regarding Astra usage to help you in the development of your application.
 
-<img src="https://github.com/datastaxdevs/awesome-astra/tree/main/astra/img/awesome.svg" />
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/awesome.svg" height="300px"/>
+
 
