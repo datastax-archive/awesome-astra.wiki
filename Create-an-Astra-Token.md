@@ -6,10 +6,6 @@ Tokens are the way to authenticate against Astra with any given Apis or Drivers.
 
 When you create a token you will select a `Role` that code a set of permissions. There you can limit the usage of your token for a particular database.
 
-**More Materials:**
-- A video [explaining you the details of roles and privileges](https://youtu.be/k5b5TiafAAM?list=PL2g2h-wyI4SpWK1G3UaxXhzZc6aUFXbvL&t=81)
-- A video [guiding you through the steps](https://www.youtube.com/watch?v=TUTCLsBuUd4) of creating a token.
-
 ## B - Prerequisites
 
 - You should have an [Astra account](http://astra.datastax.com/)
@@ -42,3 +38,8 @@ You can use the clipboard icons close to each parameter to clip them and copy th
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-create-token-4.png?raw=true" />
 
+## D - Extra Resources
+
+- A video [explaining you the details of roles and privileges](https://youtu.be/k5b5TiafAAM?list=PL2g2h-wyI4SpWK1G3UaxXhzZc6aUFXbvL&t=81)
+- A video [guiding you through the steps](https://www.youtube.com/watch?v=TUTCLsBuUd4) of creating a token.
+ 
