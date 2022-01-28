@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/logo-pentaho.png" height="100px" />
 
-## Overview
+## A - Overview
 
 Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
 
@@ -13,16 +13,16 @@ Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) c
 - 📘 [Installation Guide on Linux](https://www.hitachivantara.com/en-us/pdf/white-paper/pentaho-ce-installation-guide-on-linux-operating-system-whitepaper.pdf)
 - 📘 [Installation Guide on Windows](https://www.hitachivantara.com/en-us/pdf/white-paper/pentaho-community-edition-installation-guide-for-windows-whitepaper.pdf)
 
-## Prerequisites
+## B - Prerequisites
 
-- [Create an Astra Database](../astra/CREATE-AN-INSTANCE.MD)
-- [Create an Astra Token](../astra/CREATE-A-TOKEN.MD)
-- [Download your secure connect bundle ZIP](../astra/DOWNLOAD-SECURE-BUNDLE.MD)
+- [Create an Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- [Create an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+- [Download your secure connect bundle ZIP](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle)
 - [Download and install PDI](https://sourceforge.net/projects/pentaho/)
 
 This article was written for version `9.1` on `MacOS` but it should also work for the Windows version.
 
-## Installation and Setup
+## C - Installation and Setup
 
 ### ✅ Step 1: Download JDBC Driver
 
