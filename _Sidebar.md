@@ -80,7 +80,8 @@
 </ol>
 </details>
 
-[**🔌 Connect Tools**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**📦 . Frameworks and solutions**](https://github.com/datastaxdevs/awesome-astra/wiki)
+
 
 <details>
 <summary><b>Integration</b></summary>
@@ -91,7 +92,7 @@
 </ol>
 </details>
 
-[**📦 Frameworks and solutions**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**🔌 Connect Tools**](https://github.com/datastaxdevs/awesome-astra/wiki)
 
 <details>
 <summary><b>IDE</b></summary>
