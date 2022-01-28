@@ -4,7 +4,7 @@
 <summary><b>Astra UI</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance">Create Instance</a>
-<li><a href="#">Create Token</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token">Create Token</a>
 <li><a href="#">Download Bundle</a>
 </ol>
 </details>
