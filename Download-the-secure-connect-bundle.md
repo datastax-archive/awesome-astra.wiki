@@ -2,6 +2,8 @@
 
 ## A - Overview
 
+To initialize a secure 2-way TLS connection between clients and Astra x509 certificates are needed. The strong authentication is key for maximum security and still benefit from great features from the drivers (health-check, load-balancing, fail-over). Under the hood the protocol SNI over TCP is used to contact each node independently.
+
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle-doc.png?raw=true" height="300px" />
 
 ## B - Prerequisites
@@ -22,3 +24,7 @@ Start with the [Astra DB dashboard](https://astra.datastax.com) and for the data
 as shown below.
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle1.png?raw=true" height="300px" />
+
+## D - Extra Resources
+
+- Video on [How to use the Secure Connect Bundle](https://www.youtube.com/watch?v=PNQM-Bsyibg&list=PL2g2h-wyI4SpWK1G3UaxXhzZc6aUFXbvL&index=7)
