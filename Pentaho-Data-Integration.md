@@ -6,8 +6,6 @@
 
 ## Overview
 
-<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/pdi.png" height="100px" />
-
 Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
 
 - ℹ️ [Introduction to PDI](https://blog.knoldus.com/introduction-to-pdi/)
