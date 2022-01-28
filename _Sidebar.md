@@ -92,7 +92,7 @@
 <summary><b>Integration</b></summary>
 <ol>
 <li><a href="#">Apache Spark</a>
-<li><a href="#">Pentaho Data Integration</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">Pentaho Data Integration</a>
 <li><a href="#">Janus Graph</a>
 </ol>
 </details>
