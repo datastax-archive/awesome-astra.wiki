@@ -10,7 +10,7 @@
 
 On the top left hand corner locate the panel `Current Organization` with your email address. Use the chevron down **&#8964;** to open the menu and pick `Organizations Settings`
 
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/create-token-1.png? />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/create-token-1.png?raw=true" />
 
 ### ✅ Step 2: Open the token management page
 
