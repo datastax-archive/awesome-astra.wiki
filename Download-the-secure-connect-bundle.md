@@ -13,19 +13,29 @@ The configuration and required certificates are provided to user through a zip f
 - You should have an [Astra account](http://astra.datastax.com/)
 - You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
 
+## C - Procedure
 
-## C - Overview
+### ✅ Step 1 : Select your database
 
-Start with the [Astra DB dashboard](https://astra.datastax.com) and for the database workshops,
+Once signed in Astra the list of available databases is located in the menu on the left.
 
-1. Click on `Connect` tab.
-2. Click on Connect using any of the drivers `Node.js` (`javascript`), `Python` or `Java`.
-3. Click on `Download Bundle`.
-4. Click on `Secure Connect Bundle` to be able to copy the link locally.
+Select the database you want to work with by clicking on it.
 
-as shown below.
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle-db.png?raw=true" />
 
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle1.png?raw=true" height="300px" />
+### ✅ Step 2 : Download the ZIP
+
+- Click on the TAB `CONNECT` or the big blue button `[CONNECT]` on the top right hand corner.
+
+- On this screen look for `Connect using a driver`. You can pick any of the options `Node.js` (`javascript`), `Python` or `Java`. IT WILL BE THE SAME FILE.
+
+- Click on `Download Bundle` and eventually select the region you want to use
+
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle-regions.png?raw=true" />
+
+- Click on `Secure Connect Bundle` to be able to copy the link locally.
+
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle1.png?raw=true" />
 
 ## D - Extra Resources
 
