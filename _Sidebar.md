@@ -5,7 +5,7 @@
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance">Create Instance</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token">Create Token</a>
-<li><a href="#">Download Bundle</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle">Download Secure Connect Bundle</a>
 </ol>
 </details>
 
