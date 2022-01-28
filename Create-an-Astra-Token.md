@@ -12,7 +12,7 @@ When you create a token you will select a `Role` that code a set of permissions.
 
 - You should have an [Astra account](http://astra.datastax.com/)
 
-## C- Procedure
+## C - Procedure
 
 ### ✅ Step 1 : Open the Organization settings panel
 
