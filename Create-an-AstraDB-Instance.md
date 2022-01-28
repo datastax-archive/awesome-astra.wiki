@@ -1,6 +1,14 @@
 > The astra instance creation procedure is also described in the [reference documentation](https://docs.datastax.com/en/astra/docs/creating-your-astra-database.html)
 
+## A - Overview
+
 **`ASTRA DB`** is the simplest way to run Cassandra with zero operations at all - just push the button and get your cluster. No credit card required, $25.00 USD credit every month, roughly 5M writes, 30M reads, 40GB storage monthly - sufficient to run small production workloads.
+
+## B - Prerequisites
+
+- You should have an [Astra account](http://astra.datastax.com/)
+
+## C - Procedure
 
 ### ✅ Step 1:Click the `sign-in` button to login or register.
 
