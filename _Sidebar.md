@@ -33,9 +33,6 @@
 <li><a href="#">CQL Drivers</a>
 <li><a href="#">gRPC Client</a>
 <li><a href="#">Astra SDK</a>
-<li><a href="#">Work with Micronaut</a>
-<li><a href="#">Work with Spring</a>
-<li><a href="#">Work with Quarkus</a>
 </ol>
 </details>
 
@@ -82,17 +79,25 @@
 
 [**📦 . Frameworks and solutions**](https://github.com/datastaxdevs/awesome-astra/wiki)
 
+<details>
+<summary><b>Java</b></summary>
+<ol>
+<li><a href="#">Micronaut</a>
+<li><a href="#">Spring</a>
+<li><a href="#">Quarkus</a>
+</ol>
+</details>
 
 <details>
 <summary><b>Integration</b></summary>
 <ol>
-<li><a href="#">IntelliJ</a>
-<li><a href="#">VSCode</a>
-<li><a href="#">Gitpod</a>
+<li><a href="#">Apache Spark</a>
+<li><a href="#">Pentaho Data Integration</a>
+<li><a href="#">Janus Graph</a>
 </ol>
 </details>
 
-[**🔌 Connect Tools**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**🔌 . Tools**](https://github.com/datastaxdevs/awesome-astra/wiki)
 
 <details>
 <summary><b>IDE</b></summary>
