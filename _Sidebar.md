@@ -1,4 +1,4 @@
-[**Astra Tutorials**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**🎓 . Astra Tutorials**](https://github.com/datastaxdevs/awesome-astra/wiki)
 
 <details>
 <summary><b>Astra UI</b></summary>
@@ -25,7 +25,7 @@
 </ol>
 </details>
 
-[**🛠️ Code for Astra**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**🛠️ . Code with Astra**](https://github.com/datastaxdevs/awesome-astra/wiki)
 
 <details>
 <summary><b>JAVA</b></summary>
@@ -80,8 +80,36 @@
 </ol>
 </details>
 
-[**🔌 Astra Ecosystem**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**🔌 Connect Tools**](https://github.com/datastaxdevs/awesome-astra/wiki)
 
+<details>
+<summary><b>Integration</b></summary>
+<ol>
+<li><a href="#">IntelliJ</a>
+<li><a href="#">VSCode</a>
+<li><a href="#">Gitpod</a>
+</ol>
+</details>
 
+[**📦 Frameworks and solutions**](https://github.com/datastaxdevs/awesome-astra/wiki)
+
+<details>
+<summary><b>IDE</b></summary>
+<ol>
+<li><a href="#">IntelliJ</a>
+<li><a href="#">VSCode</a>
+<li><a href="#">Gitpod</a>
+</ol>
+</details>
+
+<details>
+<summary><b>JDBC/ODBC Clients</b></summary>
+<ol>
+<li><a href="#">DBeaver</a>
+<li><a href="#">TablePlus</a>
+<li><a href="#">DataStax Studio</a>
+<li><a href="#">MindDB</a>
+</ol>
+</details>
 
 
