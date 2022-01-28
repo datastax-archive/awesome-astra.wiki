@@ -1,9 +1,9 @@
-[**Astra Tutorials**](https://github.com/datastax/astra-sdk-java/wiki)
+[**Astra Tutorials**](https://github.com/datastaxdevs/awesome-astra/wiki)
 
 <details>
 <summary><b>Astra UI</b></summary>
 <ol>
-<li><a href="#">Create Instance</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki#Create-an-AstraDB-Instance">Create Instance</a>
 <li><a href="#">Create Token</a>
 <li><a href="#">Download Bundle</a>
 </ol>
