@@ -1,10 +1,20 @@
 > The Astra token creation procedure is also described in the [reference documentation](https://docs.datastax.com/en/astra/docs/manage-application-tokens.html)
 
-## Prerequisites
+## A - Overview
+
+Tokens are the way to authenticate against Astra with any given Apis or Drivers. They are created at organization level and as such can be used with multiple Databases.
+
+When you create a token you will select a `Role` that code a set of permissions. There you can limit the usage of your token for a particular database.
+
+**More Materials:**
+- A video [explaining you the details of roles and privileges](https://youtu.be/k5b5TiafAAM?list=PL2g2h-wyI4SpWK1G3UaxXhzZc6aUFXbvL&t=81)
+- A video [guiding you through the steps](https://www.youtube.com/watch?v=TUTCLsBuUd4) of creating a token.
+
+## B - Prerequisites
 
 - You should have an [Astra account](http://astra.datastax.com/)
 
-## Procedure
+## C- Procedure
 
 ### ✅ Step 1 : Open the Organization settings panel
 
