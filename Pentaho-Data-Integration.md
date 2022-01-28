@@ -1,12 +1,12 @@
+[🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
+
 *This article was originally written by **Erick ramirez** on [community.datastax.com](https://community.datastax.com/articles/12289/how-to-connect-to-astra-db-from-pentaho-data-integ.html)*
 
-<img src="img/logo-pentaho.png" height="100px" />
-
-[🏠 Back to LIST](../README.MD)
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/logo-pentaho.png" height="100px" />
 
 ## Overview
 
-<img src="https://github.com/datastaxdevs/awesome-astra/tree/main/pentaho-data-integration/img/pdi.png?raw=true" height="100px" />
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/pdi.png" height="100px" />
 
 Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
 
@@ -93,28 +93,26 @@ jdbc:cassandra://;AuthMech=2;TunableConsistency=6;SecureConnectionBundlePath=/pa
 7. In the **Username** field, enter the string `token`.
 8. In the **Password** field, paste the value of the token you created in the Prerequisites section above. The token looks like `AstraCS:AbC...XYz:123...edf0`
 
-> <img src="img/pentaho-01-new-astra-connection.png" />
+> <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/pentaho-01-new-astra-connection.png" />
 
 9. Click on the **Test Connection** button to confirm that the driver configuration is working:
 
-> <img src="img/pentaho-02-test-connection.png" />
+> <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/pentaho-02-test-connection.png" />
 
 10. Click on the OK button to save the connection settings.
-
 
 ### ✅ Step 4: Final Test
 
 Connect to your Astra DB by launching the SQL Editor in Pentaho and run a simple CQL statement. For example:
 
-> <img src="img/pentaho-03-sql-editor.png" />
+> <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/pentaho-03-sql-editor.png" />
 
 Here's an example output:
 
-> <img src="img/pentaho-04-preview-data.png" />
+> <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/pentaho-04-preview-data.png" />
 
 You should also be able to browse the keyspaces in your Astra DB using the DataBase Explorer. Here's an example output:
 
-> <img src="img/pentaho-05-db-explorer.png" />
+> <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/pentaho-05-db-explorer.png" />
 
-
-[🏠 Back to LIST](../README.MD)
+[🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
