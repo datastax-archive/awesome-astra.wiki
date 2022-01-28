@@ -15,27 +15,19 @@ In the menu on the right you can access the different tutorials order by categor
 
 <table>
  <tr>
-  <td><b>Pentaho</b></td>
+  <td><p align="center"><b>Pentaho</b></td>
   <td><b>Pentaho</b></td>
   <td><b>Pentaho</b></td>
  </tr>
  <tr> 
   <td>
-   <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/pentaho.jpeg?raw=true" height="200px" width="200px"/>
+   <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/pentaho.jpeg?raw=true" height="150px" width="200px"/>
 </td>
 <td>
    <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/pentaho.jpeg?raw=true" height="200px" width="200px"/>
 </td>
 <td>
    <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/pentaho.jpeg?raw=true" height="200px" width="200px"/>
-</td>
-</tr>
-<tr>
-<td>Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
-</td>
-<td>Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
-</td>
-<td>Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
 </td>
 </tr>
 <tr>
