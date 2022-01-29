@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/logo-astra.png" height="60px"/>
 </p>
 <p align="center">
- <b>Your reference wiki to implement application with <a href="astra.datastax.com">Astra</a></b>
+ <b>Your Wiki to implement Awesome Applications with <a href="astra.datastax.com">Astra</a></b>
 </p>
 
 ----
@@ -14,10 +14,10 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 ### 🛠️ Coding with Astra
 
-<a ref="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Java">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Java">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-java.png?raw=true" height="130px" width="150px"/>
 </a>
-<a ref="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Javascript">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Javascript">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-javascript.png?raw=true" height="130px" width="150px"/>
 </a>
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-python.png?raw=true" height="130px" width="150px"/>
@@ -28,8 +28,6 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-rust.png?raw=true" height="130px" width="150px"/>
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-csharp.png?raw=true" height="130px" width="150px"/>
 
-<p>
-<img src="https://dabuttonfactory.com/button.png?t=Java&f=Roboto-Bold&ts=16&tc=fff&hp=15&vp=10&c=8&bgt=unicolored&bgc=3a3a42&shs=1&shc=444&sho=s" />
 
 ### 📦 Tools
 
