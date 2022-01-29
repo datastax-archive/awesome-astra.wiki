@@ -15,12 +15,11 @@
 <summary><b>Astra Tools</b></summary>
 <ol>
 <li><a href="#">Cql Console</a>
-<li><a href="#">Swagger UI</a>
-<li><a href="#">GraphQL Playground</a>
+<li><a href="#">REST APi</a>
+<li><a href="#">Document APi</a>
+<li><a href="#">GraphQL APi</a>
 <li><a href="#">Astra Data Loader</a>
-<li><a href="#">Curl Document APi</a>
-<li><a href="#">Curl REST APi</a>
-<li><a href="#">Curl GraphQL APi</a>
+<li><a href="#">DSBulk</a>
 </ol>
 </details>
 
