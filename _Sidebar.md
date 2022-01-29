@@ -76,7 +76,7 @@
 </ol>
 </details>
 
-### 📦 Frameworks and solutions
+### 📦 Frameworks
 
 <details>
 <summary><b>Java</b></summary>
@@ -87,19 +87,10 @@
 </ol>
 </details>
 
-<details>
-<summary><b>Integration</b></summary>
-<ol>
-<li><a href="#">Apache Spark</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">Pentaho Data Integration</a>
-<li><a href="#">Janus Graph</a>
-</ol>
-</details>
-
 ### 🔌 . Tools
 
 <details>
-<summary><b>IDE</b></summary>
+<summary><b>Developers IDE</b></summary>
 <ol>
 <li><a href="#">IntelliJ</a>
 <li><a href="#">VSCode</a>
@@ -110,6 +101,7 @@
 <details>
 <summary><b>Clients JDBC/ODBC</b></summary>
 <ol>
+<li><a href="#">Tableau Software</a>
 <li><a href="#">Datagrip</a>
 <li><a href="#">DBeaver</a>
 <li><a href="#">TablePlus</a>
@@ -123,6 +115,36 @@
 <li><a href="#">Jupyter Notebook</a>
 <li><a href="#">DataStax Studio</a>
 <li><a href="#">Apache Zeppelin</a>
+</ol>
+</details>
+
+<details>
+<summary><b>Modelisation</b></summary>
+<ol>
+<li><a href="#">Jupyter Notebook</a>
+<li><a href="#">DataStax Studio</a>
+<li><a href="#">Apache Zeppelin</a>
+</ol>
+</details>
+
+<details>
+<summary><b>Data Integration</b></summary>
+<ol>
+<li><a href="#">Apache Spark</a>
+<li><a href="#">Apache Flink</a>
+<li><a href="#">Statio</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">Pentaho Data Integration</a>
+<li><a href="#">Janus Graph</a>
+<li><a href="#">BPM Temporal</a>
+</ol>
+</details>
+
+<details>
+<summary><b>Databases</b></summary>
+<ol>
+<li><a href="#">Janus Graph</a>
+<li><a href="#">KairosDB</a>
+<li><a href="#">Warp10</a>
 </ol>
 </details>
 
