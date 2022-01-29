@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/logo-astra.png" height="60px"/>
 </p>
 <p align="center">
-<b>Your reference wiki to implement application with [Astra](astra.datastax.com)</b>
+<b>Your reference wiki to implement application with <a href="astra.datastax.com">Astra</a></b>
 </p>
 
 <p>
