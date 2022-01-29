@@ -54,9 +54,10 @@
 <details>
 <summary><b>Javascript</b></summary>
 <ol>
-<li><a href="#">CQL Drivers</a>
-<li><a href="#">gRPC Client</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Javascript">Overview</a>
 <li><a href="#">Javascript SDK</a>
+<li><a href="#">Netlify</a>
+<li><a href="#">React</a>
 </ol>
 </details>
 
