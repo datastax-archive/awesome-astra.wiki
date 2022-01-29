@@ -30,8 +30,7 @@
 <details>
 <summary><b>JAVA</b></summary>
 <ol>
-<li><a href="#">CQL Drivers</a>
-<li><a href="#">gRPC Client</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Java">Overview</a>
 <li><a href="#">Astra SDK</a>
 <li><a href="#">Micronaut</a>
 <li><a href="#">Spring</a>
