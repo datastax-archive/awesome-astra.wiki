@@ -47,7 +47,7 @@
 <li><a href="#">Django</a>
 <li><a href="#">Fast Api</a>
 <li><a href="#">Flask</a>
-<li><a href="#">Pandas</a>
+<li><a href="#">SQlAlchemy</a>
 </ol>
 </details>
 
