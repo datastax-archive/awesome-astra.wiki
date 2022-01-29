@@ -87,6 +87,15 @@
 </ol>
 </details>
 
+<details>
+<summary><b>Scala</b></summary>
+<ol>
+<li><a href="#">Lagom</a>
+<li><a href="#">Akka</a>
+<li><a href="#">Spark</a>
+</ol>
+</details>
+
 ### 🔌 . Tools
 
 <details>
