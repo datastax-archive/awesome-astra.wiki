@@ -108,13 +108,21 @@
 </details>
 
 <details>
-<summary><b>JDBC/ODBC Clients</b></summary>
+<summary><b>Clients JDBC/ODBC</b></summary>
 <ol>
+<li><a href="#">Datagrip</a>
 <li><a href="#">DBeaver</a>
 <li><a href="#">TablePlus</a>
-<li><a href="#">DataStax Studio</a>
 <li><a href="#">MindDB</a>
 </ol>
 </details>
 
+<details>
+<summary><b>NoteBooks</b></summary>
+<ol>
+<li><a href="#">Jupyter Notebook</a>
+<li><a href="#">DataStax Studio</a>
+<li><a href="#">Apache Zeppelin</a>
+</ol>
+</details>
 
