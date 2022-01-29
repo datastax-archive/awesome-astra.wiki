@@ -19,7 +19,7 @@
 <li><a href="#">Document APi</a>
 <li><a href="#">GraphQL APi</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Astra-Data-Loader">Astra Data Loader</a>
-<li><a href="#">DSBulk</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra">DSBulk</a>
 </ol>
 </details>
 
