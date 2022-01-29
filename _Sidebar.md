@@ -129,7 +129,7 @@
 <ol>
 <li><a href="#">Jupyter Notebook</a>
 <li><a href="#">DataStax Studio</a>
-<li><a href="#">Apache Zeppelin</a>
+<li><a href="Using Apache Zeppelin with Astra">Apache Zeppelin</a>
 </ol>
 </details>
 
@@ -140,8 +140,7 @@
 <li><a href="#">Apache Flink</a>
 <li><a href="#">Statio</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">Pentaho Data Integration</a>
-<li><a href="#">Janus Graph</a>
-<li><a href="#">BPM Temporal</a>
+<li><a href="#">Temporal</a>
 </ol>
 </details>
 
