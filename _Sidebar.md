@@ -7,7 +7,7 @@
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token">Create Token</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle">Download Secure Connect Bundle</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Wake-up-Standby-database">Wake up Standby database</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Wake-up-Standby-database">Multi Regions</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Multi-Regions">Multi Regions</a>
 </ol>
 </details>
 
