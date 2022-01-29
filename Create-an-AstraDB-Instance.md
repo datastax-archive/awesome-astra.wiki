@@ -1,6 +1,6 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-> For more information use the [reference documentation](https://docs.datastax.com/en/astra/docs/creating-your-astra-database.html)
+> [Reference documentation](https://docs.datastax.com/en/astra/docs/creating-your-astra-database.html)
 
 ## A - Overview
 
