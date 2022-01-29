@@ -12,11 +12,17 @@ Welcome to the `awesome-astra` wiki! AS the name stated we would like here to ga
 ### 🛠️ Coding with Astra
 
 
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-java.png?raw=true" height="150px" />
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-javascript.png?raw=true" height="150px" />
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-python.png?raw=true" height="150px" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-java.png?raw=true" height="150px" width="150px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-javascript.png?raw=true" height="150px" width="150px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-python.png?raw=true" height="150px" width="150px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-go.png?raw=true" height="150px" width="150px"/>
 
+<p>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-scala.png?raw=true" height="150px" width="150px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-rust.png?raw=true" height="150px" width="150px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-csharp.png?raw=true" height="150px" width="150px"/>
 
+<p>
 <img src="https://dabuttonfactory.com/button.png?t=Java&f=Roboto-Bold&ts=16&tc=fff&hp=15&vp=10&c=8&bgt=unicolored&bgc=3a3a42&shs=1&shc=444&sho=s" />
 
 ### 📦 Tools
