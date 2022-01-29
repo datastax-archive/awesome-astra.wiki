@@ -3,12 +3,11 @@
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/logo-astra.png" height="60px"/>
 </p>
 <p align="center">
-Your reference wiki to implement application with Astra
+<b>Your reference wiki to implement application with [Astra](astra.datastax.com)</b>
 </p>
 
 [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 [![License Apache2](https://img.shields.io/hexpm/l/plug.svg)](http://www.apache.org/licenses/LICENSE-2.0)
-
 Welcome to the `awesome-astra` wiki! As the name stated it is an attempt to gather all information regarding Astra usage in a single place to help you in the development of your applications. It is a community and collaborative effort, if you have some inputs or correction please do so.
 
 ### 🛠️ Coding with Astra
