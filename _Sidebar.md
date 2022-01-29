@@ -1,4 +1,6 @@
-[**🎓 . Astra Tutorials**](https://github.com/datastaxdevs/awesome-astra/wiki)
+**🏠 [Home](https://github.com/datastaxdevs/awesome-astra/wiki)**
+
+[**🎓 . Astra Tutorials**](#)
 
 <details>
 <summary><b>Astra UI</b></summary>
@@ -23,7 +25,7 @@
 </ol>
 </details>
 
-[**🛠️ . Code with Astra**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**🛠️ . Code with Astra**](#)
 
 <details>
 <summary><b>JAVA</b></summary>
@@ -75,7 +77,7 @@
 </ol>
 </details>
 
-[**📦 . Frameworks and solutions**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**📦 . Frameworks and solutions**](#)
 
 <details>
 <summary><b>Java</b></summary>
@@ -95,7 +97,7 @@
 </ol>
 </details>
 
-[**🔌 . Tools**](https://github.com/datastaxdevs/awesome-astra/wiki)
+[**🔌 . Tools**](#)
 
 <details>
 <summary><b>IDE</b></summary>
