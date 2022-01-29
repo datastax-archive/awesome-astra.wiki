@@ -1,6 +1,6 @@
 **🏠 [Home](https://github.com/datastaxdevs/awesome-astra/wiki)**
 
-### 🎓 Astra Tutorials
+### 🎓 Getting Started
 <details>
 <summary><b>Astra UI</b></summary>
 <ol>
