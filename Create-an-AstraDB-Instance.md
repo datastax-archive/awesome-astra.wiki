@@ -1,6 +1,6 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-> The astra instance creation procedure is also described in the [reference documentation](https://docs.datastax.com/en/astra/docs/creating-your-astra-database.html)
+> For more information use the [reference documentation](https://docs.datastax.com/en/astra/docs/creating-your-astra-database.html)
 
 ## A - Overview
 
