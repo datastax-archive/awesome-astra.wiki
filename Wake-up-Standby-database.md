@@ -16,17 +16,20 @@ From there it needs to be wake up or **the first request will fail**. This first
 
 The idea here is to trigger an harmless request to access to the health TAB to change the status of the Database.
 
-### ✅ Step 1: AAA
+### ✅ Step 1: Trigger a request
 
-- lorem ipsum
+- Access the database by clicking its name in the menu on the left
 
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/exit-hibernation-2.png?raw=true" />
 
-### ✅ Step 2: BBB
+- Select Table Health check
 
-- lorem ipsum
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/exit-hibernation-3.png?raw=true" />
+
+- Wait for a minute for the database to exit hibernation
+
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/exit-hibernation-4.png?raw=true" />
 
 ## D - Extra Resources
-
-- lorem ipsum
 
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
