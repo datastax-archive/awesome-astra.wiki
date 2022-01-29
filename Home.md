@@ -1,16 +1,15 @@
-[![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
-[![License Apache2](https://img.shields.io/hexpm/l/plug.svg)](http://www.apache.org/licenses/LICENSE-2.0)
-
-Welcome to the `awesome-astra` wiki! AS the name stated we would like here to gather all information regarding Astra usage to help you in the development of your application.
-
 <p align="center">
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/logo-awesome.png" height="150px"/>
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/logo-astra.png" height="60px"/>
 </center>
 </p>
 
-### 🛠️ Coding with Astra
+[![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
+[![License Apache2](https://img.shields.io/hexpm/l/plug.svg)](http://www.apache.org/licenses/LICENSE-2.0)
 
+Welcome to the `awesome-astra` wiki! As the name stated it is an attempt to gather all information regarding Astra usage in a single place to help you in the development of your applications. It is a community and collaborative effort, if you have some inputs or correction please do so.
+
+### 🛠️ Coding with Astra
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-java.png?raw=true" height="130px" width="150px"/>
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-javascript.png?raw=true" height="130px" width="150px"/>
