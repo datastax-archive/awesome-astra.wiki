@@ -1,7 +1,9 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/logo-awesome.png" height="150px"/>
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/logo-awesome.png" height="100px"/>
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/astra/img/logo-astra.png" height="60px"/>
-</center>
+</p>
+<p align="center">
+Your reference wiki to implement application with Astra
 </p>
 
 [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
