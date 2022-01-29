@@ -32,6 +32,9 @@
 <li><a href="#">CQL Drivers</a>
 <li><a href="#">gRPC Client</a>
 <li><a href="#">Astra SDK</a>
+<li><a href="#">Micronaut</a>
+<li><a href="#">Spring</a>
+<li><a href="#">Quarkus</a>
 </ol>
 </details>
 
@@ -41,6 +44,10 @@
 <li><a href="#">CQL Drivers</a>
 <li><a href="#">gRPC Client</a>
 <li><a href="#">Python SDK</a>
+<li><a href="#">Django</a>
+<li><a href="#">Fast Api</a>
+<li><a href="#">Flask</a>
+<li><a href="#">Pandas</a>
 </ol>
 </details>
 
@@ -62,6 +69,15 @@
 </details>
 
 <details>
+<summary><b>Scala</b></summary>
+<ol>
+<li><a href="#">Lagom</a>
+<li><a href="#">Akka</a>
+<li><a href="#">Spark</a>
+</ol>
+</details>
+
+<details>
 <summary><b>C#</b></summary>
 <ol>
 <li><a href="#">CQL Drivers</a>
@@ -76,27 +92,7 @@
 </ol>
 </details>
 
-### 📦 Frameworks
-
-<details>
-<summary><b>Java</b></summary>
-<ol>
-<li><a href="#">Micronaut</a>
-<li><a href="#">Spring</a>
-<li><a href="#">Quarkus</a>
-</ol>
-</details>
-
-<details>
-<summary><b>Scala</b></summary>
-<ol>
-<li><a href="#">Lagom</a>
-<li><a href="#">Akka</a>
-<li><a href="#">Spark</a>
-</ol>
-</details>
-
-### 🔌 . Tools
+### 📦 Tools
 
 <details>
 <summary><b>Developers IDE</b></summary>
