@@ -1,0 +1,1 @@
+- [source](https://datastax.jira.com/wiki/spaces/TIB/blog/2021/10/06/3142942723/CQL+PROXY+with+Kubernetes+for+Astra+DB)
