@@ -1,7 +1,7 @@
 **🏠 [Home](https://github.com/datastaxdevs/awesome-astra/wiki)**
 
-[**🎓 . Astra Tutorials**](#)
-
+### 🎓 Astra Tutorials
+----
 <details>
 <summary><b>Astra UI</b></summary>
 <ol>
