@@ -11,18 +11,13 @@ Welcome to the `awesome-astra` wiki! AS the name stated we would like here to ga
 
 ### 🛠️ Coding with Astra
 
-<table><tr><td>
- <p align="center">
-  <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/pentaho.jpeg?raw=true" height="150px" width="200px"/>
- </p>
- <p align="center">
-  <img src="https://dabuttonfactory.com/button.png?t=Java&f=Roboto-Bold&ts=16&tc=fff&hp=15&vp=10&c=8&bgt=unicolored&bgc=3a3a42&shs=1&shc=444&sho=s" />
-  </p>
-  </a>
-</td>
-<td>&nbsp;</td>
-</tr>
-</table>
+
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-java.png?raw=true" height="150px" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-javascript.png?raw=true" height="150px" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-python.png?raw=true" height="150px" />
+
+
+<img src="https://dabuttonfactory.com/button.png?t=Java&f=Roboto-Bold&ts=16&tc=fff&hp=15&vp=10&c=8&bgt=unicolored&bgc=3a3a42&shs=1&shc=444&sho=s" />
 
 ### 📦 Tools
 
