@@ -13,25 +13,20 @@ Welcome to the `awesome-astra` wiki! AS the name stated we would like here to ga
 
 In the menu on the right you can access the different tutorials order by categories and topics. Below are a gallery of technologies to use with Astra
 
+<table><tr><td>
+ <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">
+ <p align="center">
+  <b>Connect Pentaho to Astra</b></p>
+ <p align="center">
+  <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/pentaho.jpeg?raw=true" height="150px" width="200px"/>
+ </p>
+ <p align="center">
+  <img src="https://dabuttonfactory.com/button.png?t=HowTo&f=Roboto-Bold&ts=16&tc=fff&hp=15&vp=10&c=8&bgt=unicolored&bgc=043a5f&shs=1&shc=444&sho=s" />
+  </p>
+  </a>
 
-<table>
- <tr>
-  <td>
-     <p align="center">
-      <b>Connect Pentaho to Astra</b>
-     </p>
-<p align="center">
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">
- <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/pentaho.jpeg?raw=true" height="150px" width="200px"/>
-</a>
-</p>
-<p align="center">
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">
- <img src="https://dabuttonfactory.com/button.png?t=HowTo&f=Roboto-Bold&ts=16&tc=fff&hp=15&vp=10&c=8&bgt=unicolored&bgc=043a5f&shs=1&shc=444&sho=s" />
-</a>
-</p>
-
-  </td>
+</td>
+<td>&nbsp;</td>
 </tr>
 </table>
 
