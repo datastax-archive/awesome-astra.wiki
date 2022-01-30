@@ -19,10 +19,18 @@
 <li><a href="#">REST APi</a>
 <li><a href="#">Document APi</a>
 <li><a href="#">GraphQL APi</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">Terraform Provide</a>
+</ol>
+</details>
+
+
+<details>
+<summary><b>Data Loading</b></summary>
+<ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Astra-Data-Loader">Astra Data Loader</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra">DSBulk</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-NoSQLBench-with-Astra">NoSQL Bench</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
 </ol>
 </details>
 
