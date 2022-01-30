@@ -1,1 +1,1 @@
-customer
+[🏠 Home](https://github.com/datastax/astra-sdk-java/wiki) | [AstraDB Docs](https://docs.datastax.com/en/astra/docs/) |  [DataStaxDevs](https://datastax.com/dev) |[Community](https://community.datastax.com/index.html)
