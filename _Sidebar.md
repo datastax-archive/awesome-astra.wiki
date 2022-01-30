@@ -1,4 +1,4 @@
-**🏠 [Home](https://github.com/datastaxdevs/awesome-astra/wiki)**
+### 🏠 [Home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
 ### 🎓 Getting Started
 <details>
