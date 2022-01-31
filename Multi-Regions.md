@@ -27,25 +27,37 @@ Astra DB serverless replicates all data in the database to all of a database’s
 
 - You should have an [Astra account](http://astra.datastax.com/)
 
-- You should have enter a **CREDIT CARD** in the system **OR/AND** get **MORE THAN 25$** in Astra Credits. Is those conditions are not true the `Add Region` button will not be visible to you.
+- You should have enter a **CREDIT CARD** in the system **OR/AND** get **MORE THAN 25$** in Astra Credits.
 
-## C - Procedure
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/astra/img/multi-regions-1.png?raw=true" height="400px"/>
 
+
+## C - Create a new Region
 
 ### ✅ Step 1: AAA
 
-From you database Dashboard, select Add Region.
-Select your desired region from the dropdown menu of available.
+- Select the database to show the Dashboard, select `Add Region.`
+
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/astra/img/multi-regions-2.png?raw=true"/>
+
+- Select your desired region from the dropdown menu of available.
+
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/astra/img/multi-regions-3.png?raw=true"/>
 
 You can review your selected region and its cost below the dropdown menu.
 
 You can add only a single region at one time.
 
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/astra/img/multi-regions-4.png?raw=true"/>
+
 Select Add Region to add the region to your database.
 
 After you add the new region, your new region will show up in the list of regions on your database Dashboard. Your existing region status will change to Maintenance, but will still be available for operations.
 
-Delete a region from your database
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/astra/img/multi-regions-5.png?raw=true"/>
+
+## D - Delete a new Region
+
 The information displayed on the Connect page for your database is region specific.
 
 Removing a region is not reversible. Proceed with caution.
