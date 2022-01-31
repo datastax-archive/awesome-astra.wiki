@@ -107,7 +107,7 @@
 <details>
 <summary><b>Developers IDE</b></summary>
 <ol>
-<li><a href="#">IntelliJ</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/IDE-Intellij-Plugin">IntelliJ</a>
 <li><a href="#">VSCode</a>
 <li><a href="#">Gitpod</a>
 </ol>
