@@ -64,9 +64,9 @@
 <summary><b>Javascript</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Javascript">Overview</a>
-<li><a href="#">Javascript SDK</a>
-<li><a href="#">Netlify</a>
-<li><a href="#">React</a>
+<li><a href="https://github.com/datastax/astrajs">Javascript SDK</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Netlify">Netlify</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-React">React</a>
 </ol>
 </details>
 
