@@ -51,13 +51,12 @@
 <details>
 <summary><b>Python</b></summary>
 <ol>
-<li><a href="#">CQL Drivers</a>
-<li><a href="#">gRPC Client</a>
-<li><a href="#">Python SDK</a>
-<li><a href="#">Django</a>
-<li><a href="#">Fast Api</a>
-<li><a href="#">Flask</a>
-<li><a href="#">SQlAlchemy</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Python">Overview</a>
+<li><a href="https://github.com/datastax/astrapy">Python SDK</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Django">Django</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Fast-Api">Fast Api</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Flask">Flask</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-SQlAlchemy">SQlAlchemy</a>
 </ol>
 </details>
 
