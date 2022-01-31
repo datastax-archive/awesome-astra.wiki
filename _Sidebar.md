@@ -16,8 +16,8 @@
 <summary><b>DB Tools</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
-<li><a href="#">Api REST </a>
-<li><a href="#">Api Document</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Rest-Api">Api REST </a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Document-Api">Api Document</a>
 <li><a href="#">Api GraphQL</a>
 <li><a href="#">Api gRPC</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
