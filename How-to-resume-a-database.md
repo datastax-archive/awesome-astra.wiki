@@ -2,9 +2,9 @@
 
 ## A - Overview
 
-In the free tier *(serverless)*, after `24h`, your database will be placed in **StandBy** mode. 
+In the free tier *(serverless)*, after `24h`, your database will be **hibernated** and the statu will change to  **StandBy**. 
 
-From there it needs to be wake up or **the first request will fail**. This first request will also replace the database in `Active` mode after a few seconds.
+From there it needs to be resumed or **the first request will fail**. This first request will also replace the database in `Active` mode after a few seconds.
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/exit-hibernation-1.png?raw=true" />
 
