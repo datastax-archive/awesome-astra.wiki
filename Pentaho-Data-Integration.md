@@ -35,6 +35,8 @@ Download the JDBC driver from the DataStax website:
 5. Hit the blue **Download** button.
 6. Once the download completes, **unzip** the downloaded file.
 
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/download-drivers.png" />
+
 ### ✅ Step 2: Import Driver JAR in Pentaho
 
 Deploy the Simba driver to Pentaho servers using the distribution tool:
