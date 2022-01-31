@@ -1,7 +1,7 @@
 > [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
  | [Astra Reference Documentation on this topic](https://docs.datastax.com/en/astra/docs/db-multi-region.html)
 
-**On this page**
+**📋 On this page**
 - [Overview](#a---overview)
 - [Prererequisites](#b---prerequisites)
 - [Create a Region](#c---create-a-new-region)
