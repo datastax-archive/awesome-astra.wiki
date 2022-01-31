@@ -2,7 +2,7 @@
 
 ## A - Overview
 
-In the free tier *(serverless)*, after `24h`, your database will be **hibernated** and the statu will change to  **StandBy**. 
+In the free tier *(serverless)*, after `23h`, your database will be **hibernated** and the status will change to  **StandBy**. 
 
 From there it needs to be resumed or **the first request will fail**. This first request will also replace the database in `Active` mode after a few seconds.
 
