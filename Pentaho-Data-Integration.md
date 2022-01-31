@@ -1,6 +1,6 @@
 [🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-*This article was originally written by **Erick ramirez** on [community.datastax.com](https://community.datastax.com/articles/12289/how-to-connect-to-astra-db-from-pentaho-data-integ.html)*
+*This article was originally written by **Erick Ramirez** on [community.datastax.com](https://community.datastax.com/articles/12289/how-to-connect-to-astra-db-from-pentaho-data-integ.html)*
 
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/pentaho-data-integration/img/logo-pentaho.png" height="100px" />
 
