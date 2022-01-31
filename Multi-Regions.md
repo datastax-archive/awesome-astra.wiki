@@ -1,12 +1,12 @@
 > [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
  | [Astra Reference Documentation on this topic](https://docs.datastax.com/en/astra/docs/db-multi-region.html)
 
-**Agenda**
-- Overview
-- Prererequisites
-- Create a Region
-- Remove a Region
-- Extra resources
+**On this page**
+- [Overview](#a---overview)
+- [Prererequisites](#b---prerequisites)
+- [Create a Region](#c---create-a-new-region)
+- [Remove a Region](#d---delete-a-new-region)
+- [Extra resources](#e---extra-resources)
 
 ## A - Overview
 
@@ -80,7 +80,7 @@ Finally after the initialization you got:
 
 <img src="https://github.com/datastaxdevs/awesome-astra/raw/main/astra/img/delete-region-1.png?raw=true"/>
 
-### ✅ Step 2: BBB
+### ✅ Step 2: Validate your action
 
 - Removing a region is not reversible. Proceed with caution. A pop-up will ask you to validate this operation by entering the `delete` word.
 
