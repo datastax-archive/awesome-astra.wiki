@@ -15,7 +15,7 @@
 <details>
 <summary><b>DB Tools</b></summary>
 <ol>
-<li><a href="#">Cql Console</a>
+<li><a href="#">Cqlsh</a>
 <li><a href="#">Api REST </a>
 <li><a href="#">Api Document</a>
 <li><a href="#">Api GraphQL</a>
