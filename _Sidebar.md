@@ -15,13 +15,13 @@
 <details>
 <summary><b>DB Tools</b></summary>
 <ol>
-<li><a href="#">Cqlsh</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
 <li><a href="#">Api REST </a>
 <li><a href="#">Api Document</a>
 <li><a href="#">Api GraphQL</a>
 <li><a href="#">Api gRPC</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">Terraform Provider</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Terraform Provider">Terraform Provider</a>
 </ol>
 </details>
 
