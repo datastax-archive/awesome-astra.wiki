@@ -48,6 +48,10 @@ according to your needs.
 Your topic is now being created, which takes a couple of minutes max. It will then be ready to receive and
 dispatch messages.
 
+**👁️ Walkthrough so far**
+
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-create-streaming-topic.gif?raw=true" />
+
 ### ✅ Step 4: retrieve the Broker URL
 
 All is left is to make sure you have the connection parameters needed to reach the topic
@@ -80,9 +84,9 @@ icon to copy it.
 > The token is a long random-looking string, such as `eyJhbGci [...] cpNpX_qN68Q`
 > (about 500 chars long).
 
-**👁️ Walkthrough**
+**👁️ Screenshot for the connection parameters**
 
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-create-streaming-topic.gif?raw=true" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-streaming-secrets.png?raw=true" />
 
 ## D - Extra Resources
 
