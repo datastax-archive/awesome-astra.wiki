@@ -48,7 +48,7 @@ according to your needs.
 Your topic is now being created, which takes a couple of minutes max. It will then be ready to receive and
 dispatch messages.
 
-**👁️ Walkthrough so far**
+**👁️ Walkthrough for topic creation**
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-create-streaming-topic.gif?raw=true" />
 
