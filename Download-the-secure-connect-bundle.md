@@ -37,6 +37,14 @@ Once signed in Astra the list of available databases is located in the menu on t
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/secureconnectbundle-regions.png?raw=true" />
 
+#### Remarks
+
+- Most browsers will give you the option to open the zip file directly. _Do not do that and save it whole_, it is not needed: the bundle zipfile will be passed
+to the drivers as it is!
+
+- The generated link to the bundle zipfile will expire a few minutes after it is generated. If you download the bundle **much later** after you visit the "Connect" page,
+you might end up with a faulty bundle. As a check, make sure the zipfile is around 12-13 KiB in size.
+
 ## D - Extra Resources
 
 - Video on [How to use the Secure Connect Bundle](https://www.youtube.com/watch?v=PNQM-Bsyibg&list=PL2g2h-wyI4SpWK1G3UaxXhzZc6aUFXbvL&index=7)
