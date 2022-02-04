@@ -8,7 +8,7 @@
 
 ## B - Prerequisites
 
-- You should have an [Astra account](http://astra.datastax.com/)
+- You should have an [Astra account](http://astra.datastax.com/). If you don't have one yet, keep reading and we'll show you how to create it.
 
 ## C - Procedure
 
@@ -16,9 +16,15 @@
 
 You can use your `Github`, `Google` accounts or register with an `email`. With the latest make sure to chose a password with minimum 8 characters, containing upper and lowercase letters, at least one number and special character.
 
+> If you already have an Astra account, skip this step, locate and click the "Create Database" button on the left-side navigation bar
+> of your Astra UI, and read next step.
+
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-login.png?raw=true" />
 
 ### ✅ Step 2: Complete the creation form
+
+_As you create a new account, you will be prompted to create a database; you will see the same form if you simply
+hit the "Create database" button in your existing Astra account._
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-create-db-1.png?raw=true" />
 
