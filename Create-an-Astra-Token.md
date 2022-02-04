@@ -28,6 +28,13 @@ On the new page, select `Token Management` in the menu. Then use the `Select Rol
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-create-token-2.png?raw=true" />
 
+<details>
+<summary>
+**Tip**: you can reach the Token Management page directly from the ellipsis menu next to your database in the main Astra dashboard. Expand to see how
+</summary>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra/img/astra-create-token-alt.gif?raw=true" />
+</details>
+
 ### ✅ Step 3: Save the token as a CSV. 
 
 The values of `clientSecret` and `token` will not be shown to you later for security reasons. Do not share those values and never commit them on github.
