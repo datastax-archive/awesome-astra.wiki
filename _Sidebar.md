@@ -9,6 +9,7 @@
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle">Download Secure Connect Bundle</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/How-to-resume-a-database">How to resume a database</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Multi-Regions">Multi Regions</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraStreaming-Topic">Create an Astra Streaming Topic</a>
 </ol>
 </details>
 
