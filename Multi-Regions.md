@@ -1,5 +1,6 @@
-> [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
- | [Astra Reference Documentation on this topic](https://docs.datastax.com/en/astra/docs/db-multi-region.html)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/10/2021`* 
+
+> [Astra Reference Documentation on this topic](https://docs.datastax.com/en/astra/docs/db-multi-region.html)
 
 **📋 On this page**
 - [Overview](#a---overview)
