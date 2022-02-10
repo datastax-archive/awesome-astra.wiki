@@ -1,5 +1,9 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
+- *Last Update `1/31/2021`* 
+- *This article was originally written by **Steven Matisson* on [Datastax JIRA](https://datastax.jira.com/wiki/spaces/TIB/blog/2022/01/26/3284566227/How+to+use+Astra+with+MindsDB)*
+
+
 <img src="https://github.com/mindsdb/mindsdb_native/raw/stable/assets/MindsDBColorPurp@3x.png?raw=true" height="50px" />
 
 This page will go into details about what I had to do to build the project, modify the `cassandra.py` and `scylla_ds.py`, and get mindsdb GUI connected to Astra.
