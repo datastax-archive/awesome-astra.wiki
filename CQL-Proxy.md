@@ -1,6 +1,6 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-> |📘 This content has been retrieved from [Reference Documentation ](https://github.com/datastax/cql-proxy)
+> 📘 This content has been retrieved from [Reference Documentation ](https://github.com/datastax/cql-proxy)
 
 **📋 On this page**
 - [What is the cql-proxy?](#what-is-cqlproxy)
@@ -11,9 +11,11 @@
   - [Run a `cql-proxy` docker image](#run-a-cql-proxy-docker-image)
   - [Use Kubernetes](#use-kubernetes)
 
-## What is `cql-proxy`?
+## A - Overview
 
-![cql-proxy](cql-proxy.png)
+- ### What is `cql-proxy`?
+
+![cql-proxy](https://github.com/datastax/cql-proxy/blob/main/cql-proxy.png?raw=true)
 
 `cql-proxy` is designed to forward your application's CQL traffic to an appropriate database service. It listens on a local address and securely forwards that traffic.
 
@@ -21,7 +23,7 @@
 
 Please give it a try and let us know what you think!
 
-## When to use `cql-proxy`
+- ### When to use `cql-proxy`
 
 The `cql-proxy` sidecar enables unsupported CQL drivers to work with [DataStax Astra][astra]. These drivers include both legacy DataStax [drivers] and community-maintained CQL drivers, such as the [gocql] driver and the [rust-driver].
 
@@ -29,7 +31,7 @@ The `cql-proxy` sidecar enables unsupported CQL drivers to work with [DataStax A
 
 If you're building a new application using DataStax [drivers], `cql-proxy` is not required, as the drivers can communicate directly with Astra. DataStax drivers have excellent support for Astra out-of-the-box, and are well-documented in the [driver-guide] guide. 
 
-## Configuration
+## B - Configuration
 
 Use the `-h` or `--help` flag to display a listing all flags and their corresponding descriptions and environment variables (shown below as items starting with `$`):
 
@@ -58,21 +60,24 @@ docker run -v <your-secure-connect-bundle.zip>:/tmp/scb.zip -p 9042:9042 \
   --rm datastax/cql-proxy:v0.0.4 \
   --bundle /tmp/scb.zip --username <astra-client-id> --password <astra-client-secret>
 ```
-### Using environment variables
+
+- ### Using environment variables
 
 ```sh
 docker run -v <your-secure-connect-bundle.zip>:/tmp/scb.zip -p 9042:9042  \
   --rm datastax/cql-proxy:v0.0.4 \
   -e BUNDLE=/tmp/scb.zip -e USERNAME=<astra-client-id> -e PASSWORD=<astra-client-secret>
 ```
-## Getting started
+
+## C - Getting started
 
 There are three methods for using `cql-proxy`:
 
 - Locally build and run `cql-proxy`
 - Run a docker image that has `cql-proxy` installed
 - Use a Kubernetes container to run `cql-proxy`
-### Locally build and run
+
+- ### ✅ Locally build and run
 
 1. Build `cql-proxy`.
 
@@ -93,7 +98,7 @@ There are three methods for using `cql-proxy`:
       ```sh
       ./cql-proxy --contact-points <cluster node IPs or DNS names>
       ```
-### Run a `cql-proxy` docker image
+- ### ✅ Run a `cql-proxy` docker image
 
 1. Run with your desired database.
 
@@ -115,7 +120,7 @@ There are three methods for using `cql-proxy`:
       ```
   If you wish to have the docker image removed after you are done with it, add `--rm` before the image name `datastax/cql-proxy:v0.0.4 `.
 
-### Use Kubernetes
+- ### ✅ Use Kubernetes
 
 Using Kubernetes with `cql-proxy` requires a number of steps:
 
