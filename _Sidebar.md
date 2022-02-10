@@ -146,6 +146,7 @@
 <details>
 <summary><b>Data Integration</b></summary>
 <ol>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Airflow-with-Astra">Apache Airflow</a>
 <li><a href="#">Apache Spark</a>
 <li><a href="#">Apache Flink</a>
 <li><a href="#">Statio</a>
