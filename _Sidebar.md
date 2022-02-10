@@ -121,7 +121,7 @@
 <li><a href="#">Datagrip</a>
 <li><a href="#">DBeaver</a>
 <li><a href="#">TablePlus</a>
-<li><a href="#">MindDB</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
 </ol>
 </details>
 
