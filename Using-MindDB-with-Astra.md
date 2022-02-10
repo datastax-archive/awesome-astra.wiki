@@ -12,7 +12,7 @@ This page will go into details about what I had to do to build the project, modi
 /root/mindsdb/lib64/python3.6/site-packages/mindsdb_datasources/datasources/scylla_ds.py
 ```
 
-- *Path here is correct.  “lib64” not part of repo, so I put scylla_ds.py in repo so you can see source code here: [github diff])(https://github.com/ds-steven-matison/mindsdb/commit/51d6936d49e0597e47cc7dac24785d2f775f3ea4#diff-9ad8948ab6e9e5fbdfa34873eb019faa3069f62c2297acbb50791ba70af43e9f)*
+- *Path here is correct.  “lib64” not part of repo, so I put scylla_ds.py in repo so you can see source code here: [github diff](https://github.com/ds-steven-matison/mindsdb/commit/51d6936d49e0597e47cc7dac24785d2f775f3ea4#diff-9ad8948ab6e9e5fbdfa34873eb019faa3069f62c2297acbb50791ba70af43e9f)*
 
 ```
 /root/mindsdb/lib64/python3.6/site-packages/mindsdb_datasources/cassandra.py
