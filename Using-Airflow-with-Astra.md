@@ -7,7 +7,7 @@
 - [A - Overview](#a---overview)
 - [B - Prerequisites](#b---prerequisites)
 - [C - Installation](#c---installation)
-- [D - Tips and Tricks](#d---tips-and-tricks)
+- [D - Acknowledgements](#d---acknowledgements)
 
 ## A - Overview
 
@@ -116,6 +116,6 @@ INFO - Done. Returned value was: True
 INFO - Marking task as SUCCESS. dag_id=cass_hooks_tutorial, task_id=check_table_exists, execution_date=20220208T000000, start_date=20220208T195333, end_date=20220208T195334
 ```
 
-## Acknowledgements
+## D - Acknowledgements
 
 Special thanks goes out to Obioma Anomnachi of Anant.  Obi’s [video](https://www.youtube.com/watch?v=h2OCveciEIA) and [GitHub repo](https://github.com/anomnaco/AirflowCassandra) proved quite helpful in building out this tutorial.
