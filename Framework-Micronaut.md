@@ -26,50 +26,79 @@ The [micronaut-cassandra](https://micronaut-projects.github.io/micronaut-cassand
 
 ## C - Configuration
 
-- Micronaut Cassandra configuration using 3x
-- Micronaut Cassandra using 4x, the latest
+> You can find a working sample [here](https://github.com/clun/astra-native-java/tree/main/astra-todo-micronaut)
 
-- [Working Sample](https://github.com/clun/astra-native-java/tree/main/astra-todo-micronaut)
+### ✅ Step 1: Create your project
 
-- [Micronaut Cassandra documentation](https://micronaut-projects.github.io/micronaut-cassandra/latest/guide/)
+- To create a micronaut project and CLI `mn` is provided. You can install it using `sdkman` as describe in the [doc](https://micronaut.io/download/)
 
+```bash
+#Download SDKMan
+curl -s https://get.sdkman.io | bash
 
-## Sample `pom.xml`
+#Setup SDKMan
+source "$HOME/.sdkman/bin/sdkman-init.sh"
+
+#Download Micronaut
+sdk install micronaut
+```
+
+- To generate a new project use `mn create-app` adding the feature cassandra
+
+```bash
+mn create-app astra-todo-micronaut --features cassandra
+```
+
+- Notice that in your `pom.xml` you now have the following
 
 ```xml
 <dependency>
-      <groupId>io.micronaut.cassandra</groupId>
-      <artifactId>micronaut-cassandra</artifactId>
-      <scope>compile</scope>
+   <groupId>io.micronaut.cassandra</groupId>
+   <artifactId>micronaut-cassandra</artifactId>
+   <scope>compile</scope>
 </dependency>
 ```
 
-## Sample Configuration File
+### ✅ Step 2: Setup your project
+
+All configuration of your project will be defined in `application.yaml` in `src/main/resources`. The module is clever enough to **load all properties as if it was the driver configuration file**. 
+
+You can defined multiple profiles and each profile will be identified with key `cassandra.${profile_name}`. There is a `default` profile.  In the following sample file we provide 2 profiles one for local and one for Astra. There is no extra code needed, simply configuration.
 
 ```yaml
-# Astra
 cassandra:
   default:
+    basic:
+      session-keyspace: micronaut
+      contact-points:
+        - "localhost:9042"
+      load-balancing-policy:
+        local-datacenter: datacenter1
+  astra:
     basic:
       request:
         timeout: 5 seconds
         consistency: LOCAL_QUORUM
         page-size: 5000
-      session-keyspace: native_java
+      session-keyspace: micronaut
       cloud:
         secure-connect-bundle: /Users/cedricklunven/Downloads/secure-connect-workshops.zip
     advanced:
       auth-provider:
         class: PlainTextAuthProvider
         username: token
-        password: YOUR_TOKEN
+        password: "AstraCS:blahblahblah"
       connection:
         init-query-timeout: 10 seconds          
         set-keyspace-timeout: 10 seconds
       control-connection.timeout: 10 seconds
 ```
 
-## Sample Code intialize
+### ✅ Step 3: Application Startup 
+
+At startup you may want create the different tables needed for you application. *In Astra you can only create keyspaces from the devops API or the user interface.*.
+
+To enable content at startup simple implement `ApplicationEventListener<ServiceReadyEvent>` as shown below
 
 ```java
 @Singleton
@@ -93,6 +122,29 @@ public class TodoApplicationStartup  implements ApplicationEventListener<Service
             LOGGER.info("+ Table TodoItems created if needed.");
         }
         LOGGER.info("[OK]");
-```        
+    }
+}
+```
+
+### ✅ Step 4: Use Cassandra
+
+To use Cassandra you will reuse the `CqlSession` from the Datastax drivers. You can simply inject it where you needed as [shown in this sample code](https://github.com/clun/astra-native-java/blob/main/astra-todo-micronaut/src/main/java/com/datastaxdev/todo/TodoRestController.java)
+
+```java
+@Validated
+@Controller("/api/v1")
+public class TodoRestController {
+    
+    /** Logger for our Client. */
+    private static final Logger LOGGER = LoggerFactory.getLogger(TodoRestController.class);
+    
+    /** CqlSession initialized from application.yaml */
+    @Inject
+    private CqlSession cqlSession;
+```
+
+Happy coding.
+
+
 
 
