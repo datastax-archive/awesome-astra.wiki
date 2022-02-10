@@ -1,4 +1,4 @@
-[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/10/2021`* 
 
 > 📘 This content has been retrieved from [Astra Reference Documentation ](https://docs.datastax.com/en/astra/docs/connecting-to-databases-using-standalone-cqlsh.html)
 
