@@ -6,7 +6,7 @@
 **📋 On this page**
 - [A - Overview](#a---overview)
 - [B - Prerequisites](#b---prerequisites)
-- [C - Configuration](#c---configuration)
+- [C - Configuration over CQL with Datastax Drivers](#c---configuration)
 
 ## A - Overview
 
