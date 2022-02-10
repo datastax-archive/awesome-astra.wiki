@@ -93,6 +93,7 @@ design-tools/data-integration/lib/CassandraJDBC42.jar: Java archive data (JAR)
 ```
 jdbc:cassandra://;AuthMech=2;TunableConsistency=6;SecureConnectionBundlePath=/path/to/secure-connect-pentaho.zip
 ```
+6. Set the Custom driver class name field to `com.simba.cassandra.jdbc42.Driver.`
 
 7. In the **Username** field, enter the string `token`.
 8. In the **Password** field, paste the value of the token you created in the Prerequisites section above. The token looks like `AstraCS:AbC...XYz:123...edf0`
