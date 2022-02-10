@@ -38,23 +38,13 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-csharp.png?raw=true" height="130px" width="150px"/>
 </a>
 
-### 📦 Tools
+### 📦 Technologies
 
-<table><tr><td>
- <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">
- <p align="center">
-  <b>Connect Pentaho to Astra</b></p>
- <p align="center">
-  <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/pentaho.jpeg?raw=true" height="150px" width="200px"/>
- </p>
- <p align="center">
-  <img src="https://dabuttonfactory.com/button.png?t=HowTo&f=Roboto-Bold&ts=16&tc=fff&hp=15&vp=10&c=8&bgt=unicolored&bgc=043a5f&shs=1&shc=444&sho=s" />
-  </p>
-  </a>
-</td>
-<td>&nbsp;</td>
-</tr>
-</table>
+- **[CqlProxy](https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy)**: cql-proxy is designed to forward your application's CQL traffic to an appropriate database service. It listens on a local address and securely forwards that traffic. 
+
+- **[MindDB](https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra)**:MindsDB enables you to use ML predictions in your database using SQL.
+
+- **[Pentaho](https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration)**: Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
 
 
 
