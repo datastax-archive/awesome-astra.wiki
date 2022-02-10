@@ -13,7 +13,7 @@
 
 ## A - Overview
 
-- ### What is `cql-proxy`?
+### 📘 What is `cql-proxy`?
 
 ![cql-proxy](https://github.com/datastax/cql-proxy/blob/main/cql-proxy.png?raw=true)
 
@@ -23,7 +23,7 @@
 
 Please give it a try and let us know what you think!
 
-- ### When to use `cql-proxy`
+### 📘 When to use `cql-proxy`
 
 The `cql-proxy` sidecar enables unsupported CQL drivers to work with [DataStax Astra][astra]. These drivers include both legacy DataStax [drivers] and community-maintained CQL drivers, such as the [gocql] driver and the [rust-driver].
 
@@ -53,7 +53,8 @@ Flags:
 ```
 
 To pass configuration to `cql-proxy`, either command-line flags or environment variables can be used. Using the `docker` method as an example, the follwing samples show how username, password and bundle are defined with each method.
-### Using flags
+
+### 📘 Using flags
 
 ```sh
 docker run -v <your-secure-connect-bundle.zip>:/tmp/scb.zip -p 9042:9042 \
@@ -61,7 +62,7 @@ docker run -v <your-secure-connect-bundle.zip>:/tmp/scb.zip -p 9042:9042 \
   --bundle /tmp/scb.zip --username <astra-client-id> --password <astra-client-secret>
 ```
 
-- ### Using environment variables
+### 📘 Using environment variables
 
 ```sh
 docker run -v <your-secure-connect-bundle.zip>:/tmp/scb.zip -p 9042:9042  \
@@ -77,7 +78,7 @@ There are three methods for using `cql-proxy`:
 - Run a docker image that has `cql-proxy` installed
 - Use a Kubernetes container to run `cql-proxy`
 
-- ### ✅ Locally build and run
+### ✅ Locally build and run
 
 1. Build `cql-proxy`.
 
@@ -98,7 +99,7 @@ There are three methods for using `cql-proxy`:
       ```sh
       ./cql-proxy --contact-points <cluster node IPs or DNS names>
       ```
-- ### ✅ Run a `cql-proxy` docker image
+### ✅ Run a `cql-proxy` docker image
 
 1. Run with your desired database.
 
@@ -120,7 +121,7 @@ There are three methods for using `cql-proxy`:
       ```
   If you wish to have the docker image removed after you are done with it, add `--rm` before the image name `datastax/cql-proxy:v0.0.4 `.
 
-- ### ✅ Use Kubernetes
+### ✅ Use Kubernetes
 
 Using Kubernetes with `cql-proxy` requires a number of steps:
 
