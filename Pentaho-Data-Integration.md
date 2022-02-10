@@ -1,7 +1,7 @@
 [🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
 
 
-- *Last Update `1/31/2021`* 
+- *Last Update `1/31/2022`* 
 - *This article was originally written by **Erick Ramirez** on [Community.datastax.com](https://community.datastax.com/articles/12289/how-to-connect-to-astra-db-from-pentaho-data-integ.html)*
 
 
