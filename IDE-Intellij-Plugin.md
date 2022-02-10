@@ -1,18 +1,29 @@
-# DataStax Astra DB Explorer
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-*[Astra DB Explorer Plugin webpage](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer)*
+> 📘 This content has been retrieved from [Reference Documentation ](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer)
 
-*[Astra DB Explorer Installation Page](https://github.com/datastax/astra-ide-plugin/wiki/Getting-Started)*
+**📋 On this page**
+- [A - Overview](#a---overview)
+- [B - Prerequisites](#b---prerequisites)
+- [C - Installation Guide](#c---installation-guide)
+
+## A - Overview
+
+<img src="https://plugins.jetbrains.com/files/17013/screenshot_8180f398-3612-4990-9d5b-d1b3917c40fc" height="200px"/>
+
+<img src="https://plugins.jetbrains.com/files/17013/screenshot_04795b62-5479-42c8-b97d-04f0d5459e19" height="200px"/>
 
 Astra DB is a serverless NoSQL database as a service, built on Apache Cassandra (tm). Navigate, insert and edit data in your Astra DB without coding, directly in your favorite JetBrains IDE using this plugin from DataStax. This plugin also works with open source Apache Cassandra 4.0 once a Stargate Data API gateway has been configured.
 
-## Prerequisites
+## B - Prerequisites
 
 - Having an Astra Account and running Instance
 - Having an Astra Token
 - Download either Community or ultimate edition of intelliJ from [Download Page](https://www.jetbrains.com/idea/download/?fromIDE=#section=mac)
 
-## Installation Guide
+## C - Installation Guide
+
+*[Astra DB Explorer Installation Page](https://github.com/datastax/astra-ide-plugin/wiki/Getting-Started)*
 
 
 - Open the plugin panel and search for `astra`
