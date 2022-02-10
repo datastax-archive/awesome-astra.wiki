@@ -130,36 +130,36 @@ Using Kubernetes with `cql-proxy` requires a number of steps:
 
 1. Generate a token following the Astra [instructions](https://docs.datastax.com/en/astra/docs/manage-application-tokens.html#_create_application_token). This step will display your Client ID, Client Secret, and Token; make sure you download the information for the next steps. Store the secure bundle in `/tmp/scb.zip` to match the example below.
 
-2. Create `cql-proxy.yaml`. You'll need to add three sets of information: arguments, volume mounts, and volumes.
+2. **Create `cql-proxy.yaml`.** You'll need to add three sets of information: arguments, volume mounts, and volumes.
 
- - Argument: Modify the local bundle location, username and password, using the client ID and client secret obtained in the last step to the container argument.   
+ - **Argument:** Modify the local bundle location, username and password, using the client ID and client secret obtained in the last step to the container argument.   
 
       ```
       command: ["./cql-proxy"]
       args: ["--bundle=/tmp/scb.zip","--username=Client ID","--password=Client Secret"]
       ```
 
-- Volume mounts: Modify `/tmp/` as a volume mount as required.
+- **Volume mounts:** Modify `/tmp/` as a volume mount as required.
 
       volumeMounts:
         - name: my-cm-vol
         mountPath: /tmp/
  
 
-- Volume: Modify the `configMap` filename as required. In this example, it is named `cql-proxy-configmap`. Use the same name for the `volumes` that you used for the `volumeMounts`. 
+- **Volume:** Modify the `configMap` filename as required. In this example, it is named `cql-proxy-configmap`. Use the same name for the `volumes` that you used for the `volumeMounts`. 
 
       volumes:
         - name: my-cm-vol
           configMap:
             name: cql-proxy-configmap        
     
-3. Create a configmap. Use the same secure bundle that was specified in the `cql-proxy.yaml`.
+3. **Create a configmap.** Use the same secure bundle that was specified in the `cql-proxy.yaml`.
       
       ```sh
       kubectl create configmap cql-proxy-configmap --from-file /tmp/scb.zip 
       ```
 
-4. Check the configmap that was created. 
+4. Check the **configmap** that was created. 
 
     ```sh
     kubectl describe configmap config
@@ -177,7 +177,7 @@ Using Kubernetes with `cql-proxy` requires a number of steps:
       scb.zip: 12311 bytes
     ```
 
-5. Create a Kubernetes deployment with the YAML file you created:
+5. Create a Kubernetes **deployment** with the YAML file you created:
 
      ```sh
      kubectl create -f cql-proxy.yaml
@@ -196,8 +196,3 @@ Using Kubernetes with `cql-proxy` requires a number of steps:
 [cassandra]: https://cassandra.apache.org/
 [dse]: https://www.datastax.com/products/datastax-enterprise
 [instructions]: https://docs.datastax.com/en/astra/docs/manage-application-tokens.html
-
-
-
-
-- [source](https://datastax.jira.com/wiki/spaces/TIB/blog/2021/10/06/3142942723/CQL+PROXY+with+Kubernetes+for+Astra+DB)
