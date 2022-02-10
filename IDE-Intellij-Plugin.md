@@ -17,14 +17,14 @@ Astra DB is a serverless NoSQL database as a service, built on Apache Cassandra 
 
 ## B - Prerequisites
 
-- Having an Astra Account and running Instance
-- Having an Astra Token
-- Download either Community or ultimate edition of intelliJ from [Download Page](https://www.jetbrains.com/idea/download/?fromIDE=#section=mac)
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+- You should download either Community or ultimate edition of intelliJ from [Download Page](https://www.jetbrains.com/idea/download/?fromIDE=#section=mac)
 
 ## C - Installation Guide
 
-*[Astra DB Explorer Installation Page](https://github.com/datastax/astra-ide-plugin/wiki/Getting-Started)*
-
+> *[Astra DB Explorer Installation Page](https://github.com/datastax/astra-ide-plugin/wiki/Getting-Started)*
 
 - Open the plugin panel and search for `astra`
 
