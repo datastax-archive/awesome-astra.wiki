@@ -1,4 +1,4 @@
-[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Stefano Lottini**, Last Update `2/7/2021`* 
 
 > [Reference documentation](https://docs.datastax.com/en/astra-streaming/docs/astream-quick-start.html)
 
