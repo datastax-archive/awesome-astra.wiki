@@ -38,7 +38,7 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-csharp.png?raw=true" height="130px" width="150px"/>
 </a>
 
-### 📦 Technologies
+### 📦 Using Astra with...
 
 - **[CqlProxy](https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy)**: cql-proxy is designed to forward your application's CQL traffic to an appropriate database service. It listens on a local address and securely forwards that traffic. 
 
