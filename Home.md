@@ -48,6 +48,8 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 - **[IntelliJ IDEA](https://github.com/datastaxdevs/awesome-astra/wiki/IDE-Intellij-Plugin)**: The Capable & Ergonomic Java IDE by JetBrains
 
+- **[Micronaut](https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Micronaut)**: Micronaut is a modern, JVM-based, full stack Java framework designed for building modular, easily testable JVM applications with support for Java, Kotlin, and Groovy. Micronaut is developed by the creators of the Grails framework and takes inspiration from lessons learnt over the years building real-world applications from monoliths to microservices using Spring, Spring Boot and Grails.
+
 - **[MindDB](https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra)**:MindsDB enables you to use ML predictions in your database using SQL.
 
 - **[Pentaho Data Integration](https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration)**: Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
