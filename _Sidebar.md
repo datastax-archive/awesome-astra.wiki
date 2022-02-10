@@ -16,13 +16,13 @@
 <details>
 <summary><b>DB Tools</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Document">Api Document</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-GraphQL">Api GraphQL</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Grpc">Api gRPC</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest">Api REST </a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Document">Api Document 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-GraphQL">Api GraphQL 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Grpc">Api gRPC 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest">Api REST 🚧</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Terraform Provider">Terraform Provider</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Terraform Provider">Terraform Provider 🚧</a>
 </ol>
 </details>
 
@@ -30,9 +30,9 @@
 <details>
 <summary><b>Data Loading</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Astra-Data-Loader">Astra Data Loader</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra">DS Bulk</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-NoSQLBench-with-Astra">NoSQL Bench</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Astra-Data-Loader">Astra Data Loader 🚧 </a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra">DS Bulk 🚧 </a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-NoSQLBench-with-Astra">NoSQL Bench 🚧</a>
 </ol>
 </details>
 
@@ -41,65 +41,65 @@
 <details>
 <summary><b>JAVA</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Java">Overview</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Java">Overview 🚧</a>
 <li><a href="https://github.com/datastax/astra-sdk-java/wiki">Astra SDK</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Micronaut">Micronaut</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Spring">Spring</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Quarkus">Quarkus</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Spring">Spring 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Quarkus">Quarkus 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Python</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Python">Overview</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Python">Overview 🚧</a>
 <li><a href="https://github.com/datastax/astrapy">Python SDK</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Django">Django</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Fast-Api">Fast Api</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Flask">Flask</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-SQlAlchemy">SQlAlchemy</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Django">Django 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Fast-Api">Fast Api 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Flask">Flask 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-SQlAlchemy">SQlAlchemy 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Javascript</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Javascript">Overview</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Javascript">Overview 🚧</a>
 <li><a href="https://github.com/datastax/astrajs">Javascript SDK</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Netlify">Netlify</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-React">React</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Netlify">Netlify 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-React">React 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Go</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Go">Overview</a>
-<li><a href="#">gRPC Client</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Go">Overview 🚧</a>
+<li><a href="#">gRPC Client 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Scala</b></summary>
 <ol>
-<li><a href="#">Lagom</a>
-<li><a href="#">Akka</a>
-<li><a href="#">Spark</a>
+<li><a href="#">Lagom 🚧</a>
+<li><a href="#">Akka 🚧</a>
+<li><a href="#">Spark 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>C#</b></summary>
 <ol>
-<li><a href="#">CQL Drivers</a>
-<li><a href="#">gRPC Client</a>
+<li><a href="#">CQL Drivers 🚧</a>
+<li><a href="#">gRPC Client 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Rust</b></summary>
 <ol>
-<li><a href="#">gRPC Client</a>
+<li><a href="#">gRPC Client 🚧</a>
 </ol>
 </details>
 
@@ -109,18 +109,18 @@
 <summary><b>Developers IDE</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/IDE-Intellij-Plugin">IntelliJ</a>
-<li><a href="#">VSCode</a>
-<li><a href="#">Gitpod</a>
+<li><a href="#">VSCode 🚧</a>
+<li><a href="#">Gitpod 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Clients JDBC/ODBC</b></summary>
 <ol>
-<li><a href="#">Tableau Software</a>
-<li><a href="#">Datagrip</a>
-<li><a href="#">DBeaver</a>
-<li><a href="#">TablePlus</a>
+<li><a href="#">Tableau Software 🚧 </a>
+<li><a href="#">Datagrip 🚧</a>
+<li><a href="#">DBeaver 🚧</a>
+<li><a href="#">TablePlus 🚧</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
 </ol>
 </details>
@@ -128,18 +128,18 @@
 <details>
 <summary><b>NoteBooks</b></summary>
 <ol>
-<li><a href="#">Jupyter Notebook</a>
-<li><a href="#">DataStax Studio</a>
-<li><a href="#">Apache Zeppelin</a>
+<li><a href="#">Jupyter Notebook 🚧</a>
+<li><a href="#">DataStax Studio 🚧</a>
+<li><a href="#">Apache Zeppelin 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Modelisation</b></summary>
 <ol>
-<li><a href="#">Jupyter Notebook</a>
-<li><a href="#">DataStax Studio</a>
-<li><a href="Using Apache Zeppelin with Astra">Apache Zeppelin</a>
+<li><a href="#">Jupyter Notebook 🚧</a>
+<li><a href="#">DataStax Studio 🚧</a>
+<li><a href="Using Apache Zeppelin with Astra">Apache Zeppelin 🚧</a>
 </ol>
 </details>
 
@@ -147,20 +147,20 @@
 <summary><b>Data Integration</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Airflow-with-Astra">Apache Airflow</a>
-<li><a href="#">Apache Spark</a>
-<li><a href="#">Apache Flink</a>
-<li><a href="#">Statio</a>
+<li><a href="#">Apache Spark 🚧</a>
+<li><a href="#">Apache Flink 🚧</a>
+<li><a href="#">Apache Nifi 🚧</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">Pentaho Data Integration</a>
-<li><a href="#">Temporal</a>
+<li><a href="#">Temporal 🚧</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Databases</b></summary>
 <ol>
-<li><a href="#">Janus Graph</a>
-<li><a href="#">KairosDB</a>
-<li><a href="#">Warp10</a>
+<li><a href="#">Janus Graph 🚧</a>
+<li><a href="#">KairosDB 🚧</a>
+<li><a href="#">Warp10 🚧</a>
 </ol>
 </details>
 
