@@ -42,6 +42,8 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 - **[CqlProxy](https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy)**: cql-proxy is designed to forward your application's CQL traffic to an appropriate database service. It listens on a local address and securely forwards that traffic. 
 
+- **[CqlSH](https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell)**: the standalone CQLSH client is a separate, lightweight tool you can use to interact with your database.
+
 - **[IntelliJ IDEA](https://github.com/datastaxdevs/awesome-astra/wiki/IDE-Intellij-Plugin)**: The Capable & Ergonomic Java IDE by JetBrains
 
 - **[MindDB](https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra)**:MindsDB enables you to use ML predictions in your database using SQL.
