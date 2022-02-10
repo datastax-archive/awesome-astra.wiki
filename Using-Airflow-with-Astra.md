@@ -1,6 +1,6 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-- *Last Update `2/10/2021`* 
+- *Last Update `2/10/2022`* 
 - *This article was written by **Aaron Ploetz***
 
 **📋 On this page**
