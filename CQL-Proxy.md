@@ -1,9 +1,8 @@
-# cql-proxy
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-> [Reference Documentation](https://github.com/datastax/cql-proxy)
+> |📘 This content has been retrieved from [Reference Documentation ](https://github.com/datastax/cql-proxy)
 
-## Table of Contents
-
+**📋 On this page**
 - [What is the cql-proxy?](#what-is-cqlproxy)
 - [When to use cql-proxy](#when-to-use-cql-proxy)
 - [Configuration](#configuration)
@@ -21,6 +20,7 @@
 **Warning**: `cql-proxy` in its current state works well, and you should give it a try. However, it is still under development, so things might break or change. 
 
 Please give it a try and let us know what you think!
+
 ## When to use `cql-proxy`
 
 The `cql-proxy` sidecar enables unsupported CQL drivers to work with [DataStax Astra][astra]. These drivers include both legacy DataStax [drivers] and community-maintained CQL drivers, such as the [gocql] driver and the [rust-driver].
