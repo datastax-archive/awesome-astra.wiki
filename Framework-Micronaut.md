@@ -1,9 +1,7 @@
-[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/10/2021`* 
 
 > This guide was built base on the [Micronaut Cassandra Guide](https://micronaut-projects.github.io/micronaut-cassandra/latest/guide/)
 
-- *Last Update `2/10/2021`* 
-- *This article was written by **Cedrick Lunven***
 
 **📋 On this page**
 - [A - Overview](#a---overview)
