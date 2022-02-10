@@ -1,4 +1,4 @@
-[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/10/2021`* 
 
 > The Astra token creation procedure is also described in the [reference documentation](https://docs.datastax.com/en/astra/docs/manage-application-tokens.html)
 
