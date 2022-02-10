@@ -16,12 +16,12 @@
 <details>
 <summary><b>DB Tools</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest">Api REST </a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Document">Api Document</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-GraphQL">Api GraphQL</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Grpc">Api gRPC</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest">Api REST </a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Terraform Provider">Terraform Provider</a>
 </ol>
 </details>
