@@ -74,7 +74,7 @@
 <details>
 <summary><b>Go</b></summary>
 <ol>
-<li><a href="#">CQL Drivers</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Go">Overview</a>
 <li><a href="#">gRPC Client</a>
 </ol>
 </details>
