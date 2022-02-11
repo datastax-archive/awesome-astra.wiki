@@ -23,7 +23,7 @@ This article assumes you have a running installation of Tableplus on your laptop
 
 
 ## C - Installation and Setup
-**Note:** For simplicity, place your secure connect bundle in an accessible directory (`/path/to/scb`)
+**Note:** For simplicity, the secure connect bundle has been placed in `/path/to/scb`
 
 ### ✅ Step 1: DB Information
 
