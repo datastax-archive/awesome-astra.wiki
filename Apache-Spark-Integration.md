@@ -4,7 +4,7 @@
 - *Last Update `2/10/2022`* 
 - *This article includes information that was originally written by **Arpan Patel** on [Anant Github](https://github.com/Anant/example-Apache-Spark-and-DataStax-Astra/blob/main/Connect/README.md) and Astra DataStax*
 
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/apache-spark/jmg/Apache_Spark_logo.png" height="180px" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/apache-spark/img/Apache_Spark_logo.png" height="180px" />
 
 
 ## A - Overview
