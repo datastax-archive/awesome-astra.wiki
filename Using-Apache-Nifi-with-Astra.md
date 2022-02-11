@@ -1,12 +1,11 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/11/2022`* 
 
-> This guide was built based on the [Steven Matison Blogpost](https://ds-steven-matison.github.io/astra/nifi/)
-
+> This is an adaptation of the [Steven Matison Blogpost](https://ds-steven-matison.github.io/astra/nifi/)
 
 **📋 On this page**
 - [A - Overview](#a---overview)
 - [B - Prerequisites](#b---prerequisites)
-- [C - Log Ingestion to Astra with Stargate Document Api](#c---configuration)
+- [C - Log Ingestion to Astra with Stargate Document Api](#c---log-ingestion-to-astra-with-nifi)
 
 ## A - Overview
 
@@ -29,7 +28,11 @@ You can also use native [NiFi Cassandra Processors](https://nifi.apache.org/docs
 
 ## B - Prerequisites
 
-TODO
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+- You should install a `Java JDK 1.8+` and [Apache Maven](https://maven.apache.org/)
+- [Download and install Apache Nifi](https://nifi.apache.org/docs/nifi-docs/html/getting-started.html#downloading-and-installing-nifi)
 
 ## C - Log Ingestion to Astra with NiFi
 
@@ -99,11 +102,13 @@ And the output of the JSON Writer is as follows:
 - For portability of the log data flow template, the SSL Context Service is duplicated. You can adjust your flow to use a single context service at the root canvas level.
 - Some of the NiFi Variables from above template are referenced in this template. Adjust your flow accordingly with root level variables or import this template into same Process Group above.
 
-### ✅ Step 3 : Verify Log Data With Datastax Studio
+### ✅ Step 3 : Verify Log Data With Cql Console
 
 Login to the Astra and navigate to your Cql Consoe and execute the following query:
 
+```sql
 select count(*) FROM apache_log;
+```
 
 ⚠️  For this demo it is not important to look at the data, only important to verify results are in Astra. In future updates I will go into Postman and show how to access the data in a meaningful manner. For now, let us just bask in the glory of being able to ingest log data to cassandra without data modeling. :muscle: :collision: :muscle:
 
