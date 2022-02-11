@@ -42,6 +42,8 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 - **[Apache Airflow](https://github.com/datastaxdevs/awesome-astra/wiki/Using-Airflow-with-Astra)**: Apache Airflow is an open source workflow management system. It provides components which allow engineers to build data pipelines between different systems
 
+- **[Apache Nifi](https://github.com/datastaxdevs/awesome-astra/wiki/Using-Apache-Nifi-with-Astra)**: NiFi was built to automate the flow of data between systems. While the term 'dataflow' is used in a variety of contexts, we use it here to mean the automated and managed flow of information between systems.
+
 - **[Cql Proxy](https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy)**: cql-proxy is designed to forward your application's CQL traffic to an appropriate database service. It listens on a local address and securely forwards that traffic. 
 
 - **[Cql Shell](https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell)**: the standalone CQLSH client is a separate, lightweight tool you can use to interact with your database.
