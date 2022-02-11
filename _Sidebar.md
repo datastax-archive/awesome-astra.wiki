@@ -154,7 +154,7 @@
 <li><a href="#">Temporal 🚧</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
-<li><a href="#">JanusGraph 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/JanusGraph">JanusGraph</a>
 </ol>
 </details>
 
