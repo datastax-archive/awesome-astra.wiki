@@ -148,7 +148,7 @@
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Airflow-with-Astra">Apache Airflow</a>
 <li><a href="#">Apache Flink 🚧</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Apache-Nifi-with-Astra">Apache Nifi 🚧/a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Apache-Nifi-with-Astra">Apache Nifi</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Apache-Spark-Integration">Apache Spark 🚧</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">Pentaho Data Integration</a>
 <li><a href="#">Temporal 🚧</a>
