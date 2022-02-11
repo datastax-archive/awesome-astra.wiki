@@ -23,7 +23,7 @@ This article assumes you have installed DBeaver Community Edition on your laptop
 
 
 ## C - Installation and Setup
-These steps assume you will be using Apache Spark in local mode. For help using Spark cluster mode click the chat button on the bottom of the screen.
+
 ### ✅ Step 1: JDBC Driver 
 
 Download the JDBC driver from the DataStax website:
