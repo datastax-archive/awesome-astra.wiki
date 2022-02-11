@@ -152,6 +152,9 @@
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Apache-Spark-Integration">Apache Spark</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">Pentaho Data Integration</a>
 <li><a href="#">Temporal 🚧</a>
+<li><a href="#">DBeaver 🚧</a>
+<li><a href="#">TablePlus 🚧</a>
+<li><a href="#">JanusGraph 🚧</a>
 </ol>
 </details>
 
