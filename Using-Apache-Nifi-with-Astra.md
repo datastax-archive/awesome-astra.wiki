@@ -33,6 +33,7 @@ You can also use native [NiFi Cassandra Processors](https://nifi.apache.org/docs
 - You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
 - You should install a `Java JDK 1.8+` and [Apache Maven](https://maven.apache.org/)
 - [Download and install Apache Nifi](https://nifi.apache.org/docs/nifi-docs/html/getting-started.html#downloading-and-installing-nifi)
+- You should add `invokeHttp` and `Cassandra` [processors](https://nifi.apache.org/docs/nifi-docs/html/getting-started.html#adding-a-processor)
 
 ## C - Log Ingestion to Astra with NiFi
 
