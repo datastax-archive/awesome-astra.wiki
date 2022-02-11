@@ -31,7 +31,8 @@ These steps assume you will be using Apache Spark in local mode. For help using 
 
 3. Append the following lines at the end of a file called `$SPARK_HOME/conf/spark-defaults.conf` (you may be able to find a template under $SPARK_HOME/conf directory), and replace the second column (value) with the first four lines:
 
-```spark.files $SECURE_CONNECT_BUNDLE_FILE_PATH/secure-connect-astraiscool.zip
+```ini
+spark.files $SECURE_CONNECT_BUNDLE_FILE_PATH/secure-connect-astraiscool.zip
 spark.cassandra.connection.config.cloud.path secure-connect-astraiscool.zip
 spark.cassandra.auth.username <<CLIENT ID>>
 spark.cassandra.auth.password <<CLIENT SECRET>>
@@ -39,14 +40,14 @@ spark.dse.continuousPagingEnabled false
 ```
 
 4. Launch spark-shell and enter the following scala commands:
-```
+```scala
 import com.datastax.spark.connector._
 import org.apache.spark.sql.cassandra._
 spark.read.cassandraFormat("tables", "system_schema").load().count()
 ```
 
 **You should expect to see the following output:**
-```
+```bash
 $ bin/spark-shell
 Using Spark's default log4j profile: org/apache/spark/log4j-defaults.properties
 Setting default log level to "WARN".
