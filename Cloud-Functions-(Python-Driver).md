@@ -30,13 +30,13 @@
 1. Go to [the Secret Manager page](https://console.cloud.google.com/security/secret-manager), select a project that has Secret Manager and Cloud Functions enabled, and click **Create secret**.
 2. Give a **Name** to the secret and upload the secure connect bundle file as a **Secret value**. (See the **Prerequisites** section above if you need to download your secure connect bundle.) Optionally, customize other secret management settings.
 
-<img src="img/create-secret.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/create-secret.png" />
 
 3. Click **Create secret**.
 
 4. On [the Secret Manager page](https://console.cloud.google.com/security/secret-manager), find the newly created secret.
 
-<img src="img/secret-manager.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/secret-manager.png" />
 
 
 
@@ -55,13 +55,13 @@
 - `ASTRA_DB_CLIENT_ID`: A **Client ID** is generated together with an application token (see the **Prerequisites** section above).
 - `ASTRA_DB_CLIENT_SECRET`: A **Client secret** is generated together with an application token (see the **Prerequisites** section above).
 
-<img src="img/runtime.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/runtime.png" />
 
 Note that, for better security, you can alternatively use the [Secret Manager](https://console.cloud.google.com/security/secret-manager) service to store and manage a client secret. A secret can then be similarly exposed as an environment variable. The settings can be found under the **Runtime, build, connections and security settings** section, the **Security** tab, and the **Secrets** field. 
 
 6. Under the **Runtime, build, connections and security settings** section and the **Security**, click **Reference a secret**. Select the previously created **Secret** with the secure connect bundle file, **Grant** the service account access to the secret, if needed, use **Mounted as volume** in the **Reference method** field, and enter **secrets** in the **Mount path** field.
 
-<img src="img/reference-secret.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/reference-secret.png" />
 
 Notice the final **Path** that should be used to access the secure connect bundle in the function code.
 
@@ -75,7 +75,7 @@ Notice the final **Path** that should be used to access the secure connect bundl
 
 11. Add [**cassandra-driver**](https://github.com/datastax/python-driver), a Python client library for Apache Cassandra, DataStax Astra DB and DataStax Enterprise, to the `requirements.txt` file.
 
-<img src="img/requirements_txt.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/requirements_txt.png" />
 
 12. Replace the `main.py` content with:
 
@@ -106,7 +106,7 @@ def query_astra_db(request):
     print ('Success')
 ```
 
-<img src="img/main_py.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/main_py.png" />
 
 You can learn more about the code above by reading the [**cassandra-driver**](https://github.com/datastax/python-driver) documentation.
 
@@ -117,17 +117,17 @@ You can learn more about the code above by reading the [**cassandra-driver**](ht
 
 2. On the Cloud Functions Overview page, find the newly deployed function.
 
-<img src="img/deploy.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/deploy.png" />
 
 ### ✅ Step 4: Test the function.
 
 1. Under **Actions**, select **Test function**.
 
-<img src="img/test-function.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/test-function.png" />
 
 2. On the testing page, click **Test the function** and observe the output.
 
-<img src="img/test-results.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/test-results.png" />
 
 Notice the CQL version output **3.4.5** and status code **200**.
 
@@ -135,7 +135,7 @@ Notice the CQL version output **3.4.5** and status code **200**.
 
 You can further explore the log history by either clicking on the **Logs** tab or the **View all logs** link that opens **Logs Explorer**.
 
-<img src="img/logs.png" />
-<img src="img/logs-explorer.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/logs.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/logs-explorer.png" />
 
 
