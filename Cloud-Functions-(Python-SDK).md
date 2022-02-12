@@ -23,7 +23,7 @@
 2. Under the **Basics** section, specify preferred **Function name** and **Region**.
 3. Under the **Trigger** section, select **HTTP**, **Allow unauthenticated invocations**, and **Require HTTPS**.
 
-<img src="img/basics.png" />
+![image](https://user-images.githubusercontent.com/7227373/153692556-2fe625fe-2d42-438e-887d-eba4ce31158c.png)
 
 4. Click **Save**.
 
