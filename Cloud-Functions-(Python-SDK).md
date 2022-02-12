@@ -5,7 +5,7 @@
 **📋 On this page**
 - [A - Overview](#a---overview)
 - [B - Prerequisites](#b---prerequisites)
-- [C - Creating a Google Cloud Function to Access Astra DB using Python SDK and Cloud Console](#c---creating)
+- [C - Creating a Google Cloud Function to Access Astra DB using Python SDK and Cloud Console](#C---Creating-a-Google-Cloud-Function-to-Access-Astra-DB-using-Python-SDK-and-Cloud-Console)
 
 ## A - Overview
 
