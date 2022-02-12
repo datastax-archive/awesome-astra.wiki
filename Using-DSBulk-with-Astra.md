@@ -1,7 +1,8 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/12/2022`* 
 
-> [Reference documentation](https://docs.datastax.com/en/astra/docs/loading-and-unloading-data-with-datastax-bulk-loader.html)
-> [Reference documentation with Astra](https://docs.datastax.com/en/astra/docs/gs-db-dsbulk.html)
+> [Reference documentation](https://docs.datastax.com/en/dsbulk/doc/)
+
+> [Reference documentation with Astra](https://docs.datastax.com/en/astra/docs/loading-and-unloading-data-with-datastax-bulk-loader.html)
 
 **📋 On this page**
 - [A - Overview](#a---overview)
