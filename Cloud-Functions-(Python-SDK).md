@@ -1,5 +1,6 @@
 # Connecting to Astra DB from a Google Cloud Function using Python SDK and Cloud Console
 
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Artem Chebotko*** 
 
 ## Overview
 
