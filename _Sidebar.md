@@ -119,8 +119,8 @@
 <ol>
 <li><a href="#">Tableau Software 🚧 </a>
 <li><a href="#">Datagrip 🚧</a>
-<li><a href="#">DBeaver 🚧</a>
-<li><a href="#">TablePlus 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
 </ol>
 </details>
@@ -152,16 +152,13 @@
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Apache-Spark-Integration">Apache Spark</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration">Pentaho Data Integration</a>
 <li><a href="#">Temporal 🚧</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/JanusGraph">JanusGraph</a>
 </ol>
 </details>
 
 <details>
 <summary><b>Databases</b></summary>
 <ol>
-<li><a href="#">Janus Graph 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/JanusGraph">JanusGraph</a>
 <li><a href="#">KairosDB 🚧</a>
 <li><a href="#">Warp10 🚧</a>
 </ol>
