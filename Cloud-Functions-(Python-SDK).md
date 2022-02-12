@@ -2,21 +2,26 @@
 
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Artem Chebotko*** 
 
-## Overview
+**📋 On this page**
+- [A - Overview](#a---overview)
+- [B - Prerequisites](#b---prerequisites)
+- [C - Creating a Google Cloud Function to Access Astra DB using Python SDK and Cloud Console](#c---creating)
+
+## A - Overview
 
 [Cloud Functions](https://cloud.google.com/functions) is Google's function-as-a-service offering that provides a serverless execution environment for your code. Cloud Functions are commonly used to:
 - Extend Astra DB with additional data processing capabilities, such as aggregating, summarizing and validating data periodically;
 - Connect Astra DB with other cloud services into data pipelines that move, process and analyze data.
 
 
-## Prerequisites
+## B - Prerequisites
 
 - [Create an Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
 - [Create an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
 - Optionally, if you are new to Cloud Functions, practice [creating a simpler function](https://cloud.google.com/functions/docs/quickstart-python) first
 
 
-## Creating a Google Cloud Function to Access Astra DB using Python SDK and Cloud Console
+## C - Creating a Google Cloud Function to Access Astra DB using Python SDK and Cloud Console
 
 ### ✅ Step 1: Create a function.
 
