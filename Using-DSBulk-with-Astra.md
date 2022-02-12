@@ -18,9 +18,20 @@ The DataStax Bulk Loader tool (DSBulk) is a unified tool for loading into and un
 
 Out of the box, DSBulk provides the ability to:
 
-- Load (import) large amounts of data into the database efficiently and reliably;
-- Unload (export) large amounts of data from the database efficiently and reliably;
-- Count elements in a database table: how many rows in total, how many rows per replica and per token range, and how many rows in the top N largest partitions.
+- **Load (import)** large amounts of data into the database efficiently and reliably;
+- **Unload (export)** large amounts of data from the database efficiently and reliably;
+- **Count** elements in a database table: how many rows in total, how many rows per replica and per token range, and how many rows in the top N largest partitions.
+
+```bash
+# Load data
+dsbulk load <options>
+
+# Unload data
+dsbulk unload <options>
+
+# Count rows
+dsbulk count <options>
+```
 
 Currently, CSV and Json formats are supported for both loading and unloading data.
 
@@ -29,8 +40,6 @@ Currently, CSV and Json formats are supported for both loading and unloading dat
 Use DataStax Bulk Loader `(dsbulk)` to load and unload data in CSV or JSON format with your DataStax Astra DB database efficiently and reliably.
 
 You can use `dsbulk` as a standalone tool to remotely connect to a cluster. The tool is not required to run locally on an instances, but can be used in this configuration.
-
-
 
 ## B - Prerequisites
 
@@ -59,10 +68,46 @@ curl -OL https://downloads.datastax.com/dsbulk/dsbulk-1.8.0.tar.gz \
  49 30.0M   49 14.8M    0     0   343k      0  0:01:29  0:00:44  0:00:45  244k
 ```
 
-
 ## D - Usage
 
-### Load Data into Astra
+### Load Data into Astra (sample)
+
+- Given a table 
+
+```sql
+CREATE TABLE better_reads.book_by_id (
+    id text PRIMARY KEY,
+    author_id list<text>,
+    author_names list<text>,
+    book_description text,
+    book_name text,
+    cover_ids list<text>,
+    published_date date
+)
+```
+
+- A sample CSV could be
+
+```csv
+id|author_id|author_names|book_description|book_name|cover_ids|published_date
+1234|["id1","id2","id3"]|["name1","name2","name3"]|this is a dsecription|Book name|["cover1","cover2"]|2022-02-02
+```
+
+- Loaded with the following command
+
+```bash
+dsbulk load \
+   -url book_by_id.csv \
+   -c csv \
+   -delim '|' \
+   -k better_reads \
+   -t book_by_id \
+   -schema.allowMissingFields true \
+   -u clientId \
+   -p clientSecret \
+   -b secureBundle.zip
+```
+
 
 ### Dump Data from Astra
 
