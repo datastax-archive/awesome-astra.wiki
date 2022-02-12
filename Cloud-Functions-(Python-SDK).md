@@ -33,7 +33,7 @@
 - `ASTRA_DB_REGION`: A **Region** name can be found on the overview page for a specific [Astra DB](https://astra.datastax.com/) database.
 - `ASTRA_DB_APPLICATION_TOKEN`: An **Application Token** can be generated for a specific [Astra DB](https://astra.datastax.com/) database (see the **Prerequisites** section above). 
 
-<img src="img/runtime.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-sdk/img/runtime.png" />
 
 Note that, for better security, you can alternatively use the [Secret Manager](https://console.cloud.google.com/security/secret-manager) service to store and manage an application token as a secret. A secret can then be similarly exposed as an environment variable. The settings can be found under the **Runtime, build, connections and security settings** section, the **Security** tab, and the **Secrets** field. 
 
@@ -45,9 +45,9 @@ Note that, for better security, you can alternatively use the [Secret Manager](h
 
 9. Enter **query_astra_db** in the **Entry point** field.
 
-11. Add [**AstraPy**](https://github.com/datastax/astrapy), a Pythonic SDK for DataStax Astra and Stargate, and its preferred version to the `requirements.txt` file.
+10. Add [**AstraPy**](https://github.com/datastax/astrapy), a Pythonic SDK for DataStax Astra and Stargate, and its preferred version to the `requirements.txt` file.
 
-<img src="img/requirements_txt.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-sdk/img/requirements_txt.png" />
 
 11. Replace the `main.py` content with:
 
@@ -77,7 +77,7 @@ def query_astra_db(request):
     print ('Success')
 ```
 
-<img src="img/main_py.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-sdk/img/main_py.png" />
 
 You can learn more about the code above by reading the [AstraPy](https://github.com/datastax/astrapy) documentation.
 
@@ -88,17 +88,17 @@ You can learn more about the code above by reading the [AstraPy](https://github.
 
 2. On the Cloud Functions Overview page, find the newly deployed function.
 
-<img src="img/deploy.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-sdk/img/deploy.png" />
 
 ### ✅ Step 3: Test the function.
 
 1. Under **Actions**, select **Test function**.
 
-<img src="img/test-function.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-sdk/img/test-function.png" />
 
 2. On the testing page, click **Test the function** and observe the output.
 
-<img src="img/test-results.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-sdk/img/test-results.png" />
 
 Notice the CQL version output **3.4.5** and status code **200**.
 
@@ -106,7 +106,7 @@ Notice the CQL version output **3.4.5** and status code **200**.
 
 You can further explore the log history by either clicking on the **Logs** tab or the **View all logs** link that opens **Logs Explorer**.
 
-<img src="img/logs.png" />
-<img src="img/logs-explorer.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-sdk/img/logs.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-sdk/img/logs-explorer.png" />
 
 
