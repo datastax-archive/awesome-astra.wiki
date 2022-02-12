@@ -46,7 +46,7 @@
 2. Under the **Basics** section, specify preferred **Function name** and **Region**.
 3. Under the **Trigger** section, select **HTTP**, **Allow unauthenticated invocations**, and **Require HTTPS**.
 
-<img src="img/basics.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/google-cloud-functions-python-driver/img/basics.png" />
 
 4. Click **Save**.
 
