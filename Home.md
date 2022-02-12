@@ -44,6 +44,8 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 - **[Apache Nifi](https://github.com/datastaxdevs/awesome-astra/wiki/Using-Apache-Nifi-with-Astra)**: NiFi was built to automate the flow of data between systems. While the term 'dataflow' is used in a variety of contexts, we use it here to mean the automated and managed flow of information between systems.
 
+- **[Cloud Functions](https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy)**: Google's function-as-a-service offering that provides a serverless execution environment for your code. Cloud Functions are commonly used to extend Astra DB with additional data processing capabilities and connect Astra DB with other cloud services into data pipelines.
+
 - **[Cql Proxy](https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy)**: cql-proxy is designed to forward your application's CQL traffic to an appropriate database service. It listens on a local address and securely forwards that traffic. 
 
 - **[Cql Shell](https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell)**: the standalone CQLSH client is a separate, lightweight tool you can use to interact with your database.
