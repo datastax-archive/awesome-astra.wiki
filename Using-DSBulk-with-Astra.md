@@ -1,68 +1,70 @@
-What is DSBulk?
-DSBulk is an amazing tool we use here at DataStax to both unload and load data from Cassandra. I recently had the opportunity to work with a very large customer to evaluate Astra. We used DSBulk to unload from On-Prem DSE and load to Astra on GCP. You can find official information for Astra DSBulk here.
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/12/2022`* 
 
-How Do You Use DSBulk With Astra?
-The first thing we need to do is learn the dsbulk unload command:
+> [Reference documentation](https://docs.datastax.com/en/astra/docs/loading-and-unloading-data-with-datastax-bulk-loader.html)
+> [Reference documentation with Astra](https://docs.datastax.com/en/astra/docs/gs-db-dsbulk.html)
+
+**📋 On this page**
+- [A - Overview](#a---overview)
+- [B - Prerequisites](#b---prerequisites)
+- [C - Installation](#c---installation)
+- [D - Usage](#d---usage)
+
+## A - Overview
+
+### 📘 What is DSBulk ?
+
+The DataStax Bulk Loader tool (DSBulk) is a unified tool for loading into and unloading from Cassandra-compatible storage engines, such as OSS Apache Cassandra®, DataStax Astra and DataStax Enterprise (DSE).
+
+Out of the box, DSBulk provides the ability to:
+
+- Load (import) large amounts of data into the database efficiently and reliably;
+- Unload (export) large amounts of data from the database efficiently and reliably;
+- Count elements in a database table: how many rows in total, how many rows per replica and per token range, and how many rows in the top N largest partitions.
+
+Currently, CSV and Json formats are supported for both loading and unloading data.
+
+### 📘  Datastax Bulk Loader with Astra
+
+Use DataStax Bulk Loader `(dsbulk)` to load and unload data in CSV or JSON format with your DataStax Astra DB database efficiently and reliably.
+
+You can use `dsbulk` as a standalone tool to remotely connect to a cluster. The tool is not required to run locally on an instances, but can be used in this configuration.
 
 
-dsbulk unload -url [outputfile].csv -k [keyspace] -t [table] -b "~/Downloads/secure-connect-bundle.zip" -u [clientID] -p [clientSecret]
+
+## B - Prerequisites
+
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+- You should [Download your Secure bundle](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle)
+
+This article was written for Datastax Bulk Loader version `1.8.0`.
+
+## C - Installation
+
+### ✅ Step 1 : Download the archive and unzip locally
+
+```bash
+curl -OL https://downloads.datastax.com/dsbulk/dsbulk-1.8.0.tar.gz \
+          && tar xvzf dsbulk-1.8.0.tar.gz \
+          && rm -f dsbulk-1.8.0.tar.gz
+```
+
+*it will take a few seconds (file is about 30M)...*
+
+```
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+ 49 30.0M   49 14.8M    0     0   343k      0  0:01:29  0:00:44  0:00:45  244k
+```
 
 
-This example is for unload from Astra, to unload from another cluster, just include -u, -p, and -h (host), -port, and remove -b (bundle). The official dsbulk manual is found here.
+## D - Usage
+
+### Load Data into Astra
+
+### Dump Data from Astra
+
+
 
  
-
-Next we need to learn the dsbulk load command:
-
-
-dsbulk load -url [outputfile].csv -k [keyspace] -t [table] -b "~/Downloads/secure-connect-bundle.zip" -u [clientID] -p [clientSecret] -header true
-
-Now that we have a working example of each, lets create a script which will iterate through a list of tables and execute each command.
-
-
-#!/bin/ksh
-for table in $(cat table.list)
-do
-echo "##### working on $table ######"
-sudo -E  ./dsbulk-1.8.0/bin/dsbulk load -url dump/${table}.csv -k [keyspace] -t ${table} -b ~/secure-connect-bundle.zip  -u [clientID] -p [clientSecret] -header true
-done
-
-
-This is a sample load, unload will require only slight modifications.
-
-What Does My Loading Environment Look Like
-In order to speed up the process of loading data I uploaded a tar.gz of the unloaded csv to a GCP VM (4vcpu and 16gb RAM) which is more local to my us-east1 Astra Cluster. With this VM setup these are all of my terminal commands to prepare the server.
-
-
-sudo apt install python python-pip
-sudo apt install rsync
-sudo apt-get update
-sudo apt-get install software-properties-common
-sudo apt install software-properties-common
-sudo dpkg --configure -a
-sudo apt install software-properties-common
-sudo apt-add-repository 'deb http://security.debian.org/debian-security stretch/updates main'
-sudo apt-get update
-sudo apt-get install openjdk-8-jdk
-I had my source data, and dsbulk in my local env a quick rysnc gets that to my VM:
-
-
-rsync -e ssh -azvp dump.tar.gz stevenmatison@[GCPVMIP]:
-rsync -e ssh -azvp dsbulk-1.8.0.tar.gz stevenmatison@[GCPVMIP]:
-What Are The Lessons Learned?
-Some of our tables had no records and reported back an error:
-
-
-At least 1 record does not match the provided schema.mapping or schema.query. Please check that the connector configuration and the schema configuration are correct.
-Some tables needed the following value added for large column sizes:
-
-
- --connector.csv.maxCharsPerColumn 10000000
-Some tables needed a default value argument:
-
-
---connector.csv.nullValue null
-DSBulk is an amazing tool with very powerful set of features!!
-
-What’s Next?
-Now that I have all my DSE tables loaded to Astra we can begin to test our application against Astra.
