@@ -135,15 +135,6 @@
 </details>
 
 <details>
-<summary><b>Modelisation</b></summary>
-<ol>
-<li><a href="#">Jupyter Notebook 🚧</a>
-<li><a href="#">DataStax Studio 🚧</a>
-<li><a href="Using Apache Zeppelin with Astra">Apache Zeppelin 🚧</a>
-</ol>
-</details>
-
-<details>
 <summary><b>Data Integration</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Airflow-with-Astra">Apache Airflow</a>
