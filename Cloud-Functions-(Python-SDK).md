@@ -3,8 +3,8 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Artem Chebotko*** 
 
 **📋 On this page**
-- [A - Overview](#a---overview)
-- [B - Prerequisites](#b---prerequisites)
+- [A - Overview](#A---Overview)
+- [B - Prerequisites](#B---Prerequisites)
 - [C - Creating a Google Cloud Function to Access Astra DB using Python SDK and Cloud Console](#C---Creating-a-Google-Cloud-Function-to-Access-Astra-DB-using-Python-SDK-and-Cloud-Console)
 
 ## A - Overview
