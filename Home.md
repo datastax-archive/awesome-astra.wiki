@@ -52,6 +52,8 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 - **[Cql Shell](https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell)**: the standalone CQLSH client is a separate, lightweight tool you can use to interact with your database.
 
+- **[DBeaver](https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver)**: DBeaver is a universal database management tool for everyone who needs to work with data in a professional way. With DBeaver you are able to manipulate with your data like in a regular spreadsheet, create analytical reports based on records from different data storages, export information in an appropriate format.
+
 - **[IntelliJ IDEA](https://github.com/datastaxdevs/awesome-astra/wiki/IDE-Intellij-Plugin)**: The Capable & Ergonomic Java IDE by JetBrains
 
 - **[Micronaut](https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Micronaut)**: Micronaut is a modern, JVM-based, full stack Java framework designed for building modular, easily testable JVM applications with support for Java, Kotlin, and Groovy. Micronaut is developed by the creators of the Grails framework and takes inspiration from lessons learnt over the years building real-world applications from monoliths to microservices using Spring, Spring Boot and Grails.
