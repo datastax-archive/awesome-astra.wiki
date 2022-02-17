@@ -4,29 +4,20 @@
 - This page is work in progress. Please contact [cedrickl.lunven@datastax.com](cedrickl.lunven@datastax.com) to prioritize one chapter
 
 ## Table of Content
-- A - Overview
-- B - Cql Interface (default)
-  - Prerequisites
-  - Working with Cassandra Drivers
-    - Working with drivers 3.x 
-    - Working with drivers 4.x 
-  - Working with Spring Data Cassandra
-    - The 10 Spring Data Cassandra Pitfalls
-    - Spring Data Cassandra Best Practices
-    - Working with Spring Data 1.x
-    - Working with Spring Data 2.x
-- C - Stargate REST Api Interface
-- D - Stargate Document Api Interface
-- E - Stargate Stargate GraphQL CqlFirst Interface
-- F - Stargate Stargate GraphQL Schema Interface
-- G - Stargate gRPC Interface
-- H - Pulsar Client
-    - Create a Pulsar Producer
-    - Create a Pulsar Consumer
-- I - Pulsar Admin
+1. [Overview](#)
+2. [Cassandra Drivers Interface (cql)](#)
+    - Prerequisites
+    - Working with Cassandra Drivers
+    - Working with Spring Data Cassandra
+3. [Stargate REST Api Interface](#)
+4. [Stargate Document Api Interface](#)
+5. [Stargate Stargate GraphQL CqlFirst Interface](#)
+6. [Stargate Stargate GraphQL Schema Interface](#)
+7. [Stargate gRPC Interface](#)
+8. [Pulsar Client](#)
+9. [Pulsar Admin](#)
 
-
-## A - Overview
+## 1 - Overview
 
 Astra offers a lot of different interfaces. For each of those you can connect with Java on multiple ways. We have organized this page per interface.
 
