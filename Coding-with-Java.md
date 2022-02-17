@@ -4,14 +4,14 @@
 - This page is work in progress. Please contact [cedrickl.lunven@datastax.com](cedrickl.lunven@datastax.com) to prioritize one chapter
 
 ## Table of Content
-<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" width="500px"/>
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="300px"/>
 
 1. [Overview](#)
 2. [Cassandra Drivers Interface (cql)](#)
 3. [Stargate REST Api Interface](#)
 4. [Stargate Document Api Interface](#)
-5. [Stargate Stargate GraphQL CqlFirst Interface](#)
-6. [Stargate Stargate GraphQL Schema Interface](#)
+5. [Stargate GraphQL CqlFirst Interface](#)
+6. [Stargate GraphQL Schema Interface](#)
 7. [Stargate gRPC Interface](#)
 8. [Pulsar Client](#)
 9. [Pulsar Admin](#)
