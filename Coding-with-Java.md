@@ -23,8 +23,6 @@
 
 Astra offers a lot of different interfaces. For each of those you can connect with Java on multiple ways. We have organized this page per interface.
 
-<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces.png" width="800px"/>
-
 This page will cover different ways to connect to Astra using the Java language. First, please be aware that all techniques and codes shown on this page have been implemented for you in a dedicated Software Development Kit documented [here](https://github.com/datastax/astra-sdk-java/wiki).
 
 Finally, you can navigate the wiki and find dedicated pages for frameworks like `Spring`, `Micronaut` or `Quarkus`.
