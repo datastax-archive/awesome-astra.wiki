@@ -1,8 +1,9 @@
 [🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
 
 - *Last Update `2/17/2022`* 
+- This page is a copy of the [AstraDB doc page](https://docs.datastax.com/en/astra/docs/db-integration-datagrip.html)
 
-<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/datagrip/img/logo-datagrip.png" height="100px" />
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/datagrip/logo-datagrip.png" height="100px" />
 
 ## A - Overview
 
@@ -48,19 +49,25 @@ Download the JDBC driver from the DataStax website:
 
 You will see a new database connection type called Astra: Simba Cassandra JDBC 4.2 driver shown.
 
-<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/datagrip/img/datagrip-pic1.png" />
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/datagrip/pic1.png" />
 
-Go to the Advanced Settings to confirm the VM home path is set to Default. VM home path is set to a value named Default.
+- Go to the Advanced Settings to confirm the VM home path is set to Default. VM home path is set to a value named Default.
 
-Establish the connection
-When you create your connection, the URL will look like this: jdbc:cassandra://;AuthMech=<2>;UID=token;PWD=<ApplicationToken>;SecureConnectionBundlePath=<PATH TO YOUR SECURE CONNECT BUNDLE>;TunableConsistency=<6>
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/datagrip/pic2.png" />
+
+### ✅ Step 4: Establish the connection
+
+When you create your connection, the URL will look like this: `jdbc:cassandra://;AuthMech=<2>;UID=token;PWD=<ApplicationToken>;SecureConnectionBundlePath=<PATH TO YOUR SECURE CONNECT BUNDLE>;TunableConsistency=<6>`
+
+<img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/datagrip/pic3.png" />
 
 URL in the screenshot shows the format described in the previous sentence.
 
-AuthMech: Specifies whether the driver connects to a Cassandra or Astra DB database and whether the driver authenticates the connection.
+- **AuthMech:** Specifies whether the driver connects to a Cassandra or Astra DB database and whether the driver authenticates the connection.
 
-ApplicationToken: Generated from Astra DB console. See Manage application tokens.
+- **ApplicationToken:** Generated from Astra DB console.
 
-SecureConnectionBundlePath: Path to where your downloaded Secure Connect Bundle is located. See Get secure connect bundle.
+- **SecureConnectionBundlePath:** Path to where your downloaded Secure Connect Bundle is located.
 
-TunableConsistency: Specifies Cassandra replica or the number of Cassandra replicas that must process a query for the query to be considered successful.
+- **TunableConsistency:** Specifies Cassandra replica or the number of Cassandra replicas that must process a query for the query to be considered successful.
+
