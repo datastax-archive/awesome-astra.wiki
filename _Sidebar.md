@@ -117,11 +117,11 @@
 <details>
 <summary><b>Clients JDBC/ODBC</b></summary>
 <ol>
-<li><a href="#">Tableau Software 🚧 </a>
-<li><a href="#">Datagrip 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Datagrip-With-Astra">Datagrip</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
+<li><a href="#">Tableau Software 🚧 </a>
 </ol>
 </details>
 
