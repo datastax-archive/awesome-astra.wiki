@@ -62,9 +62,4 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 - **[Pentaho Data Integration](https://github.com/datastaxdevs/awesome-astra/wiki/Pentaho-Data-Integration)**: Pentaho Data Integration (PDI) provides the Extract, Transform, and Load (ETL) capabilities that facilitate the process of capturing, cleansing, and storing data using a uniform and consistent format that is accessible and relevant to end users and IoT technologies.
 
-
-
-
-
-
-
+- **[TablePlus](https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus):** TablePlus is a modern, native tool with elegant UI that allows you to simultaneously manage multiple databases such as MySQL, PostgreSQL, SQLite, Microsoft SQL Server and more.
