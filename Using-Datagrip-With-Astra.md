@@ -2,6 +2,7 @@
 
 - *Last Update `2/17/2022`* 
 - This page is a copy of the [AstraDB doc page](https://docs.datastax.com/en/astra/docs/db-integration-datagrip.html)
+- You can found another version on the [Sebastian Estevez Blog](https://www.sestevez.com/astra-datagrip/)
 
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/datagrip/logo-datagrip.png" height="100px" />
 
