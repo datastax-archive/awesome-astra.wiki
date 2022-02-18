@@ -15,7 +15,6 @@
 8. [Pulsar Admin](#)
 9. [Devops API](#)
 
-
 ## 1 - Overview
 
 Astra offers a lot of different interfaces. For each of those you can connect with Java on multiple ways. We have organized this page per interface.
@@ -26,9 +25,34 @@ Finally, you can navigate the wiki and find dedicated pages for frameworks like 
 
 ## 2. Cassandra Drivers (cql)
 
-- Driver 3.x
-  - before 3.8
-- Driver 4.x
+### ✅ Working with Driver 3.x
+
+*Latest V3 Driver*: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/)
+
+#### 📦 Prerequisites: Java Development Kit (JDK) 8
+- Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**, Validate your installation with
+
+```bash
+java --version
+```
+
+- Sample Code
+
+```java
+File cloudSecureConnectBundleFile = new File("/tmp/secure-connect.zip");
+try(Cluster cluster = Cluster.builder()
+  .withCloudSecureConnectBundle(cloudSecureConnectBundleFile)
+  .withCredentials("token", "AstraCS:.....")
+  .build() ) {
+ Session session = cluster.connect("myKeyspace");
+ LOGGER.info("[OK] Welcome to ASTRA. Connected to Keyspace {}", session.getLoggedKeyspace());
+}
+```
+
+
+### ✅ Working with Driver 4.x
+
+- *Latest V4 Driver*: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core)
 
 
 ## 3. Stargate REST Api
@@ -73,7 +97,7 @@ Finally, you can navigate the wiki and find dedicated pages for frameworks like 
 
 ## 8. Pulsar Admin
 
-##9 . Devops API
+## 9 . Devops API
 
 
 
