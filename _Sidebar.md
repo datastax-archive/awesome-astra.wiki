@@ -14,15 +14,6 @@
 </details>
 
 <details>
-<summary><b>DataStax Tools</b></summary>
-<ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Terraform Provider">Terraform Provider 🚧</a>
-</ol>
-</details>
-
-<details>
 <summary><b>Data Loading</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Astra-Data-Loader">Astra Data Loader 🚧 </a>
@@ -41,11 +32,22 @@
 <details>
 <summary><b>Data Exploration</b></summary>
 <ol>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
+<li><a href="#">Netflix Data Explorer 🚧 </a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Datagrip-With-Astra">Datagrip</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBSchema">DBSchema</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
+</ol>
+</details>
+
+<details>
+<summary><b>Devops</b></summary>
+<ol>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
+<li><a href="#">Ansible 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Terraform Provider">Terraform Provider 🚧</a>
 </ol>
 </details>
 
