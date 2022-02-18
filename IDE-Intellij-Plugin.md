@@ -1,6 +1,5 @@
-[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/18/2022`* 
 
-- *Last Update `2/18/2022`* 
 - This content has been built using [Reference Documentation ](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer)
 
 ## A - Overview
