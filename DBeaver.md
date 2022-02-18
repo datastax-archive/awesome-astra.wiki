@@ -1,7 +1,5 @@
-[🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Erick Ramirez**, Last Update `2/11/2022`* 
 
-
-- *Last Update `2/11/2022`* 
 - *This article includes information that was originally written by **Erick Ramirez** on [DataStax Community](https://community.datastax.com/articles/12287/how-to-connect-to-astra-db-from-dbeaver.html)* 
 
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/dbeaver/f3f5c080-808b-11ea-9713-2bea65875d95.png" height="180px" />
