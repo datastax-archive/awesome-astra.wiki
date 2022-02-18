@@ -1,3 +1,8 @@
+[🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
+
+- *Last Update `2/18/2022`* 
+- This page is inspired from the [Stargate Quickstart](https://stargate.io/docs/stargate/1.0/quickstart/quick_start-document.html) on [Stargate.io](stargate.io)
+
 
 ## Overview
 
