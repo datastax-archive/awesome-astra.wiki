@@ -1,7 +1,6 @@
-[🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/17/2022`* 
 
-- *Last Update `2/17/2022`* 
-- This page is work in progress. Please contact [cedrickl.lunven@datastax.com](cedrickl.lunven@datastax.com) to prioritize one chapte
+- ⚠️ This page is work in progress. Please contact [cedrickl.lunven@datastax.com](cedrickl.lunven@datastax.com) to prioritize one chapter
 
 ## Table of Content
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="300px"/>
