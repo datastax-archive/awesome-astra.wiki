@@ -26,7 +26,7 @@
 <summary><b>Data Exploration</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
-<li><a href="#">Netflix Data Explorer 🚧 </a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Netflix-Data-explorer">Netflix Data Explorer 🚧 </a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Datagrip-With-Astra">Datagrip</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBSchema">DBSchema</a>
