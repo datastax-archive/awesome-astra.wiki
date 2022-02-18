@@ -1,11 +1,7 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-> 📘 This content has been retrieved from [Reference Documentation ](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer)
-
-**📋 On this page**
-- [A - Overview](#a---overview)
-- [B - Prerequisites](#b---prerequisites)
-- [C - Installation Guide](#c---installation-guide)
+- *Last Update `2/18/2022`* 
+- 📘 This content has been retrieved from [Reference Documentation ](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer)
 
 ## A - Overview
 
