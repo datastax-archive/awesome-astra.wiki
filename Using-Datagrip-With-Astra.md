@@ -1,6 +1,5 @@
-[🏠 Back to HOME](https://github.com/datastaxdevs/awesome-astra/wiki)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Last Update `2/17/2022`* 
 
-- *Last Update `2/17/2022`* 
 - This page is a copy of the [AstraDB doc page](https://docs.datastax.com/en/astra/docs/db-integration-datagrip.html)
 - You can found another version on the [Sebastian Estevez Blog](https://www.sestevez.com/astra-datagrip/)
 
