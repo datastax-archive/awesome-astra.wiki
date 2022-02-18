@@ -1,4 +1,8 @@
-> [source](https://datastax.jira.com/wiki/spaces/TIB/blog/2021/05/27/2744812134/How+to+use+NoSqlBench+with+Astra)
+> To be adapted from source 1 [https://datastax.jira.com/wiki/spaces/TIB/blog/2021/05/27/2744812134/How+to+use+NoSqlBench+with+Astra](https://datastax.jira.com/wiki/spaces/TIB/blog/2021/05/27/2744812134/How+to+use+NoSqlBench+with+Astra)
+> To be adapted from source 2 [https://ds-steven-matison.github.io/nosqlbench/astra/](https://ds-steven-matison.github.io/nosqlbench/astra/)
+> https://docs.datastax.com/en/astra/docs/test-loading-data-with-nosqlbench.html
+> https://docs.nosqlbench.io/docs/nosqlbench/introduction/
+
 
 In a previous article How To: Astra Service Broker I showed you how to setup your environment and spin up a devdb in Astra free tier using the Astra Kubernetes Service Broker. In this next how to I am going to show you how you can use NoSQLBench to test loading data to Astra. For this how to I used Astra UI to create demo cluster, keyspace, and user.
 
