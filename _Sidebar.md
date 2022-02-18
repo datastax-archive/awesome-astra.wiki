@@ -14,7 +14,7 @@
 </details>
 
 <details>
-<summary><b>DB Tools</b></summary>
+<summary><b>DataStax Tools</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Document">Api Document 🚧</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-GraphQL">Api GraphQL 🚧</a>
@@ -26,7 +26,6 @@
 </ol>
 </details>
 
-
 <details>
 <summary><b>Data Loading</b></summary>
 <ol>
@@ -35,6 +34,17 @@
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-NoSQLBench-with-Astra">NoSQL Bench 🚧</a>
 </ol>
 </details>
+
+<details>
+<summary><b>Data Modelling</b></summary>
+<ol>
+<li><a href="http://kdm.kashliev.com/">Kashliev KDM 🌎</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra">DS Bulk 🚧 </a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-NoSQLBench-with-Astra">NoSQL Bench 🚧</a>
+</ol>
+</details>
+
+
 
 ### 🛠️ Coding with Astra
 
