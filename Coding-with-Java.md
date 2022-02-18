@@ -7,16 +7,14 @@
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="300px"/>
 
 1. [Overview](#)
-2. [Cassandra Drivers Interface (cql)](#)
-3. [Stargate REST Api Interface](#)
-4. [Stargate Document Api Interface](#)
-5. [Stargate GraphQL CqlFirst Interface](#)
-6. [Stargate GraphQL Schema Interface](#)
-7. [Stargate gRPC Interface](#)
-8. [Pulsar Client](#)
-9. [Pulsar Admin](#)
-10. [Devops API](#)
-
+2. [Cassandra Drivers (cql)](#)
+3. [Stargate REST Api](#)
+4. [Stargate Document Api](#)
+5. [Stargate GraphQL](#)
+6. [Stargate gRPC](#)
+7. [Pulsar Client](#)
+8. [Pulsar Admin](#)
+9. [Devops API](#)
 
 
 ## 1 - Overview
@@ -27,19 +25,56 @@ This page will cover different ways to connect to Astra using the Java language.
 
 Finally, you can navigate the wiki and find dedicated pages for frameworks like `Spring`, `Micronaut` or `Quarkus`.
 
-## 3. Stargate REST Api Interface
+## 2. Cassandra Drivers (cql)
 
-### Principles
-### Sample with JDK11
-### Sample with Apache HttpComponent 5
-### Sample with RestEasy
-### Sample with Spring RestTemplate and WebClient
+- Driver 3.x
+  - before 3.8
+- Driver 4.x
 
-## 4. Stargate Document Api Interface
 
-## 5. Stargate Stargate GraphQL CqlFirst Interface
+## 3. Stargate REST Api
 
-## 6. Stargate Stargate GraphQL Schema Interface
+- Principles
+- Limitations
+- Authentication
+- Samples
+  - List keyspaces
+  - Create Table
+  - Insert data
+  - Select
+  - delete
+
+## 4. Stargate Document Api
+
+- Principle (document shredding)
+- Authentication
+- Limitations
+- Samples
+  - List namespaces
+  - Create collection
+  - Insert data
+  - Select
+  - delete
+
+## 5. Stargate GraphQL
+
+### 5.1 Cql First
+- Principle
+- Authentication
+- Samples (with JDK11 httpClient)
+  - List keyspaces
+  - Create Table
+  - Insert data
+  - Select
+  - delete
+
+## 6. Stargate gRPC
+
+## 7. Pulsar Client
+
+## 8. Pulsar Admin
+
+##9 . Devops API
 
 
 
