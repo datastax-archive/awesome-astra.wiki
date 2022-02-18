@@ -131,7 +131,7 @@
 <summary><b>NoteBooks</b></summary>
 <ol>
 <li><a href="#">Jupyter Notebook 🚧</a>
-<li><a href="#">DataStax Studio 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DataStax-Studio">DataStax Studio 🚧</a>
 <li><a href="#">Apache Zeppelin 🚧</a>
 </ol>
 </details>
@@ -152,8 +152,6 @@
 <summary><b>Databases</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/JanusGraph">JanusGraph</a>
-<li><a href="#">KairosDB 🚧</a>
-<li><a href="#">Warp10 🚧</a>
 </ol>
 </details>
 
