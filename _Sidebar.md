@@ -16,10 +16,6 @@
 <details>
 <summary><b>DataStax Tools</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Document">Api Document 🚧</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-GraphQL">Api GraphQL 🚧</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Grpc">Api gRPC 🚧</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest">Api REST 🚧</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Terraform Provider">Terraform Provider 🚧</a>
@@ -39,14 +35,31 @@
 <summary><b>Data Modelling</b></summary>
 <ol>
 <li><a href="http://kdm.kashliev.com/">Kashliev KDM 🌎</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra">DS Bulk 🚧 </a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-NoSQLBench-with-Astra">NoSQL Bench 🚧</a>
 </ol>
 </details>
 
-
+<details>
+<summary><b>Data Exploration</b></summary>
+<ol>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Datagrip-With-Astra">Datagrip</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBSchema">DBSchema</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
+</ol>
+</details>
 
 ### 🛠️ Coding with Astra
+
+<details>
+<summary><b>Discovering Apis</b></summary>
+<ol>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Document">Api Document 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-GraphQL">Api GraphQL 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Grpc">Api gRPC 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest">Api REST 🚧</a>
+</ol>
+</details>
 
 <details>
 <summary><b>JAVA</b></summary>
@@ -121,19 +134,6 @@
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/IDE-Intellij-Plugin">IntelliJ</a>
 <li><a href="#">VSCode 🚧</a>
 <li><a href="#">Gitpod 🚧</a>
-</ol>
-</details>
-
-<details>
-<summary><b>Clients JDBC/ODBC</b></summary>
-<ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Datagrip-With-Astra">Datagrip</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBSchema">DBSchema</a>
-
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
-<li><a href="#">Tableau Software 🚧 </a>
 </ol>
 </details>
 
