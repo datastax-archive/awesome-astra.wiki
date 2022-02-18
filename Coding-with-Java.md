@@ -3,6 +3,11 @@
 - *Last Update `2/17/2022`* 
 - This page is work in progress. Please contact [cedrickl.lunven@datastax.com](cedrickl.lunven@datastax.com) to prioritize one chapter
 
+```mermaid
+flowchart LR
+    id1((This is the text in the circle))
+```
+
 ## Table of Content
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="300px"/>
 
