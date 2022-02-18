@@ -23,13 +23,6 @@
 </details>
 
 <details>
-<summary><b>Data Modelling</b></summary>
-<ol>
-<li><a href="http://kdm.kashliev.com/">Kashliev KDM 🌎</a>
-</ol>
-</details>
-
-<details>
 <summary><b>Data Exploration</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Cql-Shell">Cqlsh</a>
@@ -39,6 +32,13 @@
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBSchema">DBSchema</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
+</ol>
+</details>
+
+<details>
+<summary><b>Data Modelling</b></summary>
+<ol>
+<li><a href="http://kdm.kashliev.com/">Kashliev KDM 🌎</a>
 </ol>
 </details>
 
