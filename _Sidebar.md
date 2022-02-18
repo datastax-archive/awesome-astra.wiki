@@ -43,7 +43,7 @@
 </details>
 
 <details>
-<summary><b>Devops</b></summary>
+<summary><b>Infra and Devops</b></summary>
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/CQL-Proxy">CQL Proxy</a>
 <li><a href="#">Ansible 🚧</a>
