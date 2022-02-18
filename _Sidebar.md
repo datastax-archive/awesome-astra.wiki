@@ -1,6 +1,6 @@
 ### 🏠 [Home](https://github.com/datastaxdevs/awesome-astra/wiki)
 
-### 🎓 Astra
+### 🎓 AstraDB
 <details>
 <summary><b>Getting Started</b></summary>
 <ol>
