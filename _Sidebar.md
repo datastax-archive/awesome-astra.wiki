@@ -119,6 +119,8 @@
 <ol>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-Datagrip-With-Astra">Datagrip</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBeaver">DBeaver</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/DBSchema">DBSchema</a>
+
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-MindDB-with-Astra">MindDB</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/TablePlus">TablePlus</a>
 <li><a href="#">Tableau Software 🚧 </a>
