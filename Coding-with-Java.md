@@ -27,7 +27,7 @@ Finally, you can navigate the wiki and find dedicated pages for frameworks like 
 
 ### ✅ Working with Driver 3.x
 
-*Latest V3 Driver*: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/)
 
 #### 📦 Prerequisites: Java Development Kit (JDK) 8
 - Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**, Validate your installation with
@@ -36,7 +36,30 @@ Finally, you can navigate the wiki and find dedicated pages for frameworks like 
 java --version
 ```
 
-- Sample Code
+#### Project Setup
+
+- Update your `pom.xml` file with 
+
+```xml
+<dependency>
+  <groupId>com.datastax.cassandra</groupId>
+  <artifactId>cassandra-driver-core</artifactId>
+  <version>3.8</version>
+</dependency>
+<dependency>
+  <groupId>com.datastax.cassandra</groupId>
+  <artifactId>cassandra-driver-mapping</artifactId>
+  <version>3.8</version>
+</dependency>
+<dependency>
+  <groupId>com.datastax.cassandra</groupId>
+  <artifactId>cassandra-driver-extras</artifactId>
+  <version>3.8</version>
+</dependency>
+```
+
+
+#### Sample Code
 
 ```java
 File cloudSecureConnectBundleFile = new File("/tmp/secure-connect.zip");
@@ -52,7 +75,7 @@ try(Cluster cluster = Cluster.builder()
 
 ### ✅ Working with Driver 4.x
 
-- *Latest V4 Driver*: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core)
 
 
 ## 3. Stargate REST Api
