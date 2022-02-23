@@ -86,31 +86,62 @@ CREATE TABLE better_reads.book_by_id (
 )
 ```
 
-- A sample CSV could be
+- A sample CSV could be:
 
 ```csv
 id|author_id|author_names|book_description|book_name|cover_ids|published_date
 1234|["id1","id2","id3"]|["name1","name2","name3"]|this is a dsecription|Book name|["cover1","cover2"]|2022-02-02
 ```
 
-- Loaded with the following command
+- Loaded with the following command:
 
 ```bash
 dsbulk load \
-   -url book_by_id.csv \
-   -c csv \
-   -delim '|' \
-   -k better_reads \
-   -t book_by_id \
-   -schema.allowMissingFields true \
-   -u clientId \
-   -p clientSecret \
-   -b secureBundle.zip
+    -url book_by_id.csv \
+    -c csv \
+    -delim '|' \
+    -k better_reads \
+    -t book_by_id \
+    --schema.allowMissingFields true \
+    -u clientId \
+    -p clientSecret \
+    -b secureBundle.zip
 ```
-
 
 ### Dump Data from Astra
 
+- Unloaded the same table with the following command:
 
+```bash
+dsbulk unload \
+    -k better_reads \
+    -t book_by_id \
+    -c csv \
+    -u clientId \
+    -p clientSecret \
+    -b secureBundle.zip \
+    > book_by_id_export.csv
+```
 
- 
+### Count Data in Astra
+
+- Counted the rows in the table with the following command:
+
+```bash
+dsbulk unload \
+    -k better_reads \
+    -t book_by_id \
+    -u clientId \
+    -p clientSecret \
+    -b secureBundle.zip
+    > book_by_id_export.csv
+```
+
+- Produces the following output:
+```
+Operation directory: /local/dsbulk-1.8.0/logs/COUNT_20220223-213637-046128
+  total | failed | rows/s |  p50ms |  p99ms | p999ms
+143,475 |      0 | 87,509 | 155.34 | 511.71 | 511.71
+Operation COUNT_20220223-213637-046128 completed successfully in 1 second.
+143475
+```
