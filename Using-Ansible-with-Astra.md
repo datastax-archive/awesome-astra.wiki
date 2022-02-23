@@ -4,7 +4,7 @@
 
 **📋 On this page**
 - [A - Overview](#a---overview)
-  - [What is Ansible?](#-what-is-ansible?)
+  - [What is Ansible?](#-what-is-ansible)
   - [Why do we need a tool like Ansible?](#-why-do-we-need-a-tool-like-ansible)
   - [What to do with DataStax AstraDB and Ansible](#-what-to-do-with-datastax-astradb-and-ansible)
 - [B - Configuration](#b---configuration)

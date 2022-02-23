@@ -128,7 +128,7 @@ dsbulk unload \
 - Counted the rows in the table with the following command:
 
 ```bash
-dsbulk unload \
+dsbulk count \
     -k better_reads \
     -t book_by_id \
     -u clientId \
