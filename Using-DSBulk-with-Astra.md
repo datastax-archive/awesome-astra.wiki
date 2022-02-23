@@ -134,7 +134,6 @@ dsbulk unload \
     -u clientId \
     -p clientSecret \
     -b secureBundle.zip
-    > book_by_id_export.csv
 ```
 
 - Produces the following output:
