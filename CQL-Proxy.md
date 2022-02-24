@@ -1,4 +1,4 @@
-[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/10/2021`* 
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/24/2022`*
 
 > 📘 This content has been retrieved from [Reference Documentation ](https://github.com/datastax/cql-proxy)
 
@@ -22,7 +22,7 @@
 
 `cql-proxy` is designed to forward your application's CQL traffic to an appropriate database service. It listens on a local address and securely forwards that traffic.
 
-**Warning**: `cql-proxy` in its current state works well, and you should give it a try. However, it is still under development, so things might break or change. 
+**Note**: `cql-proxy` was made as a genrally available release on `2/16/2022`. See [this blog](https://www.datastax.com/blog/easily-migrate-apache-cassandra-workloads-to-datastaxs-serverless-dbaas-with-our-cql-proxy) for additional details.
 
 Please give it a try and let us know what you think!
 
