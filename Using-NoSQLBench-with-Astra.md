@@ -2,6 +2,7 @@
 > To be adapted from source 2 [https://ds-steven-matison.github.io/nosqlbench/astra/](https://ds-steven-matison.github.io/nosqlbench/astra/)
 > https://docs.datastax.com/en/astra/docs/test-loading-data-with-nosqlbench.html
 > https://docs.nosqlbench.io/docs/nosqlbench/introduction/ To be adapted from source 3 [https://github.com/hemidactylus/nbws1](https://github.com/hemidactylus/nbws1)
+> To be adapted from source 3 [https://medium.com/building-the-open-data-stack/a-beginners-guide-to-benchmarking-with-nosqlbench-853d1d7d59c4](https://medium.com/building-the-open-data-stack/a-beginners-guide-to-benchmarking-with-nosqlbench-853d1d7d59c4)
 
 
 In a previous article How To: Astra Service Broker I showed you how to setup your environment and spin up a devdb in Astra free tier using the Astra Kubernetes Service Broker. In this next how to I am going to show you how you can use NoSQLBench to test loading data to Astra. For this how to I used Astra UI to create demo cluster, keyspace, and user.

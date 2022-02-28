@@ -1,1 +1,1 @@
-[🏠 Home](https://github.com/datastaxdevs/awesome-astra/wiki) | [AstraDB Docs](https://docs.datastax.com/en/astra/docs/) |  [DataStaxDevs](https://datastax.com/dev) |[Community](https://community.datastax.com/index.html)
+[🏠 Home](https://github.com/datastaxdevs/awesome-astra/wiki) | [AstraDB Docs](https://docs.datastax.com/en/astra/docs/) |  [DataStaxDevs](https://datastax.com/dev) | [Community](https://community.datastax.com/index.html)
