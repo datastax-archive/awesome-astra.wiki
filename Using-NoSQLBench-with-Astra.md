@@ -1,79 +1,206 @@
-> To be adapted from source 1 [https://datastax.jira.com/wiki/spaces/TIB/blog/2021/05/27/2744812134/How+to+use+NoSqlBench+with+Astra](https://datastax.jira.com/wiki/spaces/TIB/blog/2021/05/27/2744812134/How+to+use+NoSqlBench+with+Astra)
-> To be adapted from source 2 [https://ds-steven-matison.github.io/nosqlbench/astra/](https://ds-steven-matison.github.io/nosqlbench/astra/)
-> https://docs.datastax.com/en/astra/docs/test-loading-data-with-nosqlbench.html
-> https://docs.nosqlbench.io/docs/nosqlbench/introduction/ To be adapted from source 3 [https://github.com/hemidactylus/nbws1](https://github.com/hemidactylus/nbws1)
-> To be adapted from source 3 [https://medium.com/building-the-open-data-stack/a-beginners-guide-to-benchmarking-with-nosqlbench-853d1d7d59c4](https://medium.com/building-the-open-data-stack/a-beginners-guide-to-benchmarking-with-nosqlbench-853d1d7d59c4)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Stefano Lottini**, Last Update `2/28/2022`* 
 
+> [Reference documentation](https://docs.nosqlbench.io/docs/nosqlbench/introduction/)
 
-In a previous article How To: Astra Service Broker I showed you how to setup your environment and spin up a devdb in Astra free tier using the Astra Kubernetes Service Broker. In this next how to I am going to show you how you can use NoSQLBench to test loading data to Astra. For this how to I used Astra UI to create demo cluster, keyspace, and user.
+> [Reference documentation with Astra](https://docs.datastax.com/en/astra/docs/test-loading-data-with-nosqlbench.html)
 
-Before Getting Started
-Be sure you have a working NoSQLBench (nb or nb.jar). You can find information about how to get started with NoSQLBench on my NoSQLBench Blog.
+**📋 On this page**
+- [A - Overview](#a---overview)
+- [B - Prerequisites](#b---prerequisites)
+- [C - Installation](#c---installation)
+- [D - Usage](#d---usage)
 
-Make sure your Astra secure bundle is available to your nosqlbench instance. In this example I downloaded the bundle from Astra UI then copied to /tmp.
+## A - Overview
 
-Start Astra Benchmarking with NoSQLBench
+### 📘 What is NoSQLBench ?
 
-nb run cql-iot astra \
-    username=demo \
-    password=demo2020 \
-    keyspace=demo \
-    secureconnectbundle=/tmp/secure-connect-demo.zip
+NoSQLBench is a powerful, state-of-the-art tool for emulating real application
+workloads and direct them to actual target data stores for reliable,
+reproducible benchmarking.
 
-or
+NoSQLBench is extremely customizable, yet comes with many pre-defined workloads,
+ready for several types of distributed, NoSQL data systems. One of the target
+databases is Cassandra/Astra DB, supported out-of-the-box by NoSQLBench and
+complemented by some ready-made realistic workloads for benchmarking.
 
+At the heart of NoSQLBench are a few principles:
 
-java -jar nb.jar cql-iot astra \
-    username=demo \
-    password=demo2020 \
-    keyspace=demo \
-    secureconnectbundle=/tmp/secure-connect-demo.zip
+- ease-of-use, meaning that one can start using it without learning all layers of customizability;
+- modularity in the design: building a new driver is comparatively easy;
+- workloads are reproducible down to the individual statement (no "actual randomness" involved);
+- reliable performance timing, i.e. care is taken on the client side to avoid unexpected JVM pauses.
 
-Sample Output
+### 📘  NoSQLBench and Astra DB
 
-Logging to logs/scenario_20201130_132903_455.log
-cqliot_astra_schema: 100.00%/Stopped (details: min=0 cycle=1 max=1) (last report)
-cqliot_astra_rampup: 0.37%/Stopped (details: min=0 cycle=36756 max=10000000)
-cqliot_astra_rampup: 0.88%/Stopped (details: min=0 cycle=88159 max=10000000)
-cqliot_astra_rampup: 1.40%/Stopped (details: min=0 cycle=139760 max=10000000)
-cqliot_astra_rampup: 1.92%/Stopped (details: min=0 cycle=192445 max=10000000)
-cqliot_astra_rampup: 2.44%/Stopped (details: min=0 cycle=243613 max=10000000)
-cqliot_astra_rampup: 2.97%/Stopped (details: min=0 cycle=297122 max=10000000)
-cqliot_astra_rampup: 3.51%/Stopped (details: min=0 cycle=350615 max=10000000)
-cqliot_astra_rampup: 4.02%/Stopped (details: min=0 cycle=402398 max=10000000)
-cqliot_astra_rampup: 4.45%/Stopped (details: min=0 cycle=444902 max=10000000)
-cqliot_astra_rampup: 4.99%/Stopped (details: min=0 cycle=499381 max=10000000)
-cqliot_astra_rampup: 5.53%/Stopped (details: min=0 cycle=552956 max=10000000)
-cqliot_astra_rampup: 6.08%/Stopped (details: min=0 cycle=607688 max=10000000)
-cqliot_astra_rampup: 6.56%/Stopped (details: min=0 cycle=656076 max=10000000)
-cqliot_astra_rampup: 7.04%/Stopped (details: min=0 cycle=704018 max=10000000)
-cqliot_astra_rampup: 7.55%/Stopped (details: min=0 cycle=754986 max=10000000)
-cqliot_astra_rampup: 8.10%/Stopped (details: min=0 cycle=809898 max=10000000)
-cqliot_astra_rampup: 8.89%/Stopped (details: min=0 cycle=888542 max=10000000)
-cqliot_astra_rampup: 8.89%/Stopped (details: min=0 cycle=888542 max=10000000)
-cqliot_astra_rampup: 9.19%/Stopped (details: min=0 cycle=919438 max=10000000)
-cqliot_astra_rampup: 9.71%/Stopped (details: min=0 cycle=970703 max=10000000)
-cqliot_astra_rampup: 10.25%/Stopped (details: min=0 cycle=1025088 max=10000000)
-cqliot_astra_rampup: 10.71%/Stopped (details: min=0 cycle=1070983 max=10000000)
-cqliot_astra_rampup: 11.20%/Stopped (details: min=0 cycle=1120478 max=10000000)
-cqliot_astra_rampup: 11.68%/Stopped (details: min=0 cycle=1168035 max=10000000)
-cqliot_astra_rampup: 12.19%/Stopped (details: min=0 cycle=1219462 max=10000000)
+NoSQLBench uses the (CQL-based) Cassandra Java Drivers, which mean that it
+supports Astra DB natively with its drivers. The only care is in providing
+access to an Astra DB instance, which is done via command-line parameters.
 
-View IOT Data Created in Studio
-Nosqlbench Astra Iot
-Check Out Health Tab
-Nosqlbench Astra Iot Health
-What’s Next?
-Be sure to check out other Astra workloads (cql-tabular and cql-keyvalue). In a future blog I will show you how to create your own workloads. For now you can find more information about other included astra workloads with the following command (look for “astra” in output):
+The only care is that, while running a benchmark against a generic Cassandra
+installation usually entails creation of a keyspace if it does not exist,
+when benchmarking Astra DB you should **make sure the keyspace exists already**
+(the keyspace name can be passed as a command-line parameter when launching
+NoSQLBench).
 
+## B - Prerequisites
 
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+- You should [Download your Secure bundle](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle)
+
+## C - Installation
+
+The following installation instructions are taken from
+[the official NoSQLBench documentation](https://docs.nosqlbench.io/docs/getting_started/00-get-nosqlbench/).
+Please refer to it for more details and updates.
+
+### ✅ Step 1 : Download the binaries
+
+Go to the [releases page](https://github.com/nosqlbench/nosqlbench/releases)
+and download the latest version.
+The suggested option is to download the Linux binary (`nb`),
+but as an alternative the `nb.jar` version can also be used:
+here we assume the Linux binary is used, please see the
+[NoSQLBench documentation](https://docs.nosqlbench.io/docs/getting_started/00-get-nosqlbench/)
+for more on using the JAR.
+
+### ✅ Step 2 : Make executable and put in search path
+
+Once the file is downloaded, make it executable with `chmod +x nb`
+and put it (or make a symlink) somewhere in your system's search path,
+such as `/home/${USER}/.local/bin/`.
+
+As a quick test, try the command `nb --version`.
+
+## D - Usage
+
+### If you already use NoSQLBench
+
+... then all you need to know is that invocations should include the following
+parameters to locate an Astra DB instance and authenticate to it:
+
+```
+nb \
+  [...] \
+  username=CLIENT_ID                                 \
+  password=CLIENT_SECRET                             \
+  secureconnectbundle=/PATH/TO/SECURE-CONNECT-DB.zip \
+  keyspace=KEYSPACE_NAME                             \
+  [...]
+```
+
+In the above, you should pass your Client ID and Client Secret as found in
+the Astra DB Token, and the path to the Secure Bundle zipfile you obtained
+earlier (see [Prerequisites](#b---prerequisites)). Please prepend `./` to
+the bundle path if it is a relative path.
+
+You may want to specify a keyspace, as seen in the sample command quoted here,
+because, as Astra DB does not support the `CREATE KEYSPACE` CQL command,
+it would be your responsibility to match the keyspace used in the benchmark
+with the name of an existing one. Please inspect the contents of your
+workload `yaml` file more closely for more details on the keyspace name used
+by default.
+
+### A quick-start for beginners
+
+There is a comprehensive [Getting Started page](https://docs.nosqlbench.io/docs/getting_started/01-example-commands/)
+on NoSQLBench documentation, so here only a couple of sample full commands will be given.
+Please consult the full documentation for more options and configurations.
+
+Some of the ready-made workloads included with NoSQLBench are specific
+for benchmarking realistic usage patterns of Cassandra/Astra DB.
+A quick way to get started is to launch those workloads with the
+"workload scenario" syntax (where the 'scenario' specifies that you are
+targeting an Astra DB instance).
+
+#### "cql-keyvalue" workload
+
+The following will run the "cql-keyvalue" workload, specifically its "astra" scenario,
+on an Astra DB instance:
+
+```bash
+nb cql-keyvalue astra                                \
+  username=CLIENT_ID                                 \
+  password=CLIENT_SECRET                             \
+  secureconnectbundle=/PATH/TO/SECURE-CONNECT-DB.zip \
+  keyspace=KEYSPACE_NAME
+```
+
+Alternatively, if you are using the `jar` version of the tool,
+
+```bash
+java -jar nb.jar cql-keyvalue astra                  \
+  username=CLIENT_ID                                 \
+  password=CLIENT_SECRET                             \
+  secureconnectbundle=/PATH/TO/SECURE-CONNECT-DB.zip \
+  keyspace=KEYSPACE_NAME
+```
+
+This workload emulates usage of Astra DB/Cassandra as a simple key-value store,
+and does so by alternating "random" reads and writes to a single table.
+A preliminar "rampup" phase is run, consisting only of writes, and then the "main"
+phase takes place (this structure is a rather universal features of these benchmarks).
+
+(Note: most likely you may want to add further options, such as
+[`cyclerate`](https://docs.nosqlbench.io/docs/reference/core-activity-parameters/#cyclerate),
+`rampup-cycles`, `main-cycles` or
+[`--progress console`](https://docs.nosqlbench.io/docs/reference/command-line/#execution-options).
+See the NoSQLBench docs and inspect the workload `yaml` for more).
+
+The above command, as things progress, will produce an output similar to:
+
+```
+cqlkeyvalue_astra_schema: 100.00%/Stopped (details: min=0 cycle=1 max=1) (last report)
+cqlkeyvalue_astra_rampup: 15.60%/Running (details: min=0 cycle=234 max=1500)
+cqlkeyvalue_astra_rampup: 32.40%/Running (details: min=0 cycle=486 max=1500)
+[...]
+cqlkeyvalue_astra_main: 96.67%/Running (details: min=0 cycle=1450 max=1500)
+cqlkeyvalue_astra_main: 100.00%/Running (details: min=0 cycle=1500 max=1500) (last report)
+```
+
+followed by a final summary - reflected also in files in the `logs/` directory,
+similar to:
+
+```
+-- Gauges ----------------------------------------------------------------------
+cqlkeyvalue_astra_main.cycles.config.burstrate
+             value = 55.00000000000001
+
+[...]
+
+cqlkeyvalue_astra_schema.tokenfiller
+             count = 57086
+         mean rate = 941.29 calls/second
+     1-minute rate = 940.67 calls/second
+     5-minute rate = 939.91 calls/second
+    15-minute rate = 939.71 calls/second
+```
+
+You may want to check that at this point a new table has been created,
+if it did not exist yet, in the keyspace.
+
+#### "cql-iot" workload
+
+Similar to the above for the "cql-iot" workload, aimed at emulating
+time-series-based reads and writes for a hypothetical IoT system:
+
+```bash
+nb cql-iot astra                                     \
+  username=CLIENT_ID                                 \
+  password=CLIENT_SECRET                             \
+  secureconnectbundle=/PATH/TO/SECURE-CONNECT-DB.zip \
+  keyspace=KEYSPACE_NAME
+```
+
+#### Other workloads
+
+You can inspect all available workloads with:
+
+```
 nb --list-scenarios
+```
 
-Looking for more?
-Be sure to check out the following NoSqlBench links:
+and look for `astra` in the output example scenario invocations there.
 
-GitHub Repo:GitHub - nosqlbench/nosqlbench: The open source, pluggable, nosql benchmarking suite. 
-
-Doc Site: NoSQLBench 
-
-Join us on Discord: Join the NoSQLBench Discord Server! 
+Moreover, you can [design your own workload](https://docs.nosqlbench.io/docs/workloads_101/00-designing-workloads/).
