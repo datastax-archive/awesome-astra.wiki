@@ -8,11 +8,11 @@ This page will cover different ways to connect to Astra using the Java language.
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="250px"/>
 
 ### DATABASE (Apache Cassandra™)
-- **{[{CQL} = Cassandra Drivers](#):** *Main connection to Cassandra*
+- **[{CQL} = Cassandra Drivers](#):** *Main connection to Cassandra*
 - **[{REST} = Stargate REST Api](#):** *CQL exposes as stateless rest resources*
 - **[{DOC} = Stargate Document Api](#):** *Use Cassandra as a Document DB*
-- **{GRAPHQL} = [Stargate GraphQL](#):** *Create your tables and interact with generated CRUD*
-- **{gRPC} = [Stargate gRPC](#):** *CQL exposes through serialized protobuf*
+- **[{GRAPHQL} = Stargate GraphQL](#):** *Create your tables and interact with generated CRUD*
+- **[{gRPC} = Stargate gRPC](#):** *CQL exposes through serialized protobuf*
 
 ### STREAMING (Apache Pulsar™)
 - **{Pulsar Client} = [Pulsar Client](#)**: *Create Producer, Consumers, Subscriptions..*
