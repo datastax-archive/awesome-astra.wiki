@@ -1,6 +1,6 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/17/2022`* 
 
-- ⚠️ This page is work in progress. Please contact [cedrick.lunven@datastax.com](cedrickl.lunven@datastax.com) to prioritize one chapter
+- ⚠️ This page is work in progress. Please contact [cedrick.lunven@datastax.com](cedrick.lunven@datastax.com) to prioritize one chapter
 
 This page will cover different ways to connect to Astra using the Java language. First, please be aware that all techniques and codes shown on this page have been implemented for you in a dedicated Software Development Kit documented [here](https://github.com/datastax/astra-sdk-java/wiki).
 
