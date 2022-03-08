@@ -2,10 +2,11 @@
 
 - ⚠️ This page is work in progress. Please contact [cedrickl.lunven@datastax.com](cedrickl.lunven@datastax.com) to prioritize one chapter
 
-## Table of Content
+This page will cover different ways to connect to Astra using the Java language. First, please be aware that all techniques and codes shown on this page have been implemented for you in a dedicated Software Development Kit documented [here](https://github.com/datastax/astra-sdk-java/wiki).
+
+## Pick your Interface
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="300px"/>
 
-1. [Overview](#)
 2. [Cassandra Drivers (cql)](#)
 3. [Stargate REST Api](#)
 4. [Stargate Document Api](#)
@@ -14,14 +15,6 @@
 7. [Pulsar Client](#)
 8. [Pulsar Admin](#)
 9. [Devops API](#)
-
-## 1 - Overview
-
-Astra offers a lot of different interfaces. For each of those you can connect with Java on multiple ways. We have organized this page per interface.
-
-This page will cover different ways to connect to Astra using the Java language. First, please be aware that all techniques and codes shown on this page have been implemented for you in a dedicated Software Development Kit documented [here](https://github.com/datastax/astra-sdk-java/wiki).
-
-Finally, you can navigate the wiki and find dedicated pages for frameworks like `Spring`, `Micronaut` or `Quarkus`.
 
 ## 2. Cassandra Drivers (cql)
 
