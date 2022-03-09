@@ -17,9 +17,11 @@
 ### CORE PLATFORM
 - **[{Devops API}](#)"**: *Rest Apis to automate deployments* 
 
-## 2. Cassandra Drivers (cql)
+## CQL Cassandra Drivers
 
-### ✅ Working with Driver 3.x
+> ℹ️  *The drivers reference documentation can be found [HERE](https://docs.datastax.com/en/developer/java-driver/4.13/), in this documentation we focused on connectivity with AstraDB.*
+
+### ✅ Driver version 3.x
 
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/)
 
