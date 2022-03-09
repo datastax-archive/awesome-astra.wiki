@@ -66,7 +66,15 @@ java --version
 #### 🖥️ . Sample Code (project [astra-driver3x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver3x))
 
 ```java
+import java.io.File;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import com.datastax.driver.core.Cluster;
+import com.datastax.driver.core.Session;
+
 public class AstraDriver3x {    
+ 
+ // Define inputs
  static final String ASTRA_ZIP_FILE = "<path_to_secureConnectBundle.zip>";
  static final String ASTRA_USERNAME = "<provide_a_clientId>";
  static final String ASTRA_PASSWORD = "<provide_a_clientSecret>";
@@ -74,9 +82,8 @@ public class AstraDriver3x {
     
  public static void main(String[] args) {
   Logger logger = LoggerFactory.getLogger(AstraDriver3x.class);
-  File cloudSecureConnectBundleFile = new File(ASTRA_ZIP_FILE);
   try(Cluster cluster = Cluster.builder()
-    .withCloudSecureConnectBundle(cloudSecureConnectBundleFile)
+    .withCloudSecureConnectBundle(new File(ASTRA_ZIP_FILE))
     .withCredentials(ASTRA_USERNAME, ASTRA_PASSWORD)
     .build() ) {
       Session session = cluster.connect(ASTRA_KEYSPACE);
@@ -85,6 +92,7 @@ public class AstraDriver3x {
   logger.info("[OK] Success");
   System.exit(0);
  }
+
 }
 ```
 
