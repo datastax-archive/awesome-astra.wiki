@@ -3,7 +3,7 @@
 ## ⚔️ Choose your interface
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="300px"/>
 
-### [DATABASE (Apache Cassandra™)](#)
+> ### [DATABASE (Apache Cassandra™)](#)
 
 | Interface      |Description|
 |:--------------:|:-----------|
@@ -13,29 +13,26 @@
 | [![cql](https://dabuttonfactory.com/button.png?t=GRAPHQL+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-graphql) |Create tables and use generated CRUD|
 | [![cql](https://dabuttonfactory.com/button.png?t=gRPC+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-grpc) |CQL exposes through serialized protobuf|
 
-### [STREAMING (Apache Pulsar™)](#)
+> ### [STREAMING (Apache Pulsar™)](#)
 
 | Interface      |Description|
 |:--------------:|:-----------|
-| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Client&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#) | Create Producer, Consumers, Subscriptions..|
-| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Admin&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#) | Administrate your Pulsar cluster|
+| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Client&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#pulsar-client) | Create Producer, Consumers, Subscriptions..|
+| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Admin&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#pulsar-admin) | Administrate your Pulsar cluster|
 
-### [CORE PLATFORM](#)
+> ### [CORE PLATFORM](#)
 
 | Interface      |Description|
 |:--------------:|:-----------|
-| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Organization&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#) | Manage users and roles|
-| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+DB&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#) | Manage Databases|
-| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Streaming&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#) | Manage Streaming|
-
-
-
+| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Organization&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-api) | Manage users and roles|
+| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+DB&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-api) | Manage Databases|
+| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Streaming&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-api) | Manage Streaming|
 
 ## CQL Cassandra Drivers
 
-ℹ️  *Drivers reference documentation can be found [HERE](https://docs.datastax.com/en/developer/java-driver/4.13/), in this page we focused on connectivity with AstraDB.*
+ℹ️ *Drivers reference documentation can be found [HERE](https://docs.datastax.com/en/developer/java-driver/4.13/), in this page we focused on connectivity with AstraDB.*
 
-### ✅ Driver version 3.x
+### Driver version 3.x
 
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/)
 
@@ -46,7 +43,7 @@
 java --version
 ```
 
-#### Project Setup
+#### 📦 Setup Project
 
 - Update your `pom.xml` file with 
 
@@ -68,8 +65,7 @@ java --version
 </dependency>
 ```
 
-
-#### Sample Code
+#### 🖥️ Sample Code
 
 ```java
 File cloudSecureConnectBundleFile = new File("/tmp/secure-connect.zip");
