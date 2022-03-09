@@ -51,11 +51,9 @@ java --version
 
 #### 📦 Setup Project
 
-- Please note that at leat the version 3.8 is mandatory to allow connections to Astra.
+- Please note that version **3.8+** is required to connect to Astra.
 
-
-
-- Update your `pom.xml` file with the latest version of the 3.x libraries ([![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/))
+- Update your `pom.xml` file with the latest version of the 3.x libraries: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/)
 
 ```xml
 <dependency>
