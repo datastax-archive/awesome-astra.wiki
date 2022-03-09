@@ -62,8 +62,32 @@ java --version
 #### 🖥️ . Sample Code (project [astra-driver4x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver4x))
 
 ```java
-import java.io.File;
+import java.nio.file.Paths;
 import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import com.datastax.oss.driver.api.core.CqlSession;
+
+public class AstraDriver4x {
+ 
+ static final String ASTRA_ZIP_FILE = "<path_to_secureConnectBundle.zip>";
+ static final String ASTRA_USERNAME = "<provide_a_clientId>";
+ static final String ASTRA_PASSWORD = "<provide_a_clientSecret>";
+ static final String ASTRA_KEYSPACE = "<provide_your_keyspace>";
+    
+ public static void main(String[] args) {
+   Logger logger = LoggerFactory.getLogger(AstraDriver4x.class);
+   try (CqlSession cqlSession = CqlSession.builder()
+     .withCloudSecureConnectBundle(Paths.get(ASTRA_ZIP_FILE))
+     .withAuthCredentials(ASTRA_USERNAME, ASTRA_PASSWORD)
+     .withKeyspace(ASTRA_KEYSPACE)
+     .build()) {
+     logger.info("[OK] Welcome to ASTRA. Connected to Keyspace {}", cqlSession.getKeyspace().get());
+   }
+   logger.info("[OK] Success");
+   System.exit(0);
+ }
+
+}
 ```
 
 [![dl](https://dabuttonfactory.com/button.png?t=Download+Project&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
