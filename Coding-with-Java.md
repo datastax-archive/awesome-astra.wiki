@@ -7,7 +7,7 @@
 - **[{CQL Cassandra Drivers}](#):** *Main connection to Cassandra*
 - **[{REST Apis} ](#):** *CQL exposes as stateless rest resources (Stargate)*
 - **[{DOC Apis} ](#):** *Use Cassandra as a Document DB (Stargate)*
-- **[{GRAPHQL Apis} ](#):** *Create your tables and interact with generated CRUD (Stargate)*
+- **[{GRAPHQL Apis} ](#):** *Create tables and use generated CRUD operations (Stargate)*
 - **[{gRPC Apis} ](#):** *CQL exposes through serialized protobuf (Stargate)*
 
 ### STREAMING (Apache Pulsar™)
