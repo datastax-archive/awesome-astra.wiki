@@ -73,7 +73,7 @@ java --version
 </dependency>
 ```
 
-#### 🖥️ Sample Code (code on github [astra-driver3x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver3x))
+#### 🖥️ . Sample Code (project [astra-driver3x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver3x))
 
 ```java
 File cloudSecureConnectBundleFile = new File("/tmp/secure-connect.zip");
