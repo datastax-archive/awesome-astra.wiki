@@ -77,7 +77,7 @@ try(Cluster cluster = Cluster.builder()
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core)
 
 
-## 3. Stargate REST Api
+## Stargate REST Api
 
 - Principles
 - Limitations
@@ -89,7 +89,7 @@ try(Cluster cluster = Cluster.builder()
   - Select
   - delete
 
-## 4. Stargate Document Api
+## Stargate Document Api
 
 - Principle (document shredding)
 - Authentication
@@ -101,7 +101,7 @@ try(Cluster cluster = Cluster.builder()
   - Select
   - delete
 
-## 5. Stargate GraphQL
+## Stargate GraphQL
 
 ### 5.1 Cql First
 - Principle
@@ -113,13 +113,13 @@ try(Cluster cluster = Cluster.builder()
   - Select
   - delete
 
-## 6. Stargate gRPC
+## Stargate gRPC
 
-## 7. Pulsar Client
+## Pulsar Client
 
-## 8. Pulsar Admin
+## Pulsar Admin
 
-## 9 . Devops API
+## Devops API
 
 
 
