@@ -19,7 +19,7 @@
 
 ## CQL Cassandra Drivers
 
-> ℹ️  *The drivers reference documentation can be found [HERE](https://docs.datastax.com/en/developer/java-driver/4.13/), in this documentation we focused on connectivity with AstraDB.*
+> ℹ️  *Drivers reference documentation can be found [HERE](https://docs.datastax.com/en/developer/java-driver/4.13/), in this page we focused on connectivity with AstraDB.*
 
 ### ✅ Driver version 3.x
 
