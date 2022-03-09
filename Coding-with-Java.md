@@ -4,11 +4,14 @@
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="250px"/>
 
 ### [DATABASE (Apache Cassandra™)](#)
-- **[{CQL Cassandra Drivers}](#):** *Main connection to Cassandra*
-- **[{REST Apis} ](#):** *CQL exposes as stateless rest resources (Stargate)*
-- **[{DOC Apis} ](#):** *Use Cassandra as a Document DB (Stargate)*
-- **[{GRAPHQL Apis} ](#):** *Create tables and use generated CRUD (Stargate)*
-- **[{gRPC Apis} ](#):** *CQL exposes through serialized protobuf (Stargate)*
+
+| Interface      |Description|
+|:--------------:|:-----------|
+| ![cql](https://dabuttonfactory.com/button.png?t=Cassandra+Drivers+CQL&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90) | Main connection to Cassandra|
+| ![cql](https://dabuttonfactory.com/button.png?t=Rest+apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90) |*CQL exposes as stateless rest resources (Stargate)* |
+| ![cql](https://dabuttonfactory.com/button.png?t=Document+apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90) |*Use Cassandra as a Document DB (Stargate)* |
+| ![cql](https://dabuttonfactory.com/button.png?t=GRAPHQL+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90) |*Create tables and use generated CRUD (Stargate)*|
+| ![cql](https://dabuttonfactory.com/button.png?t=gRPC+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90) |*CQL exposes through serialized protobuf (Stargate)*|
 
 ### STREAMING (Apache Pulsar™)
 - **[{Pulsar Client} ](#)**: *Create Producer, Consumers, Subscriptions..*
