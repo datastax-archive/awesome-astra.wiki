@@ -73,7 +73,7 @@ java --version
 </dependency>
 ```
 
-#### 🖥️ Sample Code ([astra-driver3x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver3x))
+#### 🖥️ Sample Code (code on github [astra-driver3x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver3x))
 
 ```java
 File cloudSecureConnectBundleFile = new File("/tmp/secure-connect.zip");
@@ -86,9 +86,7 @@ try(Cluster cluster = Cluster.builder()
 }
 ```
 
-#### 📥 Download Project
-
-[![dl](https://dabuttonfactory.com/button.png?t=Download&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
+[![dl](https://dabuttonfactory.com/button.png?t=Download+Project&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
 
 ### Using Java Cassandra Drivers version 4.x
 
