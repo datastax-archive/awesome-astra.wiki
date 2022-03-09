@@ -4,11 +4,11 @@
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="250px"/>
 
 ### [DATABASE (Apache Cassandra™)](#)
-- **[{CQL} = Cassandra Drivers](#):** *Main connection to Cassandra*
-- **[{REST} ](#):** *CQL exposes as stateless rest resources (Stargate)*
-- **[{DOC} ](#):** *Use Cassandra as a Document DB (Stargate)*
-- **[{GRAPHQL} ](#):** *Create your tables and interact with generated CRUD (Stargate)*
-- **[{gRPC} ](#):** *CQL exposes through serialized protobuf (Stargate)*
+- **[{CQL Cassandra Drivers}](#):** *Main connection to Cassandra*
+- **[{REST Apis} ](#):** *CQL exposes as stateless rest resources (Stargate)*
+- **[{DOC Apis} ](#):** *Use Cassandra as a Document DB (Stargate)*
+- **[{GRAPHQL Apis} ](#):** *Create your tables and interact with generated CRUD (Stargate)*
+- **[{gRPC Apis} ](#):** *CQL exposes through serialized protobuf (Stargate)*
 
 ### STREAMING (Apache Pulsar™)
 - **[{Pulsar Client} ](#)**: *Create Producer, Consumers, Subscriptions..*
