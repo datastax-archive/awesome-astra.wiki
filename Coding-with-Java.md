@@ -61,28 +61,30 @@ java --version
   <artifactId>cassandra-driver-core</artifactId>
   <version>${latest3x}</version>
 </dependency>
-<dependency>
-  <groupId>com.datastax.cassandra</groupId>
-  <artifactId>cassandra-driver-mapping</artifactId>
-  <version>${latest3x}</version>
-</dependency>
-<dependency>
-  <groupId>com.datastax.cassandra</groupId>
-  <artifactId>cassandra-driver-extras</artifactId>
-  <version>${latest3x}</version>
-</dependency>
 ```
 
 #### 🖥️ . Sample Code (project [astra-driver3x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver3x))
 
 ```java
-File cloudSecureConnectBundleFile = new File("/tmp/secure-connect.zip");
-try(Cluster cluster = Cluster.builder()
-  .withCloudSecureConnectBundle(cloudSecureConnectBundleFile)
-  .withCredentials("token", "AstraCS:.....")
-  .build() ) {
- Session session = cluster.connect("myKeyspace");
- LOGGER.info("[OK] Welcome to ASTRA. Connected to Keyspace {}", session.getLoggedKeyspace());
+public class AstraDriver3x {    
+ static final String ASTRA_ZIP_FILE = "<path_to_secureConnectBundle.zip>";
+ static final String ASTRA_USERNAME = "<provide_a_clientId>";
+ static final String ASTRA_PASSWORD = "<provide_a_clientSecret>";
+ static final String ASTRA_KEYSPACE = "<provide_your_keyspace>";    
+    
+ public static void main(String[] args) {
+  Logger logger = LoggerFactory.getLogger(AstraDriver3x.class);
+  File cloudSecureConnectBundleFile = new File(ASTRA_ZIP_FILE);
+  try(Cluster cluster = Cluster.builder()
+    .withCloudSecureConnectBundle(cloudSecureConnectBundleFile)
+    .withCredentials(ASTRA_USERNAME, ASTRA_PASSWORD)
+    .build() ) {
+      Session session = cluster.connect(ASTRA_KEYSPACE);
+      logger.info("[OK] Welcome to ASTRA. Connected to Keyspace {}", session.getLoggedKeyspace());
+  }
+  logger.info("[OK] Success");
+  System.exit(0);
+ }
 }
 ```
 
