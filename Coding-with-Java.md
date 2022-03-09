@@ -13,12 +13,23 @@
 | ![cql](https://dabuttonfactory.com/button.png?t=GRAPHQL+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90) |Create tables and use generated CRUD|
 | ![cql](https://dabuttonfactory.com/button.png?t=gRPC+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90) |CQL exposes through serialized protobuf|
 
-### STREAMING (Apache Pulsar™)
-- **[{Pulsar Client} ](#)**: *Create Producer, Consumers, Subscriptions..*
-- **[{Pulsar Admin}](#)**: *Administrate your Pulsar cluster*
+### [STREAMING (Apache Pulsar™)](#)
 
-### CORE PLATFORM
-- **[{Devops API}](#)"**: *Rest Apis to automate deployments* 
+| Interface      |Description|
+|:--------------:|:-----------|
+| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Client&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#) | Create Producer, Consumers, Subscriptions..|
+| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Admin&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#) | Administrate your Pulsar cluster|
+
+### [CORE PLATFORM](#)
+
+| Interface      |Description|
+|:--------------:|:-----------|
+| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Organization&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#) | Manage users and roles|
+| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+DB&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#) | Manage Databases|
+| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Streaming&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#) | Manage Streaming|
+
+
+
 
 ## CQL Cassandra Drivers
 
