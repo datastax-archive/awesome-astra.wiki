@@ -3,7 +3,7 @@
 ## ⚔️ Choose your interface
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="250px"/>
 
-### DATABASE (Apache Cassandra™)
+### [DATABASE (Apache Cassandra™)](#)
 - **[{CQL} = Cassandra Drivers](#):** *Main connection to Cassandra*
 - **[{REST} ](#):** *CQL exposes as stateless rest resources (Stargate)*
 - **[{DOC} ](#):** *Use Cassandra as a Document DB (Stargate)*
