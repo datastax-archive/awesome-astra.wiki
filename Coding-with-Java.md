@@ -30,14 +30,20 @@
 
 ## CQL Cassandra Drivers
 
-ℹ️ *Drivers reference documentation can be found [HERE](https://docs.datastax.com/en/developer/java-driver/4.13/), in this page we focused on connectivity with AstraDB.*
+*Drivers reference documentation can be found [HERE](https://docs.datastax.com/en/developer/java-driver/4.13/), this page is focused on connectivity with Astra DB only*.
 
-### Driver version 3.x
+### Using Java Cassandra Drivers version 3.x
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/)
+#### 📦 Prerequisites [ASTRA]
 
-#### 📦 Prerequisites: Java Development Kit (JDK) 8
-- Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**, Validate your installation with
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+- You should [Download your Secure bundle](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle)
+
+#### 📦 Prerequisites [Development Environment]
+
+- You should install **Java Development Kit (JDK) 8**: Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**, Validate your installation with
 
 ```bash
 java --version
@@ -45,23 +51,27 @@ java --version
 
 #### 📦 Setup Project
 
-- Update your `pom.xml` file with 
+- Please note that at leat the version 3.8 is mandatory to allow connections to Astra.
+
+
+
+- Update your `pom.xml` file with the latest version of the 3.x libraries ([![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.cassandra/cassandra-driver-mapping/))
 
 ```xml
 <dependency>
   <groupId>com.datastax.cassandra</groupId>
   <artifactId>cassandra-driver-core</artifactId>
-  <version>3.8</version>
+  <version>${latest3x}</version>
 </dependency>
 <dependency>
   <groupId>com.datastax.cassandra</groupId>
   <artifactId>cassandra-driver-mapping</artifactId>
-  <version>3.8</version>
+  <version>${latest3x}</version>
 </dependency>
 <dependency>
   <groupId>com.datastax.cassandra</groupId>
   <artifactId>cassandra-driver-extras</artifactId>
-  <version>3.8</version>
+  <version>${latest3x}</version>
 </dependency>
 ```
 
@@ -82,7 +92,31 @@ try(Cluster cluster = Cluster.builder()
 
 [![dl](https://dabuttonfactory.com/button.png?t=Download&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
 
-### ✅ Working with Driver 4.x
+### Using Java Cassandra Drivers version 4.x
+
+Version 4 is major redesign of the internal architecture. As such, it is not binary compatible with previous versions. However, most of the concepts remain unchanged, and the new API will look very familiar to 2.x and 3.x users. 
+- If you want to know more the rational is explained [in this blogpost](https://www.datastax.com/blog/introducing-java-driver-4).
+- If you are still using `3.x` and want to migrate you can have a look the [upgrade guide](https://docs.datastax.com/en/developer/java-driver/4.13/upgrade_guide/#4-0-0)
+
+#### 📦 Prerequisites [ASTRA]
+
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+- You should [Download your Secure bundle](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle)
+
+#### 📦 Prerequisites [Development Environment]
+
+- You should install **Java Development Kit (JDK) 8**: Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**, Validate your installation with
+
+```bash
+java --version
+```
+
+#### 📦 Setup Project
+
+- Update your `pom.xml` file with the latest version of the 4.x libraries
+
 
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core)
 
