@@ -95,7 +95,7 @@ public class AstraDriver4x {
 #### 🔗. Extra Resources for Cassandra Drivers 4.x 
 
 - [Multiple Standalone Classes using driver 4.x](https://github.com/DataStax-Examples/java-cassandra-driver-from3x-to4x/tree/master/example-4x/src/main/java/com/datastax/samples)
-- [Spring PetClinic in Reactive](https://github.com/spring-petclinic/spring-petclinic-reactive)
+- [Spring PetClinic in Reactive](https://github.com/spring-petclinic/spring-petclinic-reactive) and specially the [mapper](https://github.com/spring-petclinic/spring-petclinic-reactive/tree/master/src/main/java/org/springframework/samples/petclinic/vet/db)
 
 ### Using Java Cassandra Drivers version 3.x
 
