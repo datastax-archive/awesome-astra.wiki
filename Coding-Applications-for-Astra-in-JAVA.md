@@ -2,9 +2,13 @@
 
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/10/2022`* 
 
-Astra provides include multiple components and for each there are multiple interfaces as shown on the schema on the right. Frameworks and tools to integrate are associated with the interface you need to use. 
+### Overview 
 
-Pick the interface in the table to get relevant instructions and download a working sample. Those are standalone examples please note a *Software developement KIT (SDK)* is also available for you to reduce boilerplate. More information [here](https://github.com/datastax/astra-sdk-java/wiki).
+Astra provides include **multiple components**, and, for each, there are **multiple interfaces** as shown on the schema on the right. Frameworks and tools and methods to integrate with Astra are related to the interface used. 
+
+Pick the interface in the table to get relevant instructions. In most case you download a working sample. Those are standalone examples designed as simple as possible. please note that a *Software developement KIT (SDK)* is also available for you to reduce boilerplate. More information [here](https://github.com/datastax/astra-sdk-java/wiki).
+
+### Pick the interface you need to use
 
 |Component| Interface      |Description|
 |:--------------:|:--------------:|:-----------|
