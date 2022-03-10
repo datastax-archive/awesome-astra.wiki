@@ -1,17 +1,18 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/17/2022`* 
 
-## ⚔️ Choose your interface
+Astra provides multiples interfaces as shown on the schema below. Integration is associated with the interface you want to use. Pick the interface you want to use in the table to get relevant instruction and download a working sample.
+
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="300px"/>
 
 > ### [DATABASE (Apache Cassandra™)](#)
 
-| Interface      |Description|
-|:--------------:|:-----------|
-| [![cql](https://dabuttonfactory.com/button.png?t=Cassandra+Drivers+CQL&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#cql-cassandra-drivers) | Main connection to Cassandra|
-| [![cql](https://dabuttonfactory.com/button.png?t=Rest+apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-rest-api) |CQL exposes as stateless rest resources  |
-| [![cql](https://dabuttonfactory.com/button.png?t=Document+apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-document-api) |Use Cassandra as a Document DB |
-| [![cql](https://dabuttonfactory.com/button.png?t=GRAPHQL+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-graphql) |Create tables and use generated CRUD|
-| [![cql](https://dabuttonfactory.com/button.png?t=gRPC+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-grpc) |CQL exposes through serialized protobuf|
+|Component| Interface      |Description|
+|:--------------:|:--------------:|:-----------|
+|DATABASE (Apache Cassandra™)| [![cql](https://dabuttonfactory.com/button.png?t=Cassandra+Drivers+CQL&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#cql-cassandra-drivers) | Main connection to Cassandra|
+|DATABASE (Apache Cassandra™)| [![cql](https://dabuttonfactory.com/button.png?t=Rest+apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-rest-api) |CQL exposes as stateless rest resources  |
+|DATABASE (Apache Cassandra™)| [![cql](https://dabuttonfactory.com/button.png?t=Document+apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-document-api) |Use Cassandra as a Document DB |
+|DATABASE (Apache Cassandra™)| [![cql](https://dabuttonfactory.com/button.png?t=GRAPHQL+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-graphql) |Create tables and use generated CRUD|
+|DATABASE (Apache Cassandra™)| [![cql](https://dabuttonfactory.com/button.png?t=gRPC+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-grpc) |CQL exposes through serialized protobuf|
 
 > ### [STREAMING (Apache Pulsar™)](#)
 
