@@ -2,7 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/datastaxdevs/awesome-astra/main/java/interfaces2.png" align="right" height="300px"/>
 
-Astra provides multiples interfaces as shown on the schema below. Integration is associated with the interface you want to use. Pick the interface you want to use in the table to get relevant instruction and download a working sample.
+Astra provides include multiple components and for each there are multiple interfaces as shown on the schema on the right. Frameworks and tools to integrate are associated with the interface you need to use. 
+
+Pick the interface in the table to get relevant instructions and download a working sample. Those are standalone examples please note a *Software developement KIT (SDK)* is also available for you to reduce boilerplate. More information [here](https://github.com/datastax/astra-sdk-java/wiki).
 
 |Component| Interface      |Description|
 |:--------------:|:--------------:|:-----------|
