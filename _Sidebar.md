@@ -66,7 +66,7 @@
 <details>
 <summary><b>JAVA</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Java">Overview 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA">Getting Started 🚧</a>
 <li><a href="https://github.com/datastax/astra-sdk-java/wiki">Astra SDK 🌎</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Micronaut">Micronaut</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Spring">Spring 🚧</a>
