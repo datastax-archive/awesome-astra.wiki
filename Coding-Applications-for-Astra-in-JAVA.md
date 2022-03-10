@@ -54,6 +54,27 @@ java --version
 
 - Update your `pom.xml` file with the latest version of the 4.x libraries: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.oss/java-driver-core)
 
+```xml
+<!-- (REQUIRED) -->
+<dependency>
+ <groupId>com.datastax.oss</groupId>
+ <artifactId>java-driver-core</artifactId>
+<version>${latest4x}</version>
+</dependency>
+		
+<!-- OPTIONAL -->
+<dependency>
+ <groupId>com.datastax.oss</groupId>
+ <artifactId>java-driver-query-builder</artifactId>
+ <version>${latest4x}</version>
+</dependency>
+<dependency>
+ <groupId>com.datastax.oss</groupId>
+ <artifactId>java-driver-mapper-runtime</artifactId>
+<version>${latest4x}</version>
+</dependency>
+```
+
 #### 🖥️ . Sample Code (project [astra-driver4x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver4x))
 
 ```java
@@ -162,13 +183,44 @@ public class AstraDriver3x {
 
 - [Multiple Standalone Classes using driver 3.x](https://github.com/DataStax-Examples/java-cassandra-driver-from3x-to4x/tree/master/example-3x/src/main/java/com/datastax/samples)
 
-
-
 ## Stargate REST Api
 
-- Principles
-- Limitations
-- Authentication
+#### ℹ️  Overview
+
+Stargate is a data gateway (Proxy) on top of Apache Cassandra exposing new interface to ease the integration. It is a way to create stateless components (1) and ease the integration with 4 different HTTP Apis (rest, doc, graphQL, gRPC). In this chapter we will cover integration with `REST Apis` also called `DATA` in the swagger specifications.
+
+To know more regarding this interface specially you can have a look to [dedicated section of the wiki](https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest) or [reference Stargate Rest Api Quick Start Guide](https://stargate.io/docs/stargate/1.0/quickstart/quick_start-rest.html).
+
+> ⚠️  *We recommend to use version `V2` (*with V2 in the URL*) as it covers more features and the V1 would be deprecated sooner.
+
+#### 📦 . Prerequisites [ASTRA]
+
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+
+#### 📦 . Prerequisites [Development Environment]
+
+- You should install **Java Development Kit (JDK) 8**: Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**.
+
+- You should install **Apache Maven** to run the sample.
+
+#### 📦 . Setup Project
+
+- You simple need an `HTTP Client` to use the Rest API. There are a lot in the Java languages like [HttpURLConnection](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/HttpURLConnection.html), [HttpClient introduced in Java 11](https://docs.oracle.com/en/java/javase/11/docs/api/java.net.http/java/net/http/HttpClient.html), [Apache HTTPClient](https://hc.apache.org/httpcomponents-client-5.0.x/index.html), [OkHttpClient](https://square.github.io/okhttp/), [Jetty HttpClient](https://www.eclipse.org/jetty/documentation/current/http-client.html). A comparison is provided is this [blogpost](https://www.mocklab.io/blog/which-java-http-client-should-i-use-in-2020/) to make your choice. In this tutorial we will go with `Apache HttpClient`, this is the one used in the SDK, you should adapt the code depending on the framework you choosed.
+
+- Import relevant dependencies for `Apache Http Client` in your `pom.xml`
+
+```xml
+<dependency>
+```
+
+#### 🖥️ . Sample Code (project [astra-restapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```java
+// TODO
+```
+
 - Samples
   - List keyspaces
   - Create Table
