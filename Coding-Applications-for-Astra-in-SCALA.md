@@ -1,13 +1,18 @@
 
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/11/2022`* 
 
-### Working with Python
+### Working with Scala
 
-<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/tile-python.png?raw=true" align="left" height="180px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/tile-scala.png?raw=true" align="left" height="180px"/>
 
 Astra provides include **multiple components**, and, for each, there are **multiple interfaces** as shown on the schema on the right. Frameworks and tools and methods to integrate with Astra are related to the interface used. 
 
-Pick the interface in the table to get relevant instructions. In most case you download a working sample. Those are standalone examples designed as simple as possible. please note that a *Software developement KIT (SDK)* is also available for you to reduce boilerplate. More information [here](https://github.com/datastax/astrapu).
+More to come soon.
+
+More to come soon.
+
+More to come soon.
+
 
 ### Pick the interface you need to use
 
