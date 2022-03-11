@@ -139,6 +139,12 @@ public class AstraDriver4x {
 java --version
 ```
 
+- You should install **Apache Maven**: Use the [reference documentation](https://maven.apache.org/install.html) and validate your installation with
+
+```bash
+mvn -version
+```
+
 #### 📦. Setup Project
 
 - Please note that version **3.8+** is required to connect to Astra.
@@ -216,7 +222,11 @@ To know more regarding this interface specially you can have a look to [dedicate
 
 - You should install **Java Development Kit (JDK) 8**: Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**.
 
-- You should install **Apache Maven** to run the sample.
+- You should install **Apache Maven**: Use the [reference documentation](https://maven.apache.org/install.html) and validate your installation with
+
+```bash
+mvn -version
+```
 
 #### 📦 . Setup Project
 
@@ -419,7 +429,11 @@ api XXX
 
 - You should install **Java Development Kit (JDK) 8**: Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**.
 
-- You should install **Apache Maven** to run the sample.
+- You should install **Apache Maven**: Use the [reference documentation](https://maven.apache.org/install.html) and validate your installation with
+
+```bash
+mvn -version
+```
 
 #### 📦. Setup Project
 
