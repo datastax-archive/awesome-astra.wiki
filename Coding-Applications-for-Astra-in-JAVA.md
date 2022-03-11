@@ -689,12 +689,12 @@ TODO
 TODO
 ```
 
-#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code
 
 ```
 TODO
 ```
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 
