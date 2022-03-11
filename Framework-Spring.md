@@ -42,11 +42,13 @@ mvn -version
 
 - Create your project with [Spring Initializr](start.spring.io). Dependencies needed are `web` and `data-cassandra` but we did the work for you if you click the [template link](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.5.6&packaging=jar&jvmVersion=1.8&groupId=com.datastax.tutorial&artifactId=sdk-quickstart-spring&name=sdk-quickstart-spring&description=Use%20Astra%20Spring%20Boot%20Starter&packageName=com.datastax.tutorial&dependencies=web,data-cassandra)
 
-|Property| Value|
-|:--------------:|:--------------:|
-|**groupId**| `com.datastax.tutorial` |
-|**artifactId**| `sdk-quickstart-spring` |
-|**dependencies**| `Spring Web` and `Spring Data for Cassandra` |
+|Property| Value|Property| Value|
+|:--------------:|:--------------:|:--------------:|:--------------:|
+|**groupId**| `com.datastax.tutorial` |**package**| `com.datastax.tutorial` |
+|**artifactId**| `sdk-quickstart-spring` |**description**| Sample Spring App |
+|**name**| `sdk-quickstart-spring` |**dependencies**| `Spring Web` and `Spring Data for Cassandra`
+|**packaging**| `JAR` |**Java Version**| `8` or `11` |
+
 
 <img src="https://github.com/datastax/astra-sdk-java/blob/main/docs/img/spring-initializr.png?raw=true" />
 
