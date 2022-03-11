@@ -52,7 +52,11 @@ To create a spring boot project, the go to is Spring Initializr available here [
 
 <img src="https://github.com/datastax/astra-sdk-java/blob/main/docs/img/spring-initializr.png?raw=true" />
 
-- Import the application in your favorite IDE but do not start the application immediately. Add the latest version of starter as a dependency in `pom.xml` [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.astra/astra-spring-boot-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.astra/astra-spring-boot-starter/) of `astra-spring-boot-starter` in the project.
+<p>
+
+- Import the application in your favorite IDE but do not start the application immediately. 
+
+- Add the latest version of starter as a dependency in `pom.xml` [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.astra/astra-spring-boot-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.astra/astra-spring-boot-starter/) of `astra-spring-boot-starter` in the project.
 
 ```xml
 <dependency>
@@ -101,37 +105,39 @@ public class SdkQuickstartSpringApplication {
 }
 ```
 
-- Rename `src/main/resources/application.properties` to `src/main/resources/application.yaml`. This step eases the configuration with hierarchical keys. Populate `application.yaml` with the following content and replace the values with expected values (how to retrieve the values are explained in the [Quickstart Astra](https://github.com/datastax/astra-sdk-java/wiki/QuickStart-Astra)
+- Rename `src/main/resources/application.properties` to `src/main/resources/application.yaml`. This step eases the configuration with hierarchical keys. Populate `application.yaml` with the following content and replace the values with expected values (how to retrieve the values are explained in the [Quickstart Astra](https://github.com/datastax/astra-sdk-java/wiki/Astra-SDK-Quickstart)
 
 ```yaml
 astra:
-  application-token: <token>
-  database-id: <your_db_id>
-  database-region: <your_db_region>
-  keyspace: <your_keyspace>
-```
-
-- Change the controller
-
-- Edit the method `hello()` to display something telling the `AstraClient` is initialized
-
-```java
-  @Autowired
-  private AstraClient astraClient;
   
-  @GetMapping("/")
-  public String hello() { 
-    return astraClient.apiDevopsOrganizations().organizationId(); 
-  }
+  # Allow usage of devops and Stargate apis
+  api:
+    application-token: <your_token>
+    database-id: <your_database_id>
+    database-region: <your_database_region>
+  
+  # Connectivity to Cassandra
+  cql:
+    enabled: true
+    download-scb: 
+      enabled: true
+    driver-config:
+      basic:
+        session-keyspace: <your_keyspace>
 ```
 
-- You can now restart the application
+- Start the application
 
 ```bash
 mvn clean install spring-boot:run
 ```
 
-<img src="https://github.com/datastax/astra-sdk-java/blob/main/docs/img/spring-start-log-2.png?raw=true" />
+- Access the resources we created
+  - Get your Organization ID: http://localhost:8080/api/devops/organizationid
+  - Get your Datacenter Name (Spring-data): http://localhost:8080/api/spring-data/datacenter
+  - Get your Datacenter Name (cql): http://localhost:8080/api/cql/datacenter
+
+[![dl](https://dabuttonfactory.com/button.png?t=Download+Project&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
 
 
 ## 5. Spring Data Cassandra
