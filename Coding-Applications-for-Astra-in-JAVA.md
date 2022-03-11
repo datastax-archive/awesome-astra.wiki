@@ -48,7 +48,7 @@ Version 4 is major redesign of the internal architecture. As such, it is not bin
 java --version
 ```
 
-#### 📦.  Setup Project
+#### 📦. Setup Project
 
 - Any version `4.x` should be compatible with Astra.
 
@@ -115,14 +115,14 @@ public class AstraDriver4x {
 
 ### Using Java Cassandra Drivers version 3.x
 
-#### 📦 . Prerequisites [ASTRA]
+#### 📦. Prerequisites [ASTRA]
 
 - You should have an [Astra account](http://astra.datastax.com/)
 - You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
 - You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
 - You should [Download your Secure bundle](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle)
 
-#### 📦 . Prerequisites [Development Environment]
+#### 📦. Prerequisites [Development Environment]
 
 - You should install **Java Development Kit (JDK) 8**: Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**, Validate your installation with
 
@@ -130,7 +130,7 @@ public class AstraDriver4x {
 java --version
 ```
 
-#### 📦 . Setup Project
+#### 📦. Setup Project
 
 - Please note that version **3.8+** is required to connect to Astra.
 
@@ -144,7 +144,7 @@ java --version
 </dependency>
 ```
 
-#### 🖥️ . Sample Code (project [astra-driver3x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver3x))
+#### 🖥️. Sample Code (project [astra-driver3x](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-driver3x))
 
 ```java
 import java.io.File;
@@ -215,9 +215,13 @@ To know more regarding this interface specially you can have a look to [dedicate
 
 ```xml
 <dependency>
+  <groupId>org.apache.httpcomponents.client5</groupId>
+  <artifactId>httpclient5</artifactId>
+  <version>5.1.3</version>
+</dependency>
 ```
 
-#### 🖥️ . Sample Code (project [astra-restapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code (project [astra-httpclient-restapi](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-httpclient-restapi)).
 
 ```java
 public class AstraRestApiHttpClient {
@@ -252,7 +256,8 @@ public class AstraRestApiHttpClient {
 - List keyspaces
 
 ```java
-private static void listKeyspaces(CloseableHttpClient httpClient, String apiRestEndpoint) throws Exception {
+private static void listKeyspaces(CloseableHttpClient httpClient, String apiRestEndpoint) 
+throws Exception {
  // Build Request
  HttpGet listKeyspacesReq = new HttpGet(apiRestEndpoint + "/v2/schemas/keyspaces");
  listKeyspacesReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
@@ -308,8 +313,10 @@ private static void listKeyspaces(CloseableHttpClient httpClient, String apiRest
 ```
 
 ```java
-private static void createTable(CloseableHttpClient httpClient, String apiRestEndpoint) throws Exception {
-  HttpPost createTableReq = new HttpPost(apiRestEndpoint + "/v2/schemas/keyspaces/" + ASTRA_DB_KEYSPACE + "/tables");
+private static void createTable(CloseableHttpClient httpClient, String apiRestEndpoint) 
+throws Exception {
+  HttpPost createTableReq = new HttpPost(apiRestEndpoint 
+       + "/v2/schemas/keyspaces/" + ASTRA_DB_KEYSPACE + "/tables");
   createTableReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
   String createTableJson = "{...JSON.....}";
   createTableReq.setEntity(new StringEntity(createTableJson, ContentType.APPLICATION_JSON));
@@ -329,8 +336,10 @@ private static void createTable(CloseableHttpClient httpClient, String apiRestEn
 ![row](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/data-rows.png?raw=true)
 
 ```java
-private static void insertRow(CloseableHttpClient httpClient, String apiRestEndpoint) throws Exception {
-  HttpPost insertCedrick = new HttpPost(apiRestEndpoint + "/v2/keyspaces/" + ASTRA_DB_KEYSPACE + "/users" );
+private static void insertRow(CloseableHttpClient httpClient, String apiRestEndpoint) 
+throws Exception {
+  HttpPost insertCedrick = new HttpPost(apiRestEndpoint + "/v2/keyspaces/" 
+   + ASTRA_DB_KEYSPACE + "/users" );
   insertCedrick.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
   insertCedrick.setEntity(new StringEntity("{"
     + " \"firstname\": \"Cedrick\","
@@ -351,10 +360,12 @@ private static void insertRow(CloseableHttpClient httpClient, String apiRestEndp
 - Retrieve a row
 
 ```java
-private static void retrieveRow(CloseableHttpClient httpClient, String apiRestEndpoint) throws Exception {
+private static void retrieveRow(CloseableHttpClient httpClient, String apiRestEndpoint) 
+throws Exception {
 
   // Build Request
-  HttpGet rowReq = new HttpGet(apiRestEndpoint + "/v2/keyspaces/" + ASTRA_DB_KEYSPACE + "/users/Cedrick/Lunven" );
+  HttpGet rowReq = new HttpGet(apiRestEndpoint + "/v2/keyspaces/" 
+    + ASTRA_DB_KEYSPACE + "/users/Cedrick/Lunven" );
   rowReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
         
   // Execute Request
@@ -372,15 +383,36 @@ private static void retrieveRow(CloseableHttpClient httpClient, String apiRestEn
 
 ## Stargate Document Api
 
-- Principle (document shredding)
-- Authentication
-- Limitations
-- Samples
-  - List namespaces
-  - Create collection
-  - Insert data
-  - Select
-  - delete
+#### ℹ️  Overview
+
+api XXX
+
+#### 📦. Prerequisites [ASTRA]
+
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+
+#### 📦. Prerequisites [Development Environment]
+
+- You should install **Java Development Kit (JDK) 8**: Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**.
+
+- You should install **Apache Maven** to run the sample.
+
+#### 📦. Setup Project
+
+- Import relevant dependencies for `Apache Http Client` in your `pom.xml`. Jackon is also helpful to serialize or unserialized Java Objects as JSON.
+
+```xml
+<dependency>
+  <groupId>org.apache.httpcomponents.client5</groupId>
+  <artifactId>httpclient5</artifactId>
+  <version>5.1.3</version>
+</dependency>
+```
+
+#### 🖥️. Sample Code (project [astra-httpclient-docapi](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-httpclient-docapi)).
+
 
 ## Stargate GraphQL
 
