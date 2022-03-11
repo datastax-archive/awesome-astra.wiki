@@ -113,6 +113,8 @@ public class AstraDriver4x {
 - [Multiple Standalone Classes using driver 4.x](https://github.com/DataStax-Examples/java-cassandra-driver-from3x-to4x/tree/master/example-4x/src/main/java/com/datastax/samples)
 - [Spring PetClinic in Reactive](https://github.com/spring-petclinic/spring-petclinic-reactive) and specially the [mapper](https://github.com/spring-petclinic/spring-petclinic-reactive/tree/master/src/main/java/org/springframework/samples/petclinic/vet/db)
 
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+
 ### Using Java Cassandra Drivers version 3.x
 
 #### 📦. Prerequisites [ASTRA]
@@ -182,6 +184,8 @@ public class AstraDriver3x {
 #### 🔗. Extra Resources for Cassandra Drivers 3.x 
 
 - [Multiple Standalone Classes using driver 3.x](https://github.com/DataStax-Examples/java-cassandra-driver-from3x-to4x/tree/master/example-3x/src/main/java/com/datastax/samples)
+
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
 
 ## Stargate REST Api
 
@@ -381,6 +385,8 @@ throws Exception {
 
 [![dl](https://dabuttonfactory.com/button.png?t=Download+Project&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
 
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+
 ## Stargate Document Api
 
 #### ℹ️  Overview
@@ -413,6 +419,7 @@ api XXX
 
 #### 🖥️. Sample Code (project [astra-httpclient-docapi](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-httpclient-docapi)).
 
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
 
 ## Stargate GraphQL
 
@@ -448,6 +455,8 @@ TODO
 TODO
 ```
 
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+
 ### 5.2 GraphQl Types First
 
 #### ℹ️  Overview
@@ -479,6 +488,8 @@ TODO
 ```
 TODO
 ```
+
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
 
 ## Stargate gRPC
 
@@ -512,6 +523,8 @@ TODO
 TODO
 ```
 
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+
 ## Pulsar Client
 
 #### ℹ️  Overview
@@ -543,6 +556,8 @@ TODO
 ```
 TODO
 ```
+
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
 
 ## Pulsar Admin
 
@@ -576,9 +591,11 @@ TODO
 TODO
 ```
 
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+
 ## Devops API
 
-### Database API
+### Devops Database API
 
 #### ℹ️  Overview
 
@@ -610,7 +627,9 @@ TODO
 TODO
 ```
 
-### Streaming API
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+
+### Devops Streaming API
 
 #### ℹ️  Overview
 
@@ -642,7 +661,9 @@ TODO
 TODO
 ```
 
-### Organization Apis
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+
+### Devops Organization Apis
 
 #### ℹ️  Overview
 
@@ -674,5 +695,6 @@ TODO
 TODO
 ```
 
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
 
 
