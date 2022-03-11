@@ -24,18 +24,18 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-python.png?raw=true" height="150px" width="150px"/>
 </a>&nbsp;&nbsp;
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Go">
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-go.png?raw=true" height="130px" width="150px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-go.png?raw=true" height="150px" width="150px"/>
 </a>
 
-<p>
+<p><br/>
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Scala">
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-scala.png?raw=true" height="130px" width="150px"/>
-</a>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-scala.png?raw=true" height="150px" width="150px"/>
+</a>&nbsp;&nbsp;
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Rust">
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-rust.png?raw=true" height="130px" width="150px"/>
-</a>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-rust.png?raw=true" height="150px" width="150px"/>
+</a>&nbsp;&nbsp;
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-CSharp">
-<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-csharp.png?raw=true" height="130px" width="150px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-csharp.png?raw=true" height="150px" width="150px"/>
 </a>
 
 ### 📦 Using Astra with
