@@ -49,6 +49,12 @@ Version 4 is major redesign of the internal architecture. As such, it is not bin
 java --version
 ```
 
+- You should install **Apache Maven**: Use the [reference documentation](https://maven.apache.org/install.html) and validate your installation with
+
+```bash
+mvn -version
+```
+
 #### 📦. Setup Project
 
 - Any version `4.x` should be compatible with Astra.
