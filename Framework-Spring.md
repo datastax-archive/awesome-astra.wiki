@@ -52,84 +52,56 @@ To create a spring boot project, the go to is Spring Initializr available here [
 
 <img src="https://github.com/datastax/astra-sdk-java/blob/main/docs/img/spring-initializr.png?raw=true" />
 
-- Import the application in your favorite IDE. Do not try to start the application immediately, it would fail. We did not tell how to connect to Cassandra yet.
-
-- Rename class `SdkQuickstartSpringApplication` to `QuickStartSpring` 
-
-
-With dependencies introduced by Spring Data Cassandra, Spring Boot wants to create beans to connect to Cassandra but, as of now we don't have any backend. We will fix it soon but for now let's add a couple of lines in the main class.  In order to remove  **autoconfigurations**  we use exclude clauses in the annotation `SpringBootApplication` for class `QuickStartSpring`.
-
-- Edit the to match the code below
-
-```java
-package com.datastax.tutorial;
-
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.boot.autoconfigure.cassandra.CassandraAutoConfiguration;
-import org.springframework.boot.autoconfigure.data.cassandra.CassandraDataAutoConfiguration;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RestController;
-
-@RestController
-@SpringBootApplication(exclude = { 
-  CassandraDataAutoConfiguration.class, 
-  CassandraAutoConfiguration.class 
-})
-public class QuickStartSpring {
-
-  public static void main(String[] args) {
-    SpringApplication.run(QuickStartSpring.class, args);
-  }
-  
-  @GetMapping("/")
-  public String hello() { 
-    return "OK"; 
-  }
-}
-```
-
-- Start the application
-
-```bash
-mvn clean install spring-boot:run
-```
-
-**👁️ Expected output**
-
-<img src="https://github.com/datastax/astra-sdk-java/blob/main/docs/img/spring-start-log.png?raw=true" />
-
-- Access the default URL [http://localhost:8080/](http://localhost:8080)
-
-You should have a sample `OK` in your webpage.
-
-**ℹ️ Informations**
-
-- `exclude` avoids Spring-Data-Cassandra to try to connect to Cassandra for now.
-
-- We mark the main class as a rest Controller with `@RestController`. The Spring Boot Web is the dependency need to expose rest endpoint like this
-
-- We create some `hello()` method invoke on `GET` when you access the home page `/`. If everything is ok the application is now running, it is time to connect it to Astra...with the Starter.
-
-- Add the starter dependency
-
-- Add the latest version [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.astra/astra-spring-boot-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.astra/astra-spring-boot-starter/) of `astra-spring-boot-starter` in the project.
+- Import the application in your favorite IDE but do not start the application immediately. Add the latest version of starter as a dependency in `pom.xml` [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.datastax.astra/astra-spring-boot-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.datastax.astra/astra-spring-boot-starter/) of `astra-spring-boot-starter` in the project.
 
 ```xml
 <dependency>
   <groupId>com.datastax.astra</groupId>
   <artifactId>astra-spring-boot-starter</artifactId>
-  <version>0.2.6</version>
+  <version>0.3.0</version>
 </dependency>
 ```
 
-#### ✅ Step 4b. Configure the starter in `application.yaml`
+- Change the main class with the following code, we are leveraging on the unique `AstraClient` to interact with multiple interfaces.
 
-The purpose of a starter is to initialize the expected beans based on values in `application.yaml` (or `application.properties`), eventually with custom keys. The starter introduce a set of keys prefixed with `astra.*`.
+```java
+@RestController
+@SpringBootApplication
+public class SdkQuickstartSpringApplication {
 
-- Rename `application.properties` to `application.yaml`. This step is not mandatory but ease the configuration with hierarchical keys.
+ public static void main(String[] args) {
+  SpringApplication.run(SdkQuickstartSpringApplication.class, args);
+ }
+	
+ // Provided by the Starter
+ @Autowired
+ private AstraClient astraClient;
 
-- Populate `application.yaml` with the following content and replace the values with expected values (how to retrieve the values are explained in the [Quickstart Astra](https://github.com/datastax/astra-sdk-java/wiki/QuickStart-Astra)
+ // Spring Data using the CqlSession initialized by the starter
+ @Autowired
+ private CassandraTemplate cassandraTemplate;
+	
+ @GetMapping("/api/devops/organizationid")
+ public String showOrganizationId() {
+   return astraClient.apiDevopsOrganizations().organizationId(); 
+ }
+
+ @GetMapping("/api/spring-data/datacenter")
+ public String showDatacenterNameWithSpringData() {
+   return cassandraTemplate.getCqlOperations()
+                           .queryForObject("SELECT data_center FROM system.local", String.class);
+ }
+
+ @GetMapping("/api/cql/datacenter")
+ public String showDatacenterNameWithSpringData() {
+   return astraClient.cqlSession()
+                     .execute("SELECT data_center FROM system.local")
+                     .one().getString("data_center");
+ }
+}
+```
+
+- Rename `src/main/resources/application.properties` to `src/main/resources/application.yaml`. This step eases the configuration with hierarchical keys. Populate `application.yaml` with the following content and replace the values with expected values (how to retrieve the values are explained in the [Quickstart Astra](https://github.com/datastax/astra-sdk-java/wiki/QuickStart-Astra)
 
 ```yaml
 astra:
@@ -139,7 +111,7 @@ astra:
   keyspace: <your_keyspace>
 ```
 
-#### ✅ Step 4c. Change the controller
+- Change the controller
 
 - Edit the method `hello()` to display something telling the `AstraClient` is initialized
 
@@ -159,14 +131,8 @@ astra:
 mvn clean install spring-boot:run
 ```
 
-**👁️ Expected output**
 <img src="https://github.com/datastax/astra-sdk-java/blob/main/docs/img/spring-start-log-2.png?raw=true" />
 
-**ℹ️ Informations**
-
-- Note that we did not provide any secret cloud bundle (zip file) to initialize the component. It as been downloaded for us under the hood.
-
-- In your IDE, when you edit the file `application.yaml` you should have some autocompletion to edit the values.
 
 ## 5. Spring Data Cassandra
 
