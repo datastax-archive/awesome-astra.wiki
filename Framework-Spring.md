@@ -35,6 +35,7 @@ Reusing and updating https://github.com/datastax/astra-sdk-java/wiki/Spring-Boot
 - Spring data
 - Spring data cassandra
 - Leveraging java drivers
+- 10 pitfalls of Spring Data Cassandra
 
 ```
 TODO
@@ -62,8 +63,6 @@ TODO
 ```
 TODO
 ```
-
-
 
 ## Stargate Rest Apis
 
