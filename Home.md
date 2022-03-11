@@ -16,13 +16,13 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-java.png?raw=true" height="150px" width="150px"/>
-</a>___
+</a>_
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Javascript">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-javascript.png?raw=true" height="150px" width="150px"/>
-</a>
+</a>_
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Python">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-python.png?raw=true" height="150px" width="150px"/>
-</a>
+</a>_
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Go">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/logo-go.png?raw=true" height="130px" width="150px"/>
 </a>
