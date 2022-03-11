@@ -1,7 +1,7 @@
 
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/11/2022`* 
 
-### Working with Javascript
+### Working with Python
 
 <img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/tile-python.png?raw=true" align="left" height="180px"/>
 
