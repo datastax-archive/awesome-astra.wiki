@@ -1,10 +1,9 @@
 
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/10/2022`* 
 
+### Working with Java
 
-### Overview 
-
-<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/logo-java.png?raw=true" align="left" height="200px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/logo-java.png?raw=true" align="left" height="180px"/>
 
 Astra provides include **multiple components**, and, for each, there are **multiple interfaces** as shown on the schema on the right. Frameworks and tools and methods to integrate with Astra are related to the interface used. 
 
