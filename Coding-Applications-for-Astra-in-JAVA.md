@@ -19,9 +19,9 @@ Pick the interface in the table to get relevant instructions. In most case you d
 |**Astra DB**| [![cql](https://dabuttonfactory.com/button.png?t=gRPC+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-grpc) |CQL exposes through serialized protobuf|
 |**Astra Streaming**| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Client&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#pulsar-client) | Create Producer, Consumers, Subscriptions..|
 |**Astra Streaming**| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Admin&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#pulsar-admin) | Administrate your Pulsar cluster|
-|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Organization&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-api) | Manage users and roles|
-|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+DB&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-api) | Manage Databases|
-|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Streaming&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-api) | Manage Streaming|
+|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Organization&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-organization-apis) | Manage users and roles|
+|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+DB&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-database-api) | Manage Databases|
+|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Streaming&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-streaming-api) | Manage Streaming|
 
 ## CQL Cassandra Drivers
 
@@ -113,7 +113,7 @@ public class AstraDriver4x {
 - [Multiple Standalone Classes using driver 4.x](https://github.com/DataStax-Examples/java-cassandra-driver-from3x-to4x/tree/master/example-4x/src/main/java/com/datastax/samples)
 - [Spring PetClinic in Reactive](https://github.com/spring-petclinic/spring-petclinic-reactive) and specially the [mapper](https://github.com/spring-petclinic/spring-petclinic-reactive/tree/master/src/main/java/org/springframework/samples/petclinic/vet/db)
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ### Using Java Cassandra Drivers version 3.x
 
@@ -185,7 +185,7 @@ public class AstraDriver3x {
 
 - [Multiple Standalone Classes using driver 3.x](https://github.com/DataStax-Examples/java-cassandra-driver-from3x-to4x/tree/master/example-3x/src/main/java/com/datastax/samples)
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ## Stargate REST Api
 
@@ -259,6 +259,8 @@ public class AstraRestApiHttpClient {
 
 - List keyspaces
 
+![listks](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/schemas-keyspace-list.png?raw=true)
+
 ```java
 private static void listKeyspaces(CloseableHttpClient httpClient, String apiRestEndpoint) 
 throws Exception {
@@ -276,9 +278,11 @@ throws Exception {
 }
 ```
 
-- Create a Table, notice the`createTableJson` query used here:
+- Create a Table
 
-![table](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/schemas-table.png?raw=true)
+![table](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/schemas-table-create.png?raw=true)
+
+> Query used is `createTableJson` here:
 
 ```json
 {
@@ -316,6 +320,8 @@ throws Exception {
 }
 ```
 
+Create Table code
+
 ```java
 private static void createTable(CloseableHttpClient httpClient, String apiRestEndpoint) 
 throws Exception {
@@ -337,7 +343,7 @@ throws Exception {
 
 - Insert a Row
 
-![row](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/data-rows.png?raw=true)
+![row](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/data-rows-insert.png?raw=true)
 
 ```java
 private static void insertRow(CloseableHttpClient httpClient, String apiRestEndpoint) 
@@ -363,6 +369,9 @@ throws Exception {
 
 - Retrieve a row
 
+![row](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/data-rows-read.png?raw=true)
+
+
 ```java
 private static void retrieveRow(CloseableHttpClient httpClient, String apiRestEndpoint) 
 throws Exception {
@@ -385,7 +394,7 @@ throws Exception {
 
 [![dl](https://dabuttonfactory.com/button.png?t=Download+Project&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ## Stargate Document Api
 
@@ -449,13 +458,13 @@ TODO
 TODO
 ```
 
-#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code
 
 ```
 TODO
 ```
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ### 5.2 GraphQl Types First
 
@@ -483,13 +492,13 @@ TODO
 TODO
 ```
 
-#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code
 
 ```
 TODO
 ```
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ## Stargate gRPC
 
@@ -517,14 +526,13 @@ TODO
 TODO
 ```
 
-#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code
 
 ```
 TODO
 ```
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
-
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 ## Pulsar Client
 
 #### ℹ️  Overview
@@ -551,13 +559,13 @@ TODO
 TODO
 ```
 
-#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code
 
 ```
 TODO
 ```
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ## Pulsar Admin
 
@@ -585,13 +593,13 @@ TODO
 TODO
 ```
 
-#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code
 
 ```
 TODO
 ```
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ## Devops API
 
@@ -621,13 +629,13 @@ TODO
 TODO
 ```
 
-#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code
 
 ```
 TODO
 ```
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ### Devops Streaming API
 
@@ -655,13 +663,13 @@ TODO
 TODO
 ```
 
-#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+#### 🖥️. Sample Code
 
 ```
 TODO
 ```
 
-> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
 
 ### Devops Organization Apis
 
