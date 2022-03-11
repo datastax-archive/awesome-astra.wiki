@@ -11,7 +11,6 @@ Pick the interface in the table to get relevant instructions. In most case you d
 
 More to come soon.
 Stay Tuned.
-encore
 
 
 ### Pick the interface you need to use
