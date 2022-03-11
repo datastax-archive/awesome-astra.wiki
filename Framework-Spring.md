@@ -40,9 +40,7 @@ mvn -version
 
 #### 📦. Setup Project
 
-- Create your project with Spring Initializr
-
-To create a spring boot project, the go to is Spring Initializr available here [start.spring.io](start.spring.io). There you define the dependencies you need and configuration values. We did the work for you, simply use this [TEMPLATE LINK](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.5.6&packaging=jar&jvmVersion=1.8&groupId=com.datastax.tutorial&artifactId=sdk-quickstart-spring&name=sdk-quickstart-spring&description=Use%20Astra%20Spring%20Boot%20Starter&packageName=com.datastax.tutorial&dependencies=web,data-cassandra)
+- Create your project with [Spring Initializr](start.spring.io). Dependencies needed are `web` and `data-cassandra` but we did the work for you if you click the [template link](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.5.6&packaging=jar&jvmVersion=1.8&groupId=com.datastax.tutorial&artifactId=sdk-quickstart-spring&name=sdk-quickstart-spring&description=Use%20Astra%20Spring%20Boot%20Starter&packageName=com.datastax.tutorial&dependencies=web,data-cassandra)
 
 |Property| Value|
 |:--------------:|:--------------:|
