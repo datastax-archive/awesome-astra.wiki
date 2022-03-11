@@ -417,22 +417,262 @@ api XXX
 ## Stargate GraphQL
 
 ### 5.1 Cql First
-- Principle
-- Authentication
-- Samples (with JDK11 httpClient)
-  - List keyspaces
-  - Create Table
-  - Insert data
-  - Select
-  - delete
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```
+TODO
+```
+
+### 5.2 GraphQl Types First
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```
+TODO
+```
 
 ## Stargate gRPC
 
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```
+TODO
+```
+
 ## Pulsar Client
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```
+TODO
+```
 
 ## Pulsar Admin
 
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```
+TODO
+```
+
 ## Devops API
+
+### Database API
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```
+TODO
+```
+
+### Streaming API
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```
+TODO
+```
+
+### Organization Apis
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code (project [astra-docapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
+
+```
+TODO
+```
 
 
 
