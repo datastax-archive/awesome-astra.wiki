@@ -6,9 +6,7 @@
 
 Spring makes programming Java quicker, easier, and safer for everybody. Spring’s focus on speed, simplicity, and productivity has made it the world's most popular Java framework.. To get more information regarding the framework visit the reference [Spring.io](spring.io).
 
-Spring applications are packaged as standalone using [`Spring Boot`](https://spring.io/projects/spring-boot). To add expected capability to an application you proceed by adding some `starters`. In the current page we will details which are the starters needed to interact with each interface.
-
-DataStax team also implement a dedicated `astra-spring-boot-starter` to help you with the boiler plate code.
+Spring applications are packaged as standalone using [`Spring Boot`](https://spring.io/projects/spring-boot). To add capabilities to applications multiple `starters` are provided by Spring. In the current page we will details which are the starters needed to interact Astra interfaces. Datastax team also implemented a dedicated `astra-spring-boot-starter` to help you with the boiler plate code.
 
 ## Frequently asked questions
 
