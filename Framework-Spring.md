@@ -27,8 +27,7 @@ Datastax drivers (detailed below)
 
 Reusing and updating https://github.com/datastax/astra-sdk-java/wiki/Spring-Boot-Starter-Quickstart
 
-
-## Working with Apache Cassandra and Spring
+## Spring Data Cassandra
 
 ### Overview
 
@@ -64,7 +63,7 @@ TODO
 TODO
 ```
 
-## Stargate Rest Apis
+## Spring and Rest Apis
 
 ### Spring Web (Rest Template)
 
@@ -78,19 +77,14 @@ TODO
 TODO
 ```
 
-### Spring Boot Starter Astra
+
+## Spring Cloud and Astra
 
 ```
 TODO
 ```
 
-### Spring Cloud
-
-```
-TODO
-```
-
-### Spring Batch
+## Spring Batch and Astra
 
 ```
 TODO
