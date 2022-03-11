@@ -1,12 +1,39 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/11/2022`* 
 
-
 ### Working with Spring
 
 <img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/tile-spring.png?raw=true" align="left" height="180px"/>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet consectetur. Fermentum odio eu feugiat pretium nibh ipsum consequat. Dictum sit amet justo donec enim diam vulputate. Amet mattis vulputate enim nulla aliquet porttitor lacus luctus. Amet risus nullam eget felis eget nunc lobortis mattis aliquam. Senectus et netus et malesuada. Massa eget egestas purus viverra accumsan in nisl. Quis viverra nibh cras pulvinar mattis nunc sed blandit. Netus et malesuada fames ac turpis egestas maecenas. Est sit amet facilisis magna etiam tempor orci eu. Enim praesent elementum facilisis leo vel fringilla. Morbi tincidunt ornare massa eget egestas. Est lorem ipsum dolor sit amet. Lorem mollis aliquam ut porttitor leo. Pharetra vel turpis nunc eget. Nisi porta lorem mollis aliquam ut porttitor leo a diam.
+Spring makes programming Java quicker, easier, and safer for everybody. Spring’s focus on speed, simplicity, and productivity has made it the world's most popular Java framework.. To get more information regarding the framework visit the reference [Spring.io](spring.io).
 
+Spring applications are packaged as standalone using [`Spring Boot`](https://spring.io/projects/spring-boot). To add expected capability to an application you proceed by adding some `starters`. In the current page we will details which are the starters needed to interact with each interface.
+
+DataStax team also implement a dedicated `astra-spring-boot-starter` to help you with the boiler plate code.
+
+## Frequently asked questions
+
+<p/>
+<details>
+<summary><b> 0️⃣1️⃣ Is Spring Data Cassandra Supported by DataStax and Astra ?</b></summary>
+<hr>
+Spring Data Cassandra (SDC) is not a framework implemented nor maintained by Datastax as
+such we cannot commit to fixes or needed patches. You should not open tickets if you hit
+SpringFramework errors. Still, you can use Spring Data with a supported version of the
+Datastax drivers (detailed below)
+</details>
+<p/>
+<details>
+
+
+● Resources for anything related to the drivers:
+○ Open tickets on JIRA
+○ Drivers mailing list
+● For anything related to Spring Data:
+○ Spring Data documentation
+○ You can reach out to us at community.datastax.com (best effort, no SLA)
+○ You can contact the spring Data team on gitter
+○ You can open tickets on the github of the project
+○ We also monitor stack overflow
 
 ## Cql Drivers
 
