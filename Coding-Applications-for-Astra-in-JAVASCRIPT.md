@@ -1,0 +1,550 @@
+
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/11/2022`* 
+
+### Working with Java
+
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/tile-javascript.png?raw=true" align="left" height="180px"/>
+
+Astra provides include **multiple components**, and, for each, there are **multiple interfaces** as shown on the schema on the right. Frameworks and tools and methods to integrate with Astra are related to the interface used. 
+
+Pick the interface in the table to get relevant instructions. In most case you download a working sample. Those are standalone examples designed as simple as possible. please note that a *Software developement KIT (SDK)* is also available for you to reduce boilerplate. More information [here](https://github.com/datastax/astrajs).
+
+### Pick the interface you need to use
+
+|Component| Interface      |Description|
+|:--------------:|:--------------:|:-----------|
+|**Astra DB**| [![cql](https://dabuttonfactory.com/button.png?t=Cassandra+Drivers+CQL&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#cql-cassandra-drivers) | Main connection to Cassandra|
+|**Astra DB**| [![cql](https://dabuttonfactory.com/button.png?t=Rest+apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-rest-api) |CQL exposes as stateless rest resources  |
+|**Astra DB**| [![cql](https://dabuttonfactory.com/button.png?t=Document+apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-document-api) |Use Cassandra as a Document DB |
+|**Astra DB**| [![cql](https://dabuttonfactory.com/button.png?t=GRAPHQL+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-graphql) |Create tables and use generated CRUD|
+|**Astra DB**| [![cql](https://dabuttonfactory.com/button.png?t=gRPC+Apis&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=eb6c34&ebgc=77440e&bs=1&bc=f90)](#stargate-grpc) |CQL exposes through serialized protobuf|
+|**Astra Streaming**| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Client&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#pulsar-client) | Create Producer, Consumers, Subscriptions..|
+|**Astra Streaming**| [![cql](https://dabuttonfactory.com/button.png?t=Pulsar+Admin&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=4a9ab4&ebgc=0b5394&bs=1&bc=073763)](#pulsar-admin) | Administrate your Pulsar cluster|
+|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Organization&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-organization-apis) | Manage users and roles|
+|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+DB&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-database-api) | Manage Databases|
+|**Astra Core**| [![cql](https://dabuttonfactory.com/button.png?t=Devops+Apis+Streaming&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=200&h=50&c=11&bgt=pyramid&bgc=3a3a42&ebgc=000&bs=1&bc=444)](#devops-streaming-api) | Manage Streaming|
+
+## CQL Cassandra Drivers
+
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+## Stargate REST Api
+
+#### ℹ️  Overview
+
+Stargate is a data gateway (Proxy) on top of Apache Cassandra exposing new interface to ease the integration. It is a way to create stateless components (1) and ease the integration with 4 different HTTP Apis (rest, doc, graphQL, gRPC). In this chapter we will cover integration with `REST Apis` also called `DATA` in the swagger specifications.
+
+To know more regarding this interface specially you can have a look to [dedicated section of the wiki](https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest) or [reference Stargate Rest Api Quick Start Guide](https://stargate.io/docs/stargate/1.0/quickstart/quick_start-rest.html).
+
+> ⚠️  We recommend to use version `V2` (*with V2 in the URL*) as it covers more features and the V1 would be deprecated sooner.
+
+![v2](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/api-data.png?raw=true)
+
+#### 📦 . Prerequisites [ASTRA]
+
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+
+#### 📦 . Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦 . Setup Project
+
+- You simple need an `HTTP Client` to use the Rest API. There are a lot in the Java languages like [HttpURLConnection](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/net/HttpURLConnection.html), [HttpClient introduced in Java 11](https://docs.oracle.com/en/java/javase/11/docs/api/java.net.http/java/net/http/HttpClient.html), [Apache HTTPClient](https://hc.apache.org/httpcomponents-client-5.0.x/index.html), [OkHttpClient](https://square.github.io/okhttp/), [Jetty HttpClient](https://www.eclipse.org/jetty/documentation/current/http-client.html). A comparison is provided is this [blogpost](https://www.mocklab.io/blog/which-java-http-client-should-i-use-in-2020/) to make your choice. In this tutorial we will go with `Apache HttpClient`, this is the one used in the SDK, you should adapt the code depending on the framework you choosed.
+
+- Import relevant dependencies for `Apache Http Client` in your `pom.xml`
+
+```xml
+<dependency>
+  <groupId>org.apache.httpcomponents.client5</groupId>
+  <artifactId>httpclient5</artifactId>
+  <version>5.1.3</version>
+</dependency>
+```
+
+#### 🖥️. Sample Code (project [astra-httpclient-restapi](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-httpclient-restapi)).
+
+```java
+public class AstraRestApiHttpClient {
+    
+    static final String ASTRA_TOKEN       = "<change_with_your_token>";
+    static final String ASTRA_DB_ID       = "<change_with_your_database_identifier>";
+    static final String ASTRA_DB_REGION   = "<change_with_your_database_region>";
+    static final String ASTRA_DB_KEYSPACE = "<change_with_your_keyspace>";
+    
+    static  Logger logger = LoggerFactory.getLogger(AstraRestApiHttpClient.class);
+    
+    public static void main(String[] args) throws Exception {
+        
+        String apiRestEndpoint = new StringBuilder("https://")
+                .append(ASTRA_DB_ID).append("-")
+                .append(ASTRA_DB_REGION)
+                .append(".apps.astra.datastax.com/api/rest")
+                .toString();
+        logger.info("Rest Endpoint is {}", apiRestEndpoint);
+        
+        try (CloseableHttpClient httpClient = HttpClients.createDefault()) {
+            listKeyspaces(httpClient, apiRestEndpoint);
+            createTable(httpClient, apiRestEndpoint);
+            insertRow(httpClient, apiRestEndpoint);
+            retrieveRow(httpClient, apiRestEndpoint);
+        }
+        logger.info("[OK] Success");
+        System.exit(0);
+    }
+```
+
+- List keyspaces
+
+![listks](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/schemas-keyspace-list.png?raw=true)
+
+```java
+private static void listKeyspaces(CloseableHttpClient httpClient, String apiRestEndpoint) 
+throws Exception {
+ // Build Request
+ HttpGet listKeyspacesReq = new HttpGet(apiRestEndpoint + "/v2/schemas/keyspaces");
+ listKeyspacesReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
+ 
+ // Execute Request
+ try(CloseableHttpResponse res = httpClient.execute(listKeyspacesReq)) {
+   if (200 == res.getCode()) {
+     logger.info("[OK] Keyspaces list retrieved");
+     logger.info("Returned message: {}", EntityUtils.toString(res.getEntity()));
+   }
+ }
+}
+```
+
+- Create a Table
+
+![table](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/schemas-table-create.png?raw=true)
+
+> Query used is `createTableJson` here:
+
+```json
+{
+  "name": "users",
+  "columnDefinitions":
+    [
+        {
+        "name": "firstname",
+        "typeDefinition": "text"
+      },
+        {
+        "name": "lastname",
+        "typeDefinition": "text"
+      },
+      {
+        "name": "email",
+        "typeDefinition": "text"
+      },
+        {
+        "name": "color",
+        "typeDefinition": "text"
+      }
+    ],
+  "primaryKey":
+    {
+      "partitionKey": ["firstname"],
+      "clusteringKey": ["lastname"]
+    },
+  "tableOptions":
+    {
+      "defaultTimeToLive": 0,
+      "clusteringExpression":
+        [{ "column": "lastname", "order": "ASC" }]
+    }
+}
+```
+
+Create Table code
+
+```java
+private static void createTable(CloseableHttpClient httpClient, String apiRestEndpoint) 
+throws Exception {
+  HttpPost createTableReq = new HttpPost(apiRestEndpoint 
+       + "/v2/schemas/keyspaces/" + ASTRA_DB_KEYSPACE + "/tables");
+  createTableReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
+  String createTableJson = "{...JSON.....}";
+  createTableReq.setEntity(new StringEntity(createTableJson, ContentType.APPLICATION_JSON));
+  
+  // Execute Request
+  try(CloseableHttpResponse res = httpClient.execute(createTableReq)) {
+    if (201 == res.getCode()) {
+      logger.info("[OK] Table Created (if needed)");
+      logger.info("Returned message: {}", EntityUtils.toString(res.getEntity()));
+    }
+  }
+}
+```
+
+- Insert a Row
+
+![row](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/data-rows-insert.png?raw=true)
+
+```java
+private static void insertRow(CloseableHttpClient httpClient, String apiRestEndpoint) 
+throws Exception {
+  HttpPost insertCedrick = new HttpPost(apiRestEndpoint + "/v2/keyspaces/" 
+   + ASTRA_DB_KEYSPACE + "/users" );
+  insertCedrick.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
+  insertCedrick.setEntity(new StringEntity("{"
+    + " \"firstname\": \"Cedrick\","
+    + " \"lastname\" : \"Lunven\","
+    + " \"email\"    : \"c.lunven@gmail.com\","
+    + " \"color\"    : \"blue\" }", ContentType.APPLICATION_JSON));
+        
+  // Execute Request
+  try(CloseableHttpResponse res = httpClient.execute(insertCedrick)) {
+    if (201 == res.getCode()) {
+      logger.info("[OK] Row inserted");
+      logger.info("Returned message: {}", EntityUtils.toString(res.getEntity()));
+    }
+  }
+}
+```
+
+- Retrieve a row
+
+![row](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/data-rows-read.png?raw=true)
+
+
+```java
+private static void retrieveRow(CloseableHttpClient httpClient, String apiRestEndpoint) 
+throws Exception {
+
+  // Build Request
+  HttpGet rowReq = new HttpGet(apiRestEndpoint + "/v2/keyspaces/" 
+    + ASTRA_DB_KEYSPACE + "/users/Cedrick/Lunven" );
+  rowReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
+        
+  // Execute Request
+  try(CloseableHttpResponse res = httpClient.execute(rowReq)) {
+    if (200 == res.getCode()) {
+      String payload =  EntityUtils.toString(res.getEntity());
+      logger.info("[OK] Row retrieved");
+      logger.info("Row retrieved : {}", payload);
+    }
+  }
+}
+```
+
+[![dl](https://dabuttonfactory.com/button.png?t=Download+Project&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+## Stargate Document Api
+
+#### ℹ️  Overview
+
+api XXX
+
+#### 📦. Prerequisites [ASTRA]
+
+- You should have an [Astra account](http://astra.datastax.com/)
+- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+
+#### 📦. Prerequisites [Development Environment]
+
+- You should install **Java Development Kit (JDK) 8**: Use the [reference documentation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to install a **Java Development Kit**.
+
+- You should install **Apache Maven** to run the sample.
+
+#### 📦. Setup Project
+
+- Import relevant dependencies for `Apache Http Client` in your `pom.xml`. Jackon is also helpful to serialize or unserialized Java Objects as JSON.
+
+```xml
+<dependency>
+  <groupId>org.apache.httpcomponents.client5</groupId>
+  <artifactId>httpclient5</artifactId>
+  <version>5.1.3</version>
+</dependency>
+```
+
+#### 🖥️. Sample Code (project [astra-httpclient-docapi](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-httpclient-docapi)).
+
+> [⏫ Back to top](https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVA#pick-the-interface-you-need-to-use)
+
+## Stargate GraphQL
+
+### 5.1 Cql First
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code
+
+```
+TODO
+```
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+### 5.2 GraphQl Types First
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code
+
+```
+TODO
+```
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+## Stargate gRPC
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code
+
+```
+TODO
+```
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+## Pulsar Client
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code
+
+```
+TODO
+```
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+## Pulsar Admin
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code
+
+```
+TODO
+```
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+## Devops API
+
+### Devops Database API
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code
+
+```
+TODO
+```
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+### Devops Streaming API
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code
+
+```
+TODO
+```
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+### Devops Organization Apis
+
+#### ℹ️  Overview
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [ASTRA]
+
+```
+TODO
+```
+
+#### 📦. Prerequisites [Development Environment]
+
+```
+TODO
+```
+
+#### 📦. Setup Project
+
+```
+TODO
+```
+
+#### 🖥️. Sample Code
+
+```
+TODO
+```
+
+> [⏫ Back to top](#pick-the-interface-you-need-to-use)
+
+
