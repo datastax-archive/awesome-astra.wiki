@@ -77,7 +77,7 @@
 <details>
 <summary><b>Python</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Python">Overview 🚧</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-PYTHON">Overview 🚧</a>
 <li><a href="https://github.com/datastax/astrapy">Python SDK</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Django">Django 🚧</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Fast-Api">Fast Api 🚧</a>
