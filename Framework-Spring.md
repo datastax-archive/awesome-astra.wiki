@@ -20,28 +20,32 @@ SpringFramework errors. Still, you can use Spring Data with a supported version 
 Datastax drivers (detailed below)
 </details>
 <p/>
-<details>
 
-
-● Resources for anything related to the drivers:
-○ Open tickets on JIRA
-○ Drivers mailing list
-● For anything related to Spring Data:
-○ Spring Data documentation
-○ You can reach out to us at community.datastax.com (best effort, no SLA)
-○ You can contact the spring Data team on gitter
-○ You can open tickets on the github of the project
-○ We also monitor stack overflow
-
-## Cql Drivers
+## Astra Spring Boot Starter
 
 ### Overview
+
+Reusing and updating https://github.com/datastax/astra-sdk-java/wiki/Spring-Boot-Starter-Quickstart
+
+
+## Working with Apache Cassandra and Spring
+
+### Overview
+
+- Spring data
+- Spring data cassandra
+- Leveraging java drivers
 
 ```
 TODO
 ```
 
-### Spring Data 2x
+### Spring Boot 1x and Spring Data 2x
+
+- Working with 3.x driver
+- 3.8 is required
+- how to enforce version
+- compatibility table
 
 ```
 TODO
@@ -49,23 +53,17 @@ TODO
 
 - https://github.com/mborges-pivotal/astra-springboot154
 
-### Spring Boot 1x Starter Cassandra
+### Spring Boot 2x and Spring Data 3x (recommended)
+
+- Working with 4.x drivers
+- CqlSession Customizer
+- Create your own Cql Session
 
 ```
 TODO
 ```
 
-### Spring Data 3x
 
-```
-TODO
-```
-
-### Spring Boot 2x Starter Cassandra
-
-```
-TODO
-```
 
 ## Stargate Rest Apis
 
