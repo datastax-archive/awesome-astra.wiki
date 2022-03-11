@@ -3,7 +3,7 @@
 
 ### Working with Java
 
-<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/logo-java.png?raw=true" align="left" height="180px"/>
+<img src="https://github.com/datastaxdevs/awesome-astra/raw/main/_img/tile-java.png?raw=true" align="left" height="180px"/>
 
 Astra provides include **multiple components**, and, for each, there are **multiple interfaces** as shown on the schema on the right. Frameworks and tools and methods to integrate with Astra are related to the interface used. 
 
