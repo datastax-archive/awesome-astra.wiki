@@ -20,27 +20,27 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-JAVASCRIPT">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-javascript.png?raw=true" height="150px" width="150px"/>
 </a>&nbsp;&nbsp;
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Python">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-PYTHON">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-python.png?raw=true" height="150px" width="150px"/>
 </a>&nbsp;&nbsp;
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Go">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-GO">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-go.png?raw=true" height="150px" width="150px"/>
 </a>&nbsp;&nbsp;
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-CSharp">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-CSHARP>
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-csharp.png?raw=true" height="150px" width="150px"/>
 </a>
 
 <p><br/>
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Scala">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-SCALA">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-scala.png?raw=true" height="150px" width="150px"/>
 </a>&nbsp;&nbsp;
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Rust">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-Applications-for-Astra-in-RUST">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-rust.png?raw=true" height="150px" width="150px"/>
 </a>&nbsp;&nbsp;
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Rust">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Spring">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-spring.png?raw=true" height="150px" width="150px"/>
 </a>&nbsp;&nbsp;
-<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Coding-with-Rust">
+<a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Quarkus">
 <img src="https://github.com/datastaxdevs/awesome-astra/blob/main/_img/tile-quarkus.png?raw=true" height="150px" width="150px"/>
 </a>&nbsp;&nbsp;
 <a href="https://github.com/datastaxdevs/awesome-astra/wiki/Framework-Micronaut">
