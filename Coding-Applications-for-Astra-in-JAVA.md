@@ -191,7 +191,9 @@ Stargate is a data gateway (Proxy) on top of Apache Cassandra exposing new inter
 
 To know more regarding this interface specially you can have a look to [dedicated section of the wiki](https://github.com/datastaxdevs/awesome-astra/wiki/Stargate-Api-Rest) or [reference Stargate Rest Api Quick Start Guide](https://stargate.io/docs/stargate/1.0/quickstart/quick_start-rest.html).
 
-> ⚠️  *We recommend to use version `V2` (*with V2 in the URL*) as it covers more features and the V1 would be deprecated sooner.
+> ⚠️  We recommend to use version `V2` (*with V2 in the URL*) as it covers more features and the V1 would be deprecated sooner.
+
+![v2](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/api-data.png?raw=true)
 
 #### 📦 . Prerequisites [ASTRA]
 
@@ -218,15 +220,155 @@ To know more regarding this interface specially you can have a look to [dedicate
 #### 🖥️ . Sample Code (project [astra-restapi-httpclient](https://github.com/DataStax-Examples/astra-samples-java/tree/main/astra-restapi-httpclient)).
 
 ```java
-// TODO
+public class AstraRestApiHttpClient {
+    
+    static final String ASTRA_TOKEN       = "<change_with_your_token>";
+    static final String ASTRA_DB_ID       = "<change_with_your_database_identifier>";
+    static final String ASTRA_DB_REGION   = "<change_with_your_database_region>";
+    static final String ASTRA_DB_KEYSPACE = "<change_with_your_keyspace>";
+    
+    static  Logger logger = LoggerFactory.getLogger(AstraRestApiHttpClient.class);
+    
+    public static void main(String[] args) throws Exception {
+        
+        String apiRestEndpoint = new StringBuilder("https://")
+                .append(ASTRA_DB_ID).append("-")
+                .append(ASTRA_DB_REGION)
+                .append(".apps.astra.datastax.com/api/rest")
+                .toString();
+        logger.info("Rest Endpoint is {}", apiRestEndpoint);
+        
+        try (CloseableHttpClient httpClient = HttpClients.createDefault()) {
+            listKeyspaces(httpClient, apiRestEndpoint);
+            createTable(httpClient, apiRestEndpoint);
+            insertRow(httpClient, apiRestEndpoint);
+            retrieveRow(httpClient, apiRestEndpoint);
+        }
+        logger.info("[OK] Success");
+        System.exit(0);
+    }
 ```
 
-- Samples
-  - List keyspaces
-  - Create Table
-  - Insert data
-  - Select
-  - delete
+- List keyspaces
+
+```java
+private static void listKeyspaces(CloseableHttpClient httpClient, String apiRestEndpoint) throws Exception {
+ // Build Request
+ HttpGet listKeyspacesReq = new HttpGet(apiRestEndpoint + "/v2/schemas/keyspaces");
+ listKeyspacesReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
+ 
+ // Execute Request
+ try(CloseableHttpResponse res = httpClient.execute(listKeyspacesReq)) {
+   if (200 == res.getCode()) {
+     logger.info("[OK] Keyspaces list retrieved");
+     logger.info("Returned message: {}", EntityUtils.toString(res.getEntity()));
+   }
+ }
+}
+```
+
+- Create a Table, notice the`createTableJson` query used here:
+
+![table](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/schemas-table.png?raw=true)
+
+```json
+{
+  "name": "users",
+  "columnDefinitions":
+    [
+        {
+        "name": "firstname",
+        "typeDefinition": "text"
+      },
+        {
+        "name": "lastname",
+        "typeDefinition": "text"
+      },
+      {
+        "name": "email",
+        "typeDefinition": "text"
+      },
+        {
+        "name": "color",
+        "typeDefinition": "text"
+      }
+    ],
+  "primaryKey":
+    {
+      "partitionKey": ["firstname"],
+      "clusteringKey": ["lastname"]
+    },
+  "tableOptions":
+    {
+      "defaultTimeToLive": 0,
+      "clusteringExpression":
+        [{ "column": "lastname", "order": "ASC" }]
+    }
+}
+```
+
+```java
+private static void createTable(CloseableHttpClient httpClient, String apiRestEndpoint) throws Exception {
+  HttpPost createTableReq = new HttpPost(apiRestEndpoint + "/v2/schemas/keyspaces/" + ASTRA_DB_KEYSPACE + "/tables");
+  createTableReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
+  String createTableJson = "{...JSON.....}";
+  createTableReq.setEntity(new StringEntity(createTableJson, ContentType.APPLICATION_JSON));
+  
+  // Execute Request
+  try(CloseableHttpResponse res = httpClient.execute(createTableReq)) {
+    if (201 == res.getCode()) {
+      logger.info("[OK] Table Created (if needed)");
+      logger.info("Returned message: {}", EntityUtils.toString(res.getEntity()));
+    }
+  }
+}
+```
+
+- Insert a Row
+
+![row](https://github.com/datastaxdevs/awesome-astra/blob/main/stargate-api-rest/data-rows.png?raw=true)
+
+```java
+private static void insertRow(CloseableHttpClient httpClient, String apiRestEndpoint) throws Exception {
+  HttpPost insertCedrick = new HttpPost(apiRestEndpoint + "/v2/keyspaces/" + ASTRA_DB_KEYSPACE + "/users" );
+  insertCedrick.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
+  insertCedrick.setEntity(new StringEntity("{"
+    + " \"firstname\": \"Cedrick\","
+    + " \"lastname\" : \"Lunven\","
+    + " \"email\"    : \"c.lunven@gmail.com\","
+    + " \"color\"    : \"blue\" }", ContentType.APPLICATION_JSON));
+        
+  // Execute Request
+  try(CloseableHttpResponse res = httpClient.execute(insertCedrick)) {
+    if (201 == res.getCode()) {
+      logger.info("[OK] Row inserted");
+      logger.info("Returned message: {}", EntityUtils.toString(res.getEntity()));
+    }
+  }
+}
+```
+
+- Retrieve a row
+
+```java
+private static void retrieveRow(CloseableHttpClient httpClient, String apiRestEndpoint) throws Exception {
+
+  // Build Request
+  HttpGet rowReq = new HttpGet(apiRestEndpoint + "/v2/keyspaces/" + ASTRA_DB_KEYSPACE + "/users/Cedrick/Lunven" );
+  rowReq.addHeader("X-Cassandra-Token", ASTRA_TOKEN);
+        
+  // Execute Request
+  try(CloseableHttpResponse res = httpClient.execute(rowReq)) {
+    if (200 == res.getCode()) {
+      String payload =  EntityUtils.toString(res.getEntity());
+      logger.info("[OK] Row retrieved");
+      logger.info("Row retrieved : {}", payload);
+    }
+  }
+}
+```
+
+[![dl](https://dabuttonfactory.com/button.png?t=Download+Project&f=Open+Sans-Bold&ts=14&tc=fff&hp=15&vp=15&w=180&h=50&c=11&bgt=pyramid&bgc=666&ebgc=000&bs=1&bc=444)](https://github.com/DataStax-Examples/astra-samples-java/archive/refs/heads/main.zip)
 
 ## Stargate Document Api
 
