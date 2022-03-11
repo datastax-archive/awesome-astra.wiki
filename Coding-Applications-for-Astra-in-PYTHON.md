@@ -7,7 +7,7 @@
 
 Astra provides include **multiple components**, and, for each, there are **multiple interfaces** as shown on the schema on the right. Frameworks and tools and methods to integrate with Astra are related to the interface used. 
 
-Pick the interface in the table to get relevant instructions. In most case you download a working sample. Those are standalone examples designed as simple as possible. please note that a *Software developement KIT (SDK)* is also available for you to reduce boilerplate. More information [here](https://github.com/datastax/astrapu).
+Pick the interface in the table to get relevant instructions. In most case you download a working sample. Those are standalone examples designed as simple as possible. please note that a *Software developement KIT (SDK)* is also available for you to reduce boilerplate. More information [here](https://github.com/datastax/astrapy).
 
 ### Pick the interface you need to use
 
