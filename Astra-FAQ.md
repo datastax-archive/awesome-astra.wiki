@@ -13,7 +13,7 @@ The database `id` is a unique identifier (`GUID`) for your database. You can fin
 
 A database can have one or multiple regions. Each regions will have a datacenter Id and a region name. The region name is the one used in the Api Urls.
 
-- Access your database dashboard by clicking its name either in the menu on the left of on the main panel as shown below:
+- Access your database dashboard by clicking its name either in the menu on the left or on the main panel.
 
 ![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/click-db-name.png?raw=true)
 
