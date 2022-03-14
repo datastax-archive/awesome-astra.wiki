@@ -1,9 +1,8 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/14/2022`* 
 
-- Where should I find a database identifier ?
-- Where should I find a database region name ? 
-- How to create a namespace or keyspace ?
-
+- [Where should I find a database identifier ?](#where-should-i-find-a-database-identifier-)
+- [Where should I find a database region name ?](#where-should-i-find-a-database-region-name-)
+- [How to create a namespace or keyspace ?](#how-to-create-a-namespace-or-keyspace-)
 
 ## Where should I find a database identifier ?
 
@@ -29,16 +28,22 @@ A database can have one or multiple regions. Each regions will have a datacenter
 
 Namespaces and keyspaces are synonyms. There are 2 ways to create them.
 
+
 - You can create them when you create a database
 
 ![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/create-db.png?raw=true)
 
+- You can create them on the Database Dashboard in the `Keyspaces` section by clicking the button `Add Keyspace`. 
 
-- You can create them on the Database Dashboard in the `Keyspaces` section by clicking the button `Add Keyspace`. The database will switch in `MAINTENANCE` mode for a few seconds but do not worry the application can still request the other keyspaces.
+*Access your database dashboard by clicking its name either in the menu on the left or on the main panel.*
+
+![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/click-db-name.png?raw=true)
+
+*Locate the create Keyspace Button on the botton right-hand corner*
 
 ![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/create-keyspace-button.png?raw=true)
 
-Then
+*Create Keyspace from its name. The database will switch in `MAINTENANCE` mode for a few seconds but do not worry the application can still request the other keyspaces.*
 
 ![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/create-keyspace.png?raw=true)
 
