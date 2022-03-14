@@ -1,11 +1,25 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/14/2022`* 
 
 
-## Where should I find my database id ?
+## Where should I find a database identifier ?
 
-sss
+The database `id` is a unique identifier (`GUID`) for your database. You can find it on the main dashboard of AstraDB. You can copy it to the clip board by clicking the small icon 📋
 
-## Where should I find my database Region ?
+![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/where-database-id.png?raw=true)
 
-ssss
+*ℹ️ Note that, on the contrary of the identifier, the database name is not unique in an organization. (`project` in the screenshot above)*
+
+## Where should I find a database region name ? 
+
+A database can have one or multiple regions. Each regions will have a datacenter Id and a region name. The region name is the one used in the Api Urls.
+
+- Access your database dashboard by clicking its name either in the menu on the left of on the main panel as shown below:
+
+![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/click-db-name.png?raw=true)
+
+- Locate the region name in the region table
+
+![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/where-database-region?raw=true)
+
+
 
