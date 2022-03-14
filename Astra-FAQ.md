@@ -17,9 +17,9 @@ A database can have one or multiple regions. Each regions will have a datacenter
 
 ![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/click-db-name.png?raw=true)
 
-- Locate the region name in the region table
+- Locate the region name in the region table. In the screenshot below we do have 2 `europe-west1` and `us-east1`.
 
-![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/where-database-region?raw=true)
+![db](https://github.com/datastaxdevs/awesome-astra/blob/main/faq/where-database-region.png?raw=true)
 
 
 
