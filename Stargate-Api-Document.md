@@ -61,16 +61,25 @@ This also work with arrays `{"a": { "b": 1 }, "c": [{"d": 2}]}`
 
 #### 📦. Setup Postman
 
-- Import the environment File `Astra_Document_Api_Configuration.json` in postman
+- Import the configuration File `Astra_Document_Api_Configuration.json` in postman. In the menu locate `File > Import` and drag the file in the box.
+
+![import-doc](https://github.com/datastaxdevs/awesome-astra/blob/main/postman/docapi-conf-import.png?raw=true)
 
 - Edit the Values 
-```
-databaseId=
-databaseRegion=
-token=
-```
+
+| Parameter Name | parameter value      | Description |
+|:--------------:|:--------------:|:-----------|
+| token | `AstraCS:....`     | *When you generate a new token it is the third field. Make sure you add enough privileges to use the APis, Database Administrator is a good choice to develop* |
+| db | `00000000-0000-0000-0000-00000000000`     | *Unique identifier of your DB, [you find on the main dashboard](https://github.com/datastaxdevs/awesome-astra/wiki/Astra-FAQ#where-should-i-find-a-database-identifier-)* |
+| region | `us-east1`     | *region name, [you find on the datanase dashboard](https://github.com/datastaxdevs/awesome-astra/wiki/Astra-FAQ#where-should-i-find-a-database-region-name-)* |
+| namespace | `demo`     | *Namespaces are the same as keyspaces. They are created with the database or added from the database dashboard: [How to create a keyspace(https://github.com/datastaxdevs/awesome-astra/wiki/Astra-FAQ#how-to-create-a-namespace-or-keyspace-)]* |
+
+
+
+![import-doc](https://github.com/datastaxdevs/awesome-astra/blob/main/postman/docapi-conf-edit.png?raw=true)
 
 - Import the Document Api Collection `Astra_Document_Api.json` in postman.
+
 
 
 ## Working with CURL
