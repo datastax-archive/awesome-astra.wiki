@@ -84,6 +84,9 @@ This also work with arrays `{"a": { "b": 1 }, "c": [{"d": 2}]}`
 
 ![import-doc](https://github.com/datastaxdevs/awesome-astra/blob/main/postman/docapi-import.png?raw=true)
 
+- That's it you have now access to a few dozens operations for `namespace`, `collections` and `documents`
+
+![import-doc](https://github.com/datastaxdevs/awesome-astra/blob/main/postman/docapi-resources.png?raw=true)
 
 
 ## Working with CURL
