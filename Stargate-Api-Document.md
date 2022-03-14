@@ -75,9 +75,14 @@ This also work with arrays `{"a": { "b": 1 }, "c": [{"d": 2}]}`
 | namespace | `demo`     | *Namespaces are the same as keyspaces. They are created with the database or added from the database dashboard: [How to create a keyspace](https://github.com/datastaxdevs/awesome-astra/wiki/Astra-FAQ#how-to-create-a-namespace-or-keyspace-)]* |
 | collection | `person`     | *Collection name (like table) to store one type of documents.* |
 
+
+- this is what it is look like
+
 ![import-doc](https://github.com/datastaxdevs/awesome-astra/blob/main/postman/docapi-conf-edit.png?raw=true)
 
-- Import the Document Api Collection `Astra_Document_Api.json` in postman.
+- Import the Document Api Collection `Astra_Document_Api.json` in postman. Same as before `File > Menu`
+
+![import-doc](https://github.com/datastaxdevs/awesome-astra/blob/main/postman/docapi-import.png?raw=true)
 
 
 
