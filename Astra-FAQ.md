@@ -1,8 +1,10 @@
 [🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `3/14/2022`* 
 
-- [Where should I find a database identifier ?](#where-should-i-find-a-database-identifier-)
-- [Where should I find a database region name ?](#where-should-i-find-a-database-region-name-)
-- [How to create a namespace or keyspace ?](#how-to-create-a-namespace-or-keyspace-)
+## Questions List
+
+- [Where should I find a **database identifier** ?](#where-should-i-find-a-database-identifier-)
+- [Where should I find a **database region** name ?](#where-should-i-find-a-database-region-name-)
+- [How to **create a keyspace or a namespace** ?](#how-to-create-a-namespace-or-keyspace-)
 
 ## Where should I find a database identifier ?
 
