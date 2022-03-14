@@ -61,7 +61,7 @@ This also work with arrays `{"a": { "b": 1 }, "c": [{"d": 2}]}`
 
 #### 📦. Setup Postman
 
-- Import the environment File `PostmanCollection_Astra_DocumentApi_Configuration.json` in postman
+- Import the environment File `Astra_Document_Api_Configuration.json` in postman
 
 - Edit the Values 
 ```
@@ -70,7 +70,7 @@ databaseRegion=
 token=
 ```
 
-- Import the Document Api Collection `PostmanCollection_Astra_DocumentApi.json` in postman.
+- Import the Document Api Collection `Astra_Document_Api.json` in postman.
 
 
 ## Working with CURL
