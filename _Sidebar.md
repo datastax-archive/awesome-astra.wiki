@@ -17,8 +17,8 @@
 <details>
 <summary><b>Data Loading</b></summary>
 <ol>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Astra-Data-Loader">Astra Data Loader 🚧 </a>
-<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra">DS Bulk</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Astra-Data-Loader">Astra DB Data Loader</a>
+<li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra">DSBulk</a>
 <li><a href="https://github.com/datastaxdevs/awesome-astra/wiki/Using-NoSQLBench-with-Astra">NoSQL Bench</a>
 </ol>
 </details>
