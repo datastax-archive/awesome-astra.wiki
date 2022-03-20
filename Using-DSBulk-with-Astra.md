@@ -1,26 +1,29 @@
-[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | *Written by **Cedrick Lunven**, Last Update `2/12/2022`* 
+# Using DataStax Bulk Loader (DSBulk) with Astra DB
 
-> [Reference documentation](https://docs.datastax.com/en/dsbulk/doc/)
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | Written by **Cédrick Lunven** and **Artem Chebotko** 
 
-> [Reference documentation with Astra](https://docs.datastax.com/en/astra/docs/loading-and-unloading-data-with-datastax-bulk-loader.html)
+> [Reference documentation for DSBulk](https://docs.datastax.com/en/dsbulk/doc/)
+
+> [Reference documentation for DSBulk with Astra DB](https://docs.datastax.com/en/astra/docs/loading-and-unloading-data-with-datastax-bulk-loader.html)
+
 
 **📋 On this page**
 - [A - Overview](#a---overview)
 - [B - Prerequisites](#b---prerequisites)
 - [C - Installation](#c---installation)
-- [D - Usage](#d---usage)
+- [D - Usage Examples](#d---usage-examples)
 
 ## A - Overview
 
-### 📘 What is DSBulk ?
+### 📘 What is DSBulk?
 
-The DataStax Bulk Loader tool (DSBulk) is a unified tool for loading into and unloading from Cassandra-compatible storage engines, such as OSS Apache Cassandra®, DataStax Astra and DataStax Enterprise (DSE).
+*DataStax Bulk Loader* or *DSBulk* is an efficient, flexible, easy-to-use command line utility that excels at loading, unloading, and counting data stored in Cassandra-compatible storage engines, such as OSS Apache Cassandra®, DataStax Astra DB and DataStax Enterprise (DSE).
 
-Out of the box, DSBulk provides the ability to:
+DSBulk is commonly used to:
 
-- **Load (import)** large amounts of data into the database efficiently and reliably;
-- **Unload (export)** large amounts of data from the database efficiently and reliably;
-- **Count** elements in a database table: how many rows in total, how many rows per replica and per token range, and how many rows in the top N largest partitions.
+- **Load** data from JSON or CSV files to the database;
+- **Unload** data stored in the database to JSON or CSV files;
+- **Count** the number of rows in a given table.
 
 ```bash
 # Load data
@@ -33,114 +36,167 @@ dsbulk unload <options>
 dsbulk count <options>
 ```
 
-Currently, CSV and Json formats are supported for both loading and unloading data.
+Currently, CSV and JSON formats are supported for both loading and unloading data.
 
-### 📘  Datastax Bulk Loader with Astra
+For more information about the DSBulk capabilities, please see the [reference documentation for DSBulk](https://docs.datastax.com/en/dsbulk/doc/).
 
-Use DataStax Bulk Loader `(dsbulk)` to load and unload data in CSV or JSON format with your DataStax Astra DB database efficiently and reliably.
+### 📘  DSBulk and Astra DB
 
-You can use `dsbulk` as a standalone tool to remotely connect to a cluster. The tool is not required to run locally on an instances, but can be used in this configuration.
+DataStax Bulk Loader or DSBulk can be used to load data into and unload data from your DataStax Astra DB database efficiently and reliably.
+
+For more information about the DSBulk usage with Astra DB, please see the [reference documentation for DSBulk and Astra DB](https://docs.datastax.com/en/astra/docs/loading-and-unloading-data-with-datastax-bulk-loader.html).
 
 ## B - Prerequisites
 
-- You should have an [Astra account](http://astra.datastax.com/)
-- You should [Create and Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
-- You should [Have an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
-- You should [Download your Secure bundle](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle)
+- [Create an Astra Account](http://astra.datastax.com/)
+- [Create an Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
+- [Create an Astra Token](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token)
+- [Download a Secure Connect Bundle](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle)
 
-This article was written for Datastax Bulk Loader version `1.8.0`.
 
 ## C - Installation
 
-### ✅ Step 1 : Download the archive and unzip locally
+### ✅ Step 1: Download DSBulk
+
+Get the latest distribution of DSBulk by going to [https://downloads.datastax.com/#bulk-loader](https://downloads.datastax.com/#bulk-loader).
+
+Alternatively, use the `curl` tool to download a specific version of DSBulk:
 
 ```bash
-curl -OL https://downloads.datastax.com/dsbulk/dsbulk-1.8.0.tar.gz \
-          && tar xvzf dsbulk-1.8.0.tar.gz \
-          && rm -f dsbulk-1.8.0.tar.gz
+curl -OL https://downloads.datastax.com/dsbulk/dsbulk-1.8.0.tar.gz
 ```
 
-*it will take a few seconds (file is about 30M)...*
+In this tutorial, we use Datastax Bulk Loader version `1.8.0`.
 
+### ✅ Step 2: Unpack the distribution
+
+Extract the archive:
+
+```bash
+tar -xvzf dsbulk-1.8.0.tar.gz
 ```
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
- 49 30.0M   49 14.8M    0     0   343k      0  0:01:29  0:00:44  0:00:45  244k
+
+Find `dsbulk` inside the `bin` directory:
+
+```bash
+cd dsbulk-1.8.0/bin
+./dsbulk help
 ```
 
-## D - Usage
+## D - Usage Examples
 
-### Load Data into Astra (sample)
+Note that using DSBulk with Astra DB requires specifying your own [client id and client secret](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-Astra-Token), as well as your database [secure connect bundle](https://github.com/datastaxdevs/awesome-astra/wiki/Download-the-secure-connect-bundle). The client id, client secret, and secure connect bundle used in the examples below are no longer valid.
 
-- Given a table 
+### ✅ Loading data into Astra DB from a CSV file
+
+Example `dsbulk load` command:
+
+```bash
+./dsbulk load \
+    -url /tmp/input.csv \
+    -header true \
+    -k my_keyspace \
+    -t my_table \
+    -u BBygiXTpFXPLeOAdQwRLBZBB \
+    -p xUr4qUCjsdexniP5.0PE,e09FeZ6W1,6-OuhXTwYeUcImKvBok_P3Kh8qS1djJlRE6t_tcgneMIKhgznI7Mf6iKEGq6gZOv+MPKURA7c30Ws4atjbCwdx+WcgduZ-o43 \
+    -b /tmp/secure-connect-my-database.zip
+
+# where
+# -url ........ CSV file
+# -header ..... file header presence
+# -k .......... keyspace name
+# -t .......... table name
+# -u .......... client id
+# -p .......... client secret
+# -b .......... secure connect bundle
+```
+
+Example table schema:
 
 ```sql
-CREATE TABLE better_reads.book_by_id (
-    id text PRIMARY KEY,
-    author_id list<text>,
-    author_names list<text>,
-    book_description text,
-    book_name text,
-    cover_ids list<text>,
-    published_date date
-)
+CREATE TABLE my_keyspace.my_table (
+    id UUID,
+    name TEXT,
+    PRIMARY KEY(id)
+);
 ```
 
-- A sample CSV could be:
+Example CSV file with a header:
 
 ```csv
-id|author_id|author_names|book_description|book_name|cover_ids|published_date
-1234|["id1","id2","id3"]|["name1","name2","name3"]|this is a dsecription|Book name|["cover1","cover2"]|2022-02-02
+id,name
+d270543c-62f5-4108-9548-5bbc50cd94fe,Alice
+74871405-e108-4bf7-b4bf-2c3477ef7d6d,Bob
 ```
 
-- Loaded with the following command:
+Example output:
+
+```txt
+total | failed | rows/s | p50ms | p99ms | p999ms | batches
+    2 |      0 |      8 | 77.59 | 84.93 |  84.93 |    1.00
+Operation LOAD_20220319-044851-396835 completed successfully in less than one second.
+Last processed positions can be found in positions.txt
+```
+
+### ✅ Counting the number of rows in an Astra DB table
+
+Example `dsbulk count` command:
 
 ```bash
-dsbulk load \
-    -url book_by_id.csv \
-    -c csv \
-    -delim '|' \
-    -k better_reads \
-    -t book_by_id \
-    --schema.allowMissingFields true \
-    -u clientId \
-    -p clientSecret \
-    -b secureBundle.zip
+./dsbulk count \
+      -k my_keyspace \
+      -t my_table \
+      -u BBygiXTpFXPLeOAdQwRLBZBB \
+      -p xUr4qUCjsdexniP5.0PE,e09FeZ6W1,6-OuhXTwYeUcImKvBok_P3Kh8qS1djJlRE6t_tcgneMIKhgznI7Mf6iKEGq6gZOv+MPKURA7c30Ws4atjbCwdx+WcgduZ-o43 \
+      -b /tmp/secure-connect-my-database.zip 
+
+# where
+# -k .......... keyspace name
+# -t .......... table name
+# -u .......... client id
+# -p .......... client secret
+# -b .......... secure connect bundle
 ```
 
-### Dump Data from Astra
+Example output for the table with 2 rows:
 
-- Unloaded the same table with the following command:
+```txt
+total | failed | rows/s | p50ms | p99ms | p999ms
+    2 |      0 |      2 | 66.13 | 73.92 |  73.92
+Operation COUNT_20220319-041624-950820 completed successfully in less than one second.
+2
+```
+
+### ✅ Unloading data from Astra DB into a CSV file
+
+Example `dsbulk unload` command:
 
 ```bash
-dsbulk unload \
-    -k better_reads \
-    -t book_by_id \
-    -c csv \
-    -u clientId \
-    -p clientSecret \
-    -b secureBundle.zip \
-    > book_by_id_export.csv
+./dsbulk unload \
+    -k my_keyspace \
+    -t my_table \
+    -u BBygiXTpFXPLeOAdQwRLBZBB \
+    -p xUr4qUCjsdexniP5.0PE,e09FeZ6W1,6-OuhXTwYeUcImKvBok_P3Kh8qS1djJlRE6t_tcgneMIKhgznI7Mf6iKEGq6gZOv+MPKURA7c30Ws4atjbCwdx+WcgduZ-o43 \
+    -b /tmp/secure-connect-my-database.zip \
+    > /tmp/output.csv
+
+# where
+# -k .......... keyspace name
+# -t .......... table name
+# -u .......... client id
+# -p .......... client secret
+# -b .......... secure connect bundle
 ```
 
-### Count Data in Astra
+Example output for the table with 2 rows:
 
-- Counted the rows in the table with the following command:
-
-```bash
-dsbulk count \
-    -k better_reads \
-    -t book_by_id \
-    -u clientId \
-    -p clientSecret \
-    -b secureBundle.zip
+```txt
+total | failed | rows/s | p50ms | p99ms | p999ms
+    2 |      0 |      2 | 71.37 | 83.89 |  83.89
+Operation UNLOAD_20220319-181929-004308 completed successfully in less than one second.
 ```
 
-- Produces the following output:
-```
-Operation directory: /local/dsbulk-1.8.0/logs/COUNT_20220223-213637-046128
-  total | failed | rows/s |  p50ms |  p99ms | p999ms
-143,475 |      0 | 87,509 | 155.34 | 511.71 | 511.71
-Operation COUNT_20220223-213637-046128 completed successfully in 1 second.
-143475
-```
+For more examples, see 
+> [Reference documentation for DSBulk](https://docs.datastax.com/en/dsbulk/doc/)
+
+> [Reference documentation for DSBulk with Astra DB](https://docs.datastax.com/en/astra/docs/loading-and-unloading-data-with-datastax-bulk-loader.html)
