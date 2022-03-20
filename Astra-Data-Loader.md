@@ -1,59 +1,85 @@
-> [Reference Documentation](https://docs.datastax.com/en/astra/docs/astra-data-loader.html)
+# Using Astra DB Data Loader
 
-Astra DB Data Loader
-Astra DB conveniently has its own data loader built in to the user interface. Use this DataStax Astra DB Data Loader to load your own data into your database or try one of our sample datasets.
+[🏠 Back to home](https://github.com/datastaxdevs/awesome-astra/wiki) | Written by **Artem Chebotko** 
 
-From your Astra DB Dashboard, select Load Data for the database where you want to load data.
+> [Reference documentation for Astra DB Data Loader](https://docs.datastax.com/en/astra/docs/astra-data-loader.html)
 
-Astra DB console dashboard with Load Data action shown.
-The Astra DB Data Loader launches.
 
-Astra DB Data Loader screen with three options displayed.
-Load your data using one of the options:
+**📋 On this page**
+- [A - Overview](#a---overview)
+- [B - Prerequisites](#b---prerequisites)
+- [C - Usage Example](#c---usage-example)
 
-Option 1: Upload your own dataset.
+## A - Overview
 
-Drag and drop your own .csv file into the Astra DB Data Loader.
+### 📘 What is Astra DB Data Loader?
 
-CSV files must be less than 40 MB. You will see a status bar to show how much data has uploaded. Ensure the column names in your .csv do not include spaces. Underscores are accepted. For example, ShoeSize, ShirtColor, Shoe_Size, and Shirt_Color are accepted column names.
+*Astra DB Data Loader* is an easy-to-use tool for loading datasets into Astra DB with a few clicks. Astra DB Data Loader comes with Web UI that is integrated into the Astra DB database service dashboard.
 
-Option 2: Load an example dataset.
+Astra DB Data Loader is commonly used to:
 
-Select one of the two examples given to use as a sample dataset.
+- Load data from CSV files to a database in Astra DB;
+- Load predefined example datasets to a database in Astra DB;
+- Load data exported from DynamoDB to a database in Astra DB.
 
-Option 3: Load data from an Amazon S3 bucket that contains exported DynamoDB data.
+For more information about the Astra DB Data Loader capabilities, please see the [reference documentation](https://docs.datastax.com/en/astra/docs/astra-data-loader.html).
 
-First, export your DynamoDB data to S3 as described here. Then in AWS console, grant read access to the following ARN: arn:aws:iam::445559476293:role/astra-loader. Your bucket policy should use:
+### 📘  Data size limits
 
-{ "Statement": [ { "Action": [ "s3:ListBucket", "s3:GetBucketLocation" ], "Principal": { "AWS": "arn:aws:iam::445559476293:role/astra-loader" }, "Effect": "Allow", "Resource": "arn:aws:s3:::YOUR_BUCKET_NAME" }, { "Effect": "Allow", "Principal": { "AWS": "arn:aws:iam::445559476293:role/astra-loader" }, "Action": [ "s3:GetObject" ], "Resource": "arn:aws:s3:::YOUR_BUCKET_NAME/*" } ] }
-This bucket policy allows Astra DB automation to pull data from your identified shared S3 bucket, and load the data into Astra DB. You can remove the permission after the data load finishes.
+Astra DB Data Loader can load a CSV file of up to `40`MB at a time. Large files may need to be split into smaller ones before data loading. 
+Alternatively, to loading larger files, we recommend using [DSBulk](https://github.com/datastaxdevs/awesome-astra/wiki/Using-DSBulk-with-Astra). 
 
-In the Option 3 prompts, enter your S3 Bucket name, and enter the Key value. To find the Key, navigate in AWS console to the S3 subdirectory that contains your exported DynamoDB data. Look for the Key on its Properties tab. Here’s a sample screen with the Key shown near the lower-left corner:
+The size limit does not apply to DynamoDB data.
 
-S3 Properties with Key value for exported DynamoDB data file.
-Once you configure your option, select Next.
+## B - Prerequisites
 
-Give your table for this dataset a name.
+- [Create an Astra Account](http://astra.datastax.com/)
+- [Create an Astra Database](https://github.com/datastaxdevs/awesome-astra/wiki/Create-an-AstraDB-Instance)
 
-Your dataset will be included in the Data Preview and Types.
+## C - Usage Example
 
-dataloader config
-Select the data type for each column.
+Access Astra DB Data Loader by going to [Astra DB Dashboard](http://astra.datastax.com/), selecting a database, and clicking on **Load Data**.
 
-The Astra DB Data Loader automatically selects data types for your dataset. If needed, you can change this to your own selection.
+<img src="img/load-data.png" />
 
-Select your partition key and clustering column for your data.
+Astra DB Data Loader has a simple 3-step workflow.
 
-dataloader keyscluster
-Select Next.
 
-Select your database from the dropdown menu.
+### ✅ Step 1: Specify a dataset to load
 
-Select your keyspace from the available keyspaces.
+To upload a CSV file, drag and drop it into the **Option 1: Upload your own dataset** field:
 
-dataloader loadtotarget
-Select Next.
+<img src="img/load-csv.png" />
 
-You will see a confirmation that your data is being imported. Within a few minutes, your dataset will begin uploading to your database.
 
-You will receive an email when the job has started and when the dataset has been loaded. Then you can interact with your data by connecting to your database.
+Example CSV file:
+
+```csv
+id,name
+d270543c-62f5-4108-9548-5bbc50cd94fe,Alice
+74871405-e108-4bf7-b4bf-2c3477ef7d6d,Bob
+```
+
+Besides **Option 1**, there are also **Option 2: Load an example dataset** and **Option 3: Load data from DynamoDB** for you to explore.
+
+Click **Next** to continue.
+
+### ✅ Step 2: Configure a target table schema
+
+Customize a new table name, column data types, and partition and clustering keys:
+
+<img src="img/table-schema.png" />
+
+Click **Next** to continue.
+
+### ✅ Step 3: Specify a target database and a keyspace
+
+Choose a database and a keyspace for the new table and dataset to be created and loaded: 
+
+<img src="img/database-keyspace.png" />
+
+Click **Next** to continue.
+
+For small datasets, data loading usually takes a couple of minutes to complete:
+
+<img src="img/message.png" />
