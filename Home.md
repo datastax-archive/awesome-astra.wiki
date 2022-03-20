@@ -55,6 +55,8 @@ Welcome to the <b>Awesome Astra</b> wiki! As the name stated it is an attempt to
 
 - **[Apache Spark](https://github.com/datastaxdevs/awesome-astra/wiki/Apache-Spark-Integration):** Apache Spark is an open-source, distributed processing system used for big data workloads. It utilizes in-memory caching, and optimized query execution for fast analytic queries against data of any size. Use Apache Spark to connect to your database and begin accessing your Astra DB tables using Scala in spark-shell.
 
+- **[Astra DB Data Loader](https://github.com/datastaxdevs/awesome-astra/wiki/Astra-Data-Loader)** is an easy-to-use tool for loading datasets into Astra DB with a few clicks. Astra DB Data Loader comes with Web UI that is integrated into the Astra DB database service dashboard.
+
 - **[Cloud Functions (Python Driver)](https://github.com/datastaxdevs/awesome-astra/wiki/Cloud-Functions-(Python-Driver))**: Google's function-as-a-service offering that provides a serverless execution environment for your code. Cloud Functions are commonly used to extend Astra DB with additional data processing capabilities and connect Astra DB with other cloud services into data pipelines.
 
 - **[Cloud Functions (Python SDK)](https://github.com/datastaxdevs/awesome-astra/wiki/Cloud-Functions-(Python-SDK))**: Google's function-as-a-service offering that provides a serverless execution environment for your code. Cloud Functions are commonly used to extend Astra DB with additional data processing capabilities and connect Astra DB with other cloud services into data pipelines.
