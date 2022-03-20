@@ -40,7 +40,7 @@ The size limit does not apply to DynamoDB data.
 
 Access Astra DB Data Loader by going to [Astra DB Dashboard](http://astra.datastax.com/), selecting a database, and clicking on **Load Data**.
 
-<img src="img/load-data.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra-db-data-loader/img/load-data.png" />
 
 Astra DB Data Loader has a simple 3-step workflow.
 
@@ -49,7 +49,7 @@ Astra DB Data Loader has a simple 3-step workflow.
 
 To upload a CSV file, drag and drop it into the **Option 1: Upload your own dataset** field:
 
-<img src="img/load-csv.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra-db-data-loader/img/load-csv.png" />
 
 
 Example CSV file:
@@ -68,7 +68,7 @@ Click **Next** to continue.
 
 Customize a new table name, column data types, and partition and clustering keys:
 
-<img src="img/table-schema.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra-db-data-loader/img/table-schema.png" />
 
 Click **Next** to continue.
 
@@ -76,10 +76,10 @@ Click **Next** to continue.
 
 Choose a database and a keyspace for the new table and dataset to be created and loaded: 
 
-<img src="img/database-keyspace.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra-db-data-loader/img/database-keyspace.png" />
 
 Click **Next** to continue.
 
 For small datasets, data loading usually takes a couple of minutes to complete:
 
-<img src="img/message.png" />
+<img src="https://github.com/datastaxdevs/awesome-astra/blob/main/astra-db-data-loader/img/message.png" />
