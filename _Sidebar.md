@@ -1,1 +1,1 @@
-.
+[Awesome Astra](https://awesome-astra.github.io)
