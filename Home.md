@@ -7,7 +7,7 @@
 </p>
 
 ----
-The wiki has been moved as a website with Search and sandboxes added 🔽 
+The wiki has been moved as a website with Search and sandbox 🔽 
 
 [![Screen Shot 2022-03-31 at 10 10 33 AM](https://user-images.githubusercontent.com/726536/161008508-b9af2970-ce71-4fbd-abf6-801a1618e02e.png)](https://awesome-astra.github.io)
 
